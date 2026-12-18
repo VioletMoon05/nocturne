@@ -1,0 +1,429 @@
+/* One open folio. Keep the plate unfiltered so the streets resolve at
+   native resolution when zoomed in. */
+#atlas {
+  --brass: #ebc586;
+  --paper: #fff0d2;
+  --rule: #cb995754;
+  --ink: #091627;
+  --sea: #90ebdc;
+  --pad: clamp(18px,2.2vw,54px);
+  position:absolute;
+  inset:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(330px,30vw,560px);
+  padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));
+  color:var(--paper);
+  background:radial-gradient(ellipse at 40% 44%,#122d41,transparent 72%),#060e1a;
+  overflow:hidden;
+  text-align:center;
+  font:500 15px/1.3 Josefin,sans-serif;
+  user-select:none;
+  -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  isolation:isolate;
+}
+#atlas button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  width:auto;
+  min-height:0;
+  padding:0;
+  border:0;
+  color:inherit;
+  font:inherit;
+  text-align:center;
+  background:none;
+  touch-action:manipulation;
+}
+#atlas button:disabled {cursor:default;opacity:.41}
+#atlas button:focus-visible {outline:2px solid #ffe7b7;outline-offset:-2px}
+#atlas button:focus-visible:not(.guide-pin) {background-color:#f8dba414}
+body[data-input=touch] #atlas button:focus-visible {outline:none;background-color:transparent}
+#atlas button:not(:disabled):hover {color:#fff6de}
+#atlas .guide-key {
+  min-width:21px;
+  padding:.32em .4em .2em;
+  color:inherit;
+  border:1px solid #efc27e75;
+  border-radius:3px;
+  font:600 12px/1 Josefin,sans-serif;
+  letter-spacing:.01em;
+  text-transform:none;
+  text-shadow:none;
+}
+#atlas .guide-pad,body[data-input=pad] #atlas .guide-key,body[data-input=touch] #atlas .guide-key {display:none}
+body[data-input=pad] #atlas .guide-pad {display:inline-flex;align-items:center;font-size:14px}
+#atlas svg {display:block;stroke:currentColor;fill:none;stroke-width:1.65;flex:none}
+#atlas .guide-chart {display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;padding-right:14px}
+#atlas .guide-viewport {
+  position:relative;
+  overflow:hidden;
+  min-height:0;
+  touch-action:none;
+  cursor:grab;
+  background:radial-gradient(ellipse at 50% 44%,#162c3f 24%,#0b1a2a 72%,#091424);
+  box-shadow:0 0 0 1px #d6a46417;
+}
+#atlas .guide-viewport:active {cursor:grabbing}
+#atlas .guide-viewport img {position:absolute;max-width:none;pointer-events:none}
+#atlas .guide-course {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke-linejoin:round;stroke-linecap:round}
+#atlas .guide-course polyline:first-child {stroke:#061827;stroke-width:5}
+#atlas .guide-course polyline:nth-child(2) {stroke:#92f5e7;stroke-width:2.4;stroke-dasharray:5 5}
+#atlas .guide-course circle {fill:var(--ink);stroke:var(--sea);stroke-width:1.8}
+#atlas .guide-pin,#atlas .guide-player {
+  position:absolute;
+  width:40px;
+  height:40px;
+  top:-20px;
+  left:-20px;
+  touch-action:none;
+}
+#atlas .guide-pin span,#atlas .guide-player {
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  color:var(--brass);
+  background:#081628;
+  border:1px solid currentColor;
+  box-shadow:0 0 0 1.5px #08111f,0 2px 6px 2px #03081099;
+}
+#atlas .guide-pin span {position:relative;width:26px;height:26px;pointer-events:none}
+#atlas .guide-pin i {
+  position:absolute;
+  left:50%;
+  top:50%;
+  height:1.3px;
+  transform-origin:left;
+  background:var(--brass);
+  box-shadow:0 0 0 1px #08111fd4;
+  pointer-events:none;
+}
+#atlas .guide-pin i:after {
+  content:"";
+  position:absolute;
+  right:-2px;
+  top:-1.5px;
+  background:inherit;
+  width:4px;
+  height:4px;
+  border:1px solid #08111f;
+  border-radius:50%;
+}
+#atlas .guide-pin svg {width:16px;height:16px;stroke-width:1.75}
+#atlas .guide-pin:hover span,#atlas .guide-pin[aria-pressed=true] span {
+  color:#081323;
+  background:var(--paper);
+  border-color:var(--ink);
+}
+#atlas .guide-pin[aria-pressed=true] span {
+  width:31px;
+  height:31px;
+  background:#ffe3aa;
+  box-shadow:0 0 0 2px #0a1424,0 0 0 3.5px #ffd689,0 0 0 5px #081421ad,0 0 18px 5px #eda74a88;
+}
+#atlas .guide-pin[aria-pressed=true] svg {width:19px;height:19px}
+#atlas .guide-pin.guide-marked span {background:var(--sea);color:#051725}
+#atlas .guide-pin.guide-marked i {background:var(--sea)}
+#atlas .guide-player {
+  width:25px;
+  height:25px;
+  left:-12.5px;
+  top:-12.5px;
+  color:#ebffff;
+  background:#147673;
+  box-shadow:0 0 0 2px #08222c,0 0 0 4px #82ffef6c,0 0 18px 3px #15f2f286;
+  pointer-events:none;
+}
+#atlas .guide-player svg {width:16px;height:16px;fill:currentColor;transform:rotate(var(--bearing))}
+#atlas .guide-player.guide-edge {background:var(--ink);border-color:var(--sea)}
+#atlas .guide-player.guide-edge svg {transform:rotate(var(--direction));fill:none}
+#atlas .guide-tooltip {
+  position:absolute;
+  padding:7px 10px 4px;
+  white-space:nowrap;
+  pointer-events:none;
+  color:#fff4d8;
+  transform:translateX(-50%);
+  background:#071425;
+  border:1px solid var(--brass);
+  font:500 13px/1.2 Josefin,sans-serif;
+}
+#atlas .guide-compass {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:5px clamp(0px,1.8vw,28px) 0;
+  color:var(--brass);
+}
+#atlas .guide-compass div {display:flex;align-items:center}
+#atlas .guide-compass button {min-height:43px;min-width:42px;font-size:clamp(14px,1vw,18px)}
+#atlas .guide-compass [data-do=center] > svg {width:16px;height:16px;color:var(--sea);fill:currentColor;transform:rotate(30deg)}
+#atlas .guide-compass [data-do=fit] > svg {width:19px;height:19px}
+#atlas .guide-compass [data-do^=zoom] .guide-key {display:inline;font:500 23px/1 Josefin,sans-serif;border:0;padding:0}
+body[data-input=pad] #atlas .guide-compass [data-do^=zoom] .guide-key {display:none}
+#atlas .guide-panel {
+  position:relative;
+  display:grid;
+  grid-template-rows:auto auto minmax(0,1fr) auto;
+  padding:clamp(15px,3vh,45px) var(--pad) clamp(14px,2.5vh,35px);
+  min-height:0;
+  min-width:0;
+  border:1px solid var(--rule);
+  background:radial-gradient(ellipse at 50% -20%,#6544253d,transparent 54%),linear-gradient(170deg,#101c2a,#071220);
+  box-shadow:inset 0 0 0 4px #0b1624,inset 0 0 0 5px #b78d5533;
+  container-type:inline-size;
+}
+#atlas .guide-title,#atlas .guide-ornament {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:13px;
+  color:var(--brass);
+}
+#atlas .guide-title i,#atlas .guide-ornament i {
+  height:1px;
+  flex:1;
+  background:linear-gradient(to left,var(--brass),#c2924225);
+}
+#atlas .guide-title i:last-child,#atlas .guide-ornament i:last-child {transform:scaleX(-1)}
+#atlas .guide-title i {box-shadow:0 4px 0 #cca06559;margin-bottom:4px}
+#atlas .guide-title h2 {
+  margin:0 -.12em 0 0;
+  font:500 clamp(27px,9.6cqw,49px)/1.12 Cormorant,Georgia,serif;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--paper);
+  white-space:nowrap;
+}
+#atlas .guide-chapter,#atlas .guide-heading {display:grid;grid-template-columns:auto 1fr auto;align-items:center}
+#atlas .guide-chapter {
+  color:var(--brass);
+  border-bottom:1px solid var(--rule);
+  margin:clamp(6px,1.6vh,22px) 0 clamp(7px,1.3vh,20px);
+}
+#atlas .guide-chapter button,#atlas .guide-heading button {height:100%;min-height:clamp(42px,5.8vh,65px);min-width:34px;gap:6px}
+#atlas .guide-chapter button[data-do=sections] {text-transform:uppercase;letter-spacing:.13em;font-size:clamp(11px,4.15cqw,17px);font-weight:600}
+#atlas .guide-chapter button > svg,#atlas .guide-heading button > svg {width:16px;height:16px;color:var(--brass)}
+#atlas .guide-chapter button[data-do=sections] > svg {margin-top:-2px;width:13px}
+#atlas .guide-list,#guide-drawer > div {
+  min-height:0;
+  overflow:auto;
+  scrollbar-width:thin;
+  scrollbar-color:#d4a46194 transparent;
+  overscroll-behavior:contain;
+  touch-action:pan-y;
+}
+#atlas .guide-list button,#guide-drawer > div button {
+  display:flex;
+  height:clamp(35px,5.1vh,74px);
+  width:100%;
+  justify-content:flex-start;
+  padding:0 4%;
+  gap:5%;
+  text-align:left;
+  font:500 clamp(16px,5.45cqw,25px)/1.15 Cormorant,Georgia,serif;
+  letter-spacing:.012em;
+  color:#f7e9cf;
+  border-block:1px solid transparent;
+}
+#atlas .guide-list {scroll-snap-type:y proximity}
+#atlas .guide-list button {height:calc(100% / var(--lines,9));scroll-snap-align:start}
+#atlas .guide-list button svg,#guide-drawer > div button svg {width:clamp(16px,5.5cqw,23px);height:auto;color:var(--brass)}
+#atlas .guide-list button svg:last-child,#guide-drawer > div button svg:last-child {margin-left:auto;visibility:hidden;width:14px}
+#atlas .guide-list button.guide-marked svg:last-child,#guide-drawer > div button.guide-marked svg:last-child {visibility:visible;color:var(--sea)}
+#atlas .guide-list button:hover,#guide-drawer > div button:hover {background:#f3cc8210}
+#atlas .guide-list button[aria-current=location],#guide-drawer > div button:not([aria-current=false]) {
+  border-color:#e4b3654d;
+  background:linear-gradient(90deg,#d8973c2e,#f4b86308);
+  box-shadow:inset 2px 0 #e9b978;
+  color:#ffe8ad;
+  font-weight:650;
+}
+#atlas .guide-list button:focus-visible {outline-color:#f9db9e94;outline-width:1px}
+
+#atlas .guide-ornament {margin:clamp(8px,1.8vh,28px) 0 clamp(5px,1vh,18px);gap:6px}
+#atlas .guide-ornament svg {width:15px;height:17px;stroke-width:1.25}
+#atlas .guide-heading button[data-do=focus] {font:550 clamp(28px,10.5cqw,50px)/1 Cormorant,Georgia,serif}
+#atlas .guide-heading .guide-long {font-size:.81em}
+#atlas .guide-address {
+  margin:7px -8px 0;
+  font-weight:500;
+  color:var(--brass);
+  font-size:clamp(11px,3.84cqw,15px);
+  letter-spacing:.085em;
+  text-transform:uppercase;
+}
+#atlas .guide-distance {text-transform:none}
+#atlas .guide-story {
+  margin:clamp(10px,1.5vh,26px) auto clamp(12px,2.3vh,30px);
+  min-height:3.8em;
+  max-width:36ch;
+  font:450 clamp(14px,4.85cqw,19px)/1.36 Josefin,sans-serif;
+  text-wrap:balance;
+  color:#e7dac5;
+}
+#atlas .guide-actions {display:grid;grid-template-columns:1.13fr 1fr;gap:8px}
+#atlas .guide-actions button {
+  min-height:clamp(45px,6vh,65px);
+  padding:0 5px;
+  gap:7px;
+  font:550 clamp(13px,4.65cqw,19px)/1 Josefin,sans-serif;
+  color:var(--brass);
+  border:1px solid #e5bb7199;
+}
+#atlas .guide-actions button[data-do=accept] {color:#071320;background:linear-gradient(140deg,#ffe4ac,#dca868)}
+#atlas .guide-actions button[data-do=accept] .guide-key {border-color:#0c182885}
+#atlas .guide-actions button[data-do=accept]:not(:disabled):hover {color:#071320;background:#fff0ca}
+#atlas .guide-actions button[data-do=accept]:focus-visible {outline-color:#071320;outline-offset:-5px}
+#atlas .guide-actions button[data-do=mark]:hover {background:#ebc08319}
+#atlas .guide-actions button[aria-pressed=true] {color:var(--sea);border-color:#96ebd994}
+#atlas .guide-warning {font:500 13px/1.25 Josefin,sans-serif;color:#ffd59e;margin:10px 0 0}
+#guide-drawer {
+  position:absolute;
+  inset:5px;
+  background:linear-gradient(155deg,#142637,#091421);
+  padding:clamp(12px,2vh,30px) var(--pad);
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr);
+}
+#atlas #guide-drawer > button {color:var(--brass);font:550 clamp(23px,8cqw,34px)/1.2 Cormorant,Georgia,serif;padding:9px 0;border-bottom:1px solid var(--rule);margin-bottom:10px}
+#guide-drawer > button > svg {margin-right:auto;width:17px;height:17px}
+#guide-drawer > button > span {margin-right:auto;padding-right:24px}
+#guide-drawer small {margin-left:auto;font:500 .7em/1 Josefin,sans-serif;color:var(--brass)}
+
+@media (max-width:1000px) {
+  #atlas {--pad:18px;grid-template-columns:minmax(0,1fr) clamp(285px,36vw,330px);padding:8px}
+  #atlas .guide-chart {padding-right:9px}
+  #atlas .guide-compass {padding-inline:2px}
+  #atlas .guide-compass button {min-width:36px}
+  #atlas .guide-actions button {gap:5px}
+  #atlas .guide-chapter button {gap:2px}
+  #atlas .guide-chapter button[data-do=sections] {letter-spacing:.075em}
+}
+@container (max-width:270px) {
+  #atlas .guide-chapter .guide-key {display:none}
+  #atlas .guide-heading .guide-long {font-size:.72em}
+  #atlas .guide-address {letter-spacing:.025em}
+  #atlas .guide-actions button {font-size:12px}
+  #atlas .guide-actions .guide-key {font-size:10px}
+}
+@container (max-width:205px) {
+  #atlas .guide-heading .guide-long {font-size:.66em}
+}
+@media (max-height:750px) {
+  #atlas .guide-panel {padding-block:14px}
+  #atlas .guide-chapter {margin-block:4px}
+  #atlas .guide-story {margin:9px auto 12px;min-height:2.72em}
+  #atlas .guide-ornament {margin:6px 0 2px}
+  #atlas .guide-heading button[data-do=focus] {font-size:clamp(27px,9.5cqw,34px)}
+  #atlas .guide-title h2 {font-size:clamp(24px,8.5cqw,32px)}
+}
+@media (max-height:565px), (max-width:735px) and (max-aspect-ratio:6/5) {
+  #atlas {--pad:14px;padding:max(5px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left))}
+  #atlas .guide-list,#atlas .guide-ornament {display:none}
+  #atlas .guide-panel {grid-template-rows:auto auto auto;align-content:center;gap:clamp(4px,2vh,12px)}
+  #atlas .guide-chapter {margin:0}
+  #atlas .guide-heading button,#atlas .guide-chapter button {min-height:42px;min-width:40px}
+  #atlas .guide-heading button[data-do=focus] {font-size:clamp(24px,9cqw,31px)}
+  #atlas .guide-heading button[data-do=focus] span:after {content:"";display:inline-block;width:6px;height:6px;vertical-align:middle;margin:-.13em 0 0 .31em;border:1px solid var(--brass);border-width:0 1px 1px 0;transform:rotate(45deg)}
+  #atlas .guide-heading button > svg,#atlas .guide-chapter button > svg {width:20px;height:20px}
+  #atlas .guide-compass button {min-height:41px}
+  #atlas .guide-address {margin-top:3px}
+  #atlas .guide-story {margin:9px auto 12px}
+  #atlas .guide-actions button {min-height:43px}
+  #atlas #guide-drawer > button {margin-bottom:4px;padding-block:8px}
+  #atlas #guide-drawer > div button {height:44px;font-size:18px}
+  #atlas #guide-drawer {padding-block:5px}
+}
+@media (max-height:375px) {
+  #atlas .guide-title {display:none}
+  #atlas .guide-panel {grid-template-rows:auto auto;gap:4px}
+  #atlas .guide-warning {margin-top:4px}
+}
+@media (max-width:735px) and (max-aspect-ratio:6/5) {
+  #atlas {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  #atlas .guide-chart {padding-right:0}
+  #atlas .guide-compass {padding:0 8px}
+  #atlas .guide-compass button {min-height:46px;min-width:40px}
+  #atlas .guide-panel {padding:6px 16px 14px;grid-template-rows:auto auto;gap:4px}
+  #atlas .guide-title {display:none}
+  #atlas .guide-chapter {min-height:44px}
+  #atlas .guide-heading button[data-do=focus] {font-size:clamp(26px,8.5cqw,34px)}
+  #atlas .guide-chapter button[data-do=sections] {font-size:13px;letter-spacing:.12em}
+  #atlas .guide-story {min-height:2.72em;font-size:clamp(14px,4.3cqw,18px)}
+  #atlas .guide-address {font-size:clamp(11px,3.5cqw,14px)}
+  #atlas .guide-actions button {font-size:15px}
+  #atlas:has(#guide-drawer:not([hidden])) .guide-panel {position:static}
+  #atlas #guide-drawer {inset:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));border:1px solid #b98b58;box-shadow:0 0 0 20px #071220dd}
+}
+@media (max-width:675px) and (min-aspect-ratio:6/5) {
+  #atlas {grid-template-columns:minmax(0,1fr) 43%}
+  #atlas .guide-compass button {min-width:32px;font-size:13px}
+  #atlas .guide-compass [data-do=center] .guide-key {display:none}
+  #atlas .guide-actions button {font-size:12px}
+}
+@media (max-width:735px) and (min-height:700px) and (max-aspect-ratio:7/10) {
+  #atlas {grid-template-rows:minmax(0,min(47dvh,calc(81vw + 39px))) minmax(0,1fr)}
+  #atlas .guide-panel {grid-template-rows:auto minmax(0,1fr) auto}
+  #atlas .guide-list {display:block}
+  #atlas .guide-list button {font-size:clamp(18px,5.4cqw,21px)}
+  #atlas .guide-summary {border-top:1px solid var(--rule)}
+  #atlas .guide-heading button[data-do=focus] span:after {display:none}
+}
+@media (max-width:520px), (max-height:395px), (pointer:coarse) {
+  #atlas .guide-key {display:none}
+}
+/* A portrait tablet has room for the directory beside the caption below
+   the full plate. Use the available width before shrinking the lettering. */
+@media (min-width:630px) and (min-height:718px) and (max-aspect-ratio:6/5) {
+  #atlas {
+    --pad:clamp(14px,2.1vw,36px);
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:minmax(0,min(calc(81vw + 35px),calc(100dvh - 303px))) minmax(0,1fr);
+  }
+  #atlas .guide-chart {padding-right:0}
+  #atlas .guide-compass {padding:0 var(--pad)}
+  #atlas .guide-panel {
+    grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+    grid-template-rows:auto minmax(0,1fr);
+    gap:6px var(--pad);
+    padding:14px var(--pad);
+  }
+  #atlas .guide-title,#atlas .guide-ornament {display:none}
+  #atlas .guide-chapter {grid-column:1;grid-row:1;margin:0}
+  #atlas .guide-chapter button {min-height:43px}
+  #atlas .guide-chapter button[data-do=sections] {font-size:clamp(12px,1.7vw,17px);letter-spacing:.09em}
+  #atlas .guide-list {display:block;grid-column:1;grid-row:2}
+  #atlas .guide-list button {font-size:clamp(18px,2.45vw,25px)}
+  #atlas .guide-list button svg {width:clamp(16px,2vw,22px)}
+  #atlas .guide-summary {
+    grid-column:2;
+    grid-row:1 / span 2;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    border-left:1px solid var(--rule);
+    padding-left:var(--pad);
+  }
+  #atlas .guide-heading button {min-height:42px;min-width:33px}
+  #atlas .guide-heading button[data-do=focus] {font-size:clamp(26px,4vw,42px)}
+  #atlas .guide-heading button[data-do=focus] span:after {display:none}
+  #atlas .guide-address {font-size:clamp(11px,1.5vw,15px)}
+  #atlas .guide-story {font-size:clamp(14px,1.9vw,19px);min-height:2.75em;margin:14px auto 19px}
+  #atlas .guide-actions button {font-size:clamp(13px,1.77vw,18px);min-height:46px}
+  #atlas #guide-drawer > div {display:grid;grid-template-columns:1fr 1fr;align-content:start}
+  #atlas #guide-drawer > div button {font-size:clamp(17px,2.4vw,24px);height:44px}
+  #atlas #guide-drawer > button {font-size:clamp(22px,3vw,32px)}
+}
+@media (min-aspect-ratio:2/1) and (min-height:600px) {
+  #atlas {
+    grid-template-columns:minmax(0,calc(134dvh - 80px)) clamp(330px,30vw,560px);
+    justify-content:center;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #atlas:not(.guide-still) .guide-pin span {transition:background-color .14s,color .14s,box-shadow .14s}
+  #atlas:not(.guide-still) .guide-list button {transition:color .13s,border-color .13s}
+}

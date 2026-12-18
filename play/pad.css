@@ -1,0 +1,89 @@
+.pad-glyph {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  vertical-align:middle;
+  color:inherit;
+  font-family:inherit;
+  font-style:normal;
+  line-height:1;
+  letter-spacing:normal;
+  white-space:nowrap;
+}
+.pad-word {
+  min-height:1.75em;
+  padding:.15em .48em .05em;
+  border:1px solid color-mix(in srgb,currentColor 57%,transparent);
+  border-radius:.34em;
+  font-size:.9em;
+  text-transform:none;
+}
+.pad-icon { width:1.55em; height:1.55em; min-width:17px; min-height:17px; }
+.pad-glyph.pad-icon svg,
+#key-letters .pad-bench svg { width:100%; height:100%; display:block; color:inherit; }
+
+/* The bench and the HUD retain their keyboard bindings when switching
+   devices. Only the active guide occupies space. */
+.pad-bench { display:none; }
+body[data-input="pad"] #touch,
+body[data-input="pad"] #tips .look > svg,
+body[data-input="pad"] :is(#sit-in,#bench) kbd,
+body[data-input="pad"] #bench .playing .keyboard { display:none; }
+body[data-input="pad"]:not([data-hints="off"]) #tips.keyboard { display:flex; }
+body[data-input="pad"] #key-letters:not([hidden]) { display:block; }
+body[data-input="pad"] #prompt kbd {
+  padding:0;
+  min-width:0;
+  height:auto;
+  font-size:inherit;
+  border:none;
+}
+body[data-input="pad"] .pad-bench {
+  display:inline-flex;
+  align-items:center;
+  vertical-align:middle;
+  gap:.5em;
+  margin-right:.42em;
+  color:var(--gold);
+}
+body[data-input="pad"] #key-letters > span {
+  font-size:0;
+  padding:0;
+  text-shadow:none;
+}
+body[data-input="pad"] #key-letters .pad-bench {
+  display:block;
+  width:clamp(10px,min(2.85vh,3.15vw),24px);
+  aspect-ratio:1;
+  margin:0; padding:1px;
+  color:inherit;
+  border-radius:26%;
+  background:#fff2d9ed;
+  box-shadow:0 1px 3px #11091999;
+}
+body[data-input="pad"] #key-letters .sharp .pad-bench {
+  background:#1a1320ed;
+  box-shadow:0 0 0 1px #eac78b5c;
+}
+body[data-input="pad"] #key-letters .held .pad-bench {
+  color:#fff5ce;
+  background:#85441a;
+  box-shadow:0 0 0 1px #ffe2a4;
+}
+body[data-input="pad"] #key-letters:not(.pad-sharp) .sharp .pad-bench,
+body[data-input="pad"] #key-letters.pad-sharp .pad-natural { display:none; }
+@media (max-width:800px) {
+  body[data-input="pad"] #bench { flex-wrap:wrap; justify-content:center; gap:0 24px; }
+  body[data-input="pad"] #bench .playing { gap:12px; font-size:12px; }
+  body[data-input="pad"] #bench .playing button { padding:0; border:0; background:none; }
+}
+@media (max-width:560px) {
+  body[data-input="pad"] #bench { flex-direction:column; }
+  body[data-input="pad"] #bench #answer { max-width:none; }
+  body[data-input="pad"] #key-letters .pad-bench { padding:0; }
+}
+@media (max-width:480px) {
+  body[data-input="pad"] #bench .playing { gap:9px; font-size:11px; }
+  body[data-input="pad"] #bench .playing .pad-bench { gap:.35em; margin-right:.24em; }
+}

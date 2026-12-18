@@ -1,0 +1,123 @@
+/* The title card and the intermission share the same printed masthead. */
+#play, #play > section {position:fixed; inset:0; overflow:hidden;}
+#play {z-index:20; color:#fff0d8; isolation:isolate; user-select:none; -webkit-user-select:none;}
+#front {
+  --metal:#efc783; --measure:min(37vw,61vh,705px);
+  --type:clamp(22px,min(2.28vw,4.1vh),47px);
+  --step:clamp(36px,min(4vw,6.7vh),74px);
+  display:grid; align-items:center; justify-items:start;
+  pointer-events:auto; background:transparent;
+}
+.front-picture,.front-shade {position:absolute; inset:0; pointer-events:none}
+.front-picture {
+  left:12%; right:-9%; background:#060b16 url('./brass.webp') 47% 48%/cover no-repeat;
+  transform-origin:60% 55%; animation:glide 32s ease-in-out infinite alternate;
+}
+.front-shade {
+  background:
+    linear-gradient(90deg,#040714 0%,#080a18fa 12.3%,#0c0d1de8 24%,#0a0a16b8 36%,#0b091552 50%,transparent 64%),
+    linear-gradient(0deg,#050614c4,transparent 18%,transparent 81%,#04071455);
+}
+@keyframes glide {from{transform:scale(1)} to{transform:scale(1.055)}}
+#play:not([data-screen=title],[data-screen=waiting]) .front-picture {display:none;}
+#play:not([data-screen=title],[data-screen=waiting]) .front-shade {
+  background:linear-gradient(90deg,#060916f7 0%,#080b18eb 21%,#060918aa 40%,#090a1838 70%),
+    linear-gradient(0deg,#030612ae,transparent 30%,transparent 80%,#0509193d);
+}
+.front-rail {
+  z-index:1; margin-left:max(5.3vw,env(safe-area-inset-left)); width:var(--measure);
+  text-align:center; display:flex; align-items:center; flex-direction:column;
+}
+.front-wordmark {width:100%;color:var(--metal); filter:drop-shadow(0 2px 8px #110716); }
+.front-wordmark .crown { width:93%; display:block; margin:0 auto; }
+.front-wordmark h1 {
+  font:500 calc(var(--measure)*.154)/1.14 Cormorant,Georgia,serif;
+  color:#fff1d6; text-transform:uppercase; margin:0; letter-spacing:.127em; padding-left:.127em;
+  background:linear-gradient(176deg,#d69853 0%,#ffebbf 26%,#fff9ea 50%,#fee7bb 73%,#ce924b 98%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+}
+.front-rule {position:relative; display:flex; align-items:center; justify-content:center; gap:3%; height:1.1em; width:90%;margin:.3vh auto 0;}
+.front-rule:before,.front-rule:after {content:'';display:block;width:47%;height:1px;background:linear-gradient(90deg,transparent,#ecc277)}
+.front-rule:after {transform:scaleX(-1)}
+.front-rule i,.front-choice i {display:block; position:relative; width:.62em;height:.62em;transform:rotate(45deg);border:1px solid currentColor;}
+.front-rule i:after,.front-choice i:after {content:'';position:absolute;inset:22%;background:currentColor;}
+.front-body {margin-top:clamp(18px,5vh,62px); min-height:calc(4*var(--step)); width:100%; display:flex;flex-direction:column;align-items:center}
+#opening {display:grid; gap:1.2em; width:75%; margin-top:2vh; color:#efd6aa;}
+.opening-note,#front-place {
+  font:480 clamp(10px,min(1.06vw,1.8vh),18px)/1.5 Josefin,sans-serif;
+  text-transform:uppercase; letter-spacing:.245em; padding-left:.245em;
+}
+.opening-rule {height:1px; background:#dbaa5d45; overflow:hidden;}
+.opening-rule:after {content:''; display:block; height:100%; background:#fbd68e; transform-origin:0 0; transform:scaleX(var(--ready,.025));transition:transform .32s}
+#front-list { display:grid; justify-items:center; width:100%; }
+.front-choice {
+  width:100%; min-height:var(--step); display:flex; align-items:center; justify-content:center;
+  font:500 var(--type)/1.08 Cormorant,Georgia,serif; letter-spacing:.035em;
+  color:#e1d7cf; position:relative; transition:color .18s; touch-action:manipulation;
+}
+.front-choice:focus {outline:none}
+.front-choice i {font-size:.42em; opacity:0; margin:0 1.55em; width:.86em; height:.86em;}
+.front-choice.is-current { color:#ffda95; text-shadow:0 0 .65em #efa75466;}
+.front-choice.is-current i {opacity:1; transition:opacity .2s;}
+.front-choice:before,.front-choice:after { content:'';display:block; width:0; height:1px; background:linear-gradient(90deg,transparent,currentColor);transition:width .2s;}
+.front-choice:after { transform:rotate(180deg); }
+.front-choice.is-current:before,.front-choice.is-current:after {width:12%}
+#play:not([data-screen=title],[data-screen=waiting]) #front {
+  --measure:min(33vw,48vh,600px); --step:clamp(32px,6.3vh,76px);
+  --type:clamp(21px,min(2.12vw,3.77vh),45px);
+}
+#play:not([data-screen=title],[data-screen=waiting]) .front-body {margin-top:3.4vh}
+#front-nav,#front-place {
+  position:absolute; display:flex; align-items:center; bottom:max(4.6vh,env(safe-area-inset-bottom));
+  text-shadow:0 1px 5px #05071a; z-index:1;
+}
+#front-place {right:max(4vw,env(safe-area-inset-right)); color:#fff0d8; gap:1em; font-size:clamp(10px,.92vw,16px);}
+#front-place:before {content:'';display:block; width:3.1em;height:1px;background:var(--metal);}
+#front-nav {left:max(5.5vw,env(safe-area-inset-left)); gap:1.8em; color:#efdfc9; font-size:clamp(12px,1vw,17px); letter-spacing:.035em;}
+#front-nav span { display:inline-flex;align-items:center;gap:.55em }
+#front-nav kbd { border:1px solid #edcc8a80;color:var(--metal);padding:.39em .42em .2em; font:480 .9em Josefin,sans-serif; min-width:1.8em; text-align:center; border-radius:2px;}
+#front-nav .pad-glyph {color:var(--metal);}
+.front-copy { width:95%; margin:0 auto 2.2vh; font:400 clamp(14px,1.2vw,22px)/1.53 Josefin,sans-serif; color:#fbecd6; }
+#play[data-screen=confirm] #front { --measure:min(39vw,60vh,760px); }
+#play [hidden],body[data-input=touch] #front-nav {display:none!important}
+@media (max-aspect-ratio:11/10) {
+  #play #front, #play:not([data-screen=title],[data-screen=waiting]) #front {
+    --measure:min(82vw,51vh); --type:clamp(22px,min(6.2vw,3.7vh),42px);
+    --step:clamp(40px,6.2vh,72px);justify-items:center;
+  }
+  .front-picture {left:0;right:0;bottom:30%;background-position:57% 50%}
+  .front-shade,#play:not([data-screen=title],[data-screen=waiting]) .front-shade {
+    background:linear-gradient(0deg,#060915 7%,#080918fa 30%,#080915cb 51%,transparent 79%);
+  }
+  .front-rail { margin:0 0 max(10vh,env(safe-area-inset-bottom)); align-self:end;}
+  #play:not([data-screen=title],[data-screen=waiting]) .front-rail { margin-bottom:max(9vh,env(safe-area-inset-bottom));}
+  #play:not([data-screen=title],[data-screen=waiting]) .front-shade { background:linear-gradient(0deg,#060915f9,#060915d8 54%,#0508197a); }
+  #front-place { display:none }
+  #front-nav {left:50%;transform:translateX(-50%);white-space:nowrap;bottom:3vh;}
+  .front-body {margin-top:2.5vh;}
+}
+@media (max-height:560px) {
+  #play #front,#play:not([data-screen=title],[data-screen=waiting]) #front {--measure:min(43vw,59vh);--step:9vh;--type:clamp(16px,5.6vh,26px)}
+  .front-body {margin-top:2.4vh;}
+  #play:not([data-screen=title],[data-screen=waiting]) .front-wordmark .crown {display:none;}
+  #play:not([data-screen=title],[data-screen=waiting]) .front-rail {margin-bottom:4vh;}
+  .front-rule { height:.72em; font-size:12px }
+  #front-nav { font-size:11px; bottom:2vh; }
+  .front-copy {font-size:13px}
+  #front-place {font-size:9px;}
+}
+body[data-motion=off] #front *, body[data-motion=off] #front *::before,body[data-motion=off] #front *::after {animation:none;transition:none}
+@media(prefers-reduced-motion: reduce) {#front * {animation:none!important;transition:none!important}}
+
+#opening { position:fixed; right:max(4vw,env(safe-area-inset-right)); bottom:max(4.3vh,env(safe-area-inset-bottom)); width:clamp(230px,21vw,430px); gap:9px; text-align:right; text-shadow:0 0 7px #000,0 1px 2px #000; }
+#play[data-screen=waiting] #opening {position:static; width:87%; margin:0 auto 2.8em; gap:16px; text-align:center}
+#play[data-screen=waiting] .front-choice {font-size:calc(var(--type)*.75)}
+#play[data-screen=waiting] #front-nav {display:none}
+@media (max-aspect-ratio:11/10){
+  #opening { bottom:max(2.5vh,env(safe-area-inset-bottom)); right:50%; transform:translateX(50%); text-align:center; width:80%; }
+  #play[data-screen=waiting] #opening {transform:none}
+  #play[data-screen=title]:has(#opening) #front-nav {display:none}
+}
+@media (max-height:480px){
+  #play[data-screen=waiting] #opening {gap:6px; margin:0 auto 8px}
+}

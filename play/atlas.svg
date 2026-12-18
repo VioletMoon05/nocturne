@@ -1,0 +1,1509 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-220 -206 508 412">
+  <title>Nocturne · Night edition</title>
+  <desc>Illustrated street plan of Nocturne, looking north. Line 24 follows Star Avenue. The Lark runs above Lexington. The pedestrian arcade between Star Avenue and Belmont connects East Quay to the river pier.</desc>
+  <defs>
+    <style>
+      text{font-family:Georgia,'Times New Roman',serif;text-anchor:middle;fill:#f7dfaa}
+      .road,.caption,.rail,.small{font-family:'Trebuchet MS',Arial,sans-serif;font-weight:bold}
+      .road,.place,.rail,.caption,.river,.district,.small{paint-order:stroke;stroke:#0b1b2c;stroke-width:1.55;stroke-linejoin:round}
+      .road{font-size:5.71px;letter-spacing:.84px;stroke:#182e40}
+      .road text{font-family:'Trebuchet MS',Arial,sans-serif;fill:#eadab7}
+      .place{font-size:5.54px;letter-spacing:.02px;fill:#ffe6ac;font-weight:bold}
+      .district{font-size:7.1px;letter-spacing:1.24px;fill:#ffdf9d}
+      .caption{font-size:4.6px;letter-spacing:.57px}
+      .small{font-size:3.95px;letter-spacing:.39px;fill:#ecc78c}
+      .rail{font-size:5.1px;letter-spacing:.64px;fill:#92e8d4}
+      .river{font-weight:normal;font-size:7.1px;font-style:italic;letter-spacing:.58px;fill:#f2dfb8;stroke:#144251}
+      .dark{fill:#071525}.shadow{fill:#091827}.mid{fill:#1f3548}.cold{fill:#74979c}
+      .brass{fill:#c69256}.burnish{fill:#96613e}.gold{fill:#edbb70}.light{fill:#ffe2a5}.red{fill:#8d3738}.mint{fill:#89c9ba}
+      .pen,.line,.trim,.gilt,.etch,.cyan,.iron,.rust,.hair,.silver{fill:none;stroke-width:.55;stroke-linejoin:round}
+      .pen{stroke:#071423;stroke-width:.8}.line{stroke:#193049}.trim{stroke:#b28454}
+      .gilt{stroke:#edb665}.etch{stroke:#ffe2aa;stroke-width:.46}.cyan{stroke:#91cebe}.iron{stroke:#52707e}
+      .rust{stroke:#975644}.hair{stroke:#e5ae65;stroke-width:.3}.silver{stroke:#96aa9e;stroke-width:.39}
+      .pane{fill:#0f2030;stroke:#d6a465;stroke-width:.44}.roof{fill:#456473;stroke:#091b2b;stroke-width:.45}
+      .wall{fill:#233e51;stroke:#0c192a;stroke-width:.6}.glass{fill:#215963;stroke:#d59e5d;stroke-width:.54}
+      .noir{stroke:#08131f;stroke-width:.82;stroke-linejoin:round}.veneer{fill:#1d3244;stroke:#86694d;stroke-width:.48}
+    </style>
+    <linearGradient id="ground" x2=".84" y2="1">
+      <stop stop-color="#132f42"/><stop offset=".47" stop-color="#162b3f"/><stop offset="1" stop-color="#0b1d32"/>
+    </linearGradient>
+    <radialGradient id="night">
+      <stop stop-color="#273752"/><stop offset=".72" stop-color="#0e2035"/><stop offset="1" stop-color="#091627"/>
+    </radialGradient>
+    <linearGradient id="water" x2="1" y2=".12">
+      <stop stop-color="#0e3142"/><stop offset=".4" stop-color="#195261"/><stop offset=".76" stop-color="#184959"/><stop offset="1" stop-color="#103342"/>
+    </linearGradient>
+    <linearGradient id="foil" x2=".16" y2="1">
+      <stop stop-color="#f9d48d"/><stop offset=".3" stop-color="#bd844b"/><stop offset=".63" stop-color="#f7cf8b"/><stop offset="1" stop-color="#bc7949"/>
+    </linearGradient>
+    <linearGradient id="opal" x2=".1" y2="1">
+      <stop stop-color="#89c8be"/><stop offset=".35" stop-color="#45777d"/><stop offset="1" stop-color="#172e43"/>
+    </linearGradient>
+    <linearGradient id="windows" x2=".07" y2="1">
+      <stop stop-color="#ffdea0"/><stop offset=".45" stop-color="#efad5f"/><stop offset="1" stop-color="#925139"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#df9455" stop-opacity=".36"/><stop offset="1" stop-color="#a75943" stop-opacity="0"/></radialGradient>
+    <pattern id="grain" width="3.1" height="3.1" patternUnits="userSpaceOnUse">
+      <path d="M-.4 2.15 2.2-.45M1.22 3.62 3.66 1.18" stroke="#779096" stroke-width=".21" opacity=".33"/>
+    </pattern>
+    <pattern id="sash" width="2" height="2.6" patternUnits="userSpaceOnUse">
+      <path fill="#091a2a" d="M0 0h1.35v1.95H0z"/><path fill="#d59655" d="M.26.28h.79v1.06H.26z"/>
+    </pattern>
+    <pattern id="sashBlue" width="2.8" height="2.6" patternUnits="userSpaceOnUse">
+      <path fill="#071627" d="M0 0h2.2v1.82H0z"/><path fill="#4b7884" d="M.33.3H1v1.23H.33zM1.34.3h.59v.91h-.59z"/>
+    </pattern>
+    <pattern id="headwall" width="3" height="3.8" patternUnits="userSpaceOnUse">
+      <path fill="#15263b" d="M0 .37h2.29v2.8H0z"/><path fill="#ac824f" d="M.42.98v1.51h.42V.98zm.87 0v1.51h.43V.98z"/>
+    </pattern>
+    <pattern id="tide" width="30" height="15" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#699c9a" stroke-width=".43" opacity=".63" d="M2 3.9h5.2l1.3-.75 1.5.75h6M19.2 4H24m1.2-1h2.6M6 8.7h3m4.1-.4h8.1l1.08-.72 1.31.72h5.3M3.3 12.8h9.1m1.4-.8h5.8m5.2 1.6h2.1"/>
+      <path fill="none" stroke="#092335" stroke-width=".36" d="M10 5h5m1.3 4.3H25M1 13.7h7M17 .55h5"/>
+    </pattern>
+    <clipPath id="sheet"><path d="M-212-198H280V198H-212Z"/></clipPath>
+    <clipPath id="riverbank"><path d="M217-198Q212-181 212-170V184Q212 194 213.8 198H281V-198Z"/></clipPath>
+    <path id="spark" d="M0-3.1.57-.6 2.76 0 .57.6 0 3.1-.57.6-2.76 0-.57-.6Z"/>
+    <path id="lozenge" d="M0-2.3 1.29 0 0 2.3-1.29 0Z"/>
+    <g id="star" class="gold">
+      <use href="#spark"/><circle r=".8" class="light"/>
+    </g>
+    <g id="dial">
+      <circle r="3" fill="#0b1e2e" stroke="#bd8554" stroke-width=".65"/>
+      <circle r="2.33" fill="#f5cf8d"/><circle r="1.92" fill="none" stroke="#9c643f" stroke-width=".33" stroke-dasharray=".22 .79"/>
+      <path d="M-1.27-.77 0 0 .34-1.79" class="pen" style="stroke-width:.47"/>
+      <circle r=".34" class="red"/>
+    </g>
+    <g id="spoke">
+      <path class="dark" stroke-width=".5" stroke="#f7c880" d="M0-17-3.77-3.77 0 0 3.77-3.77Z"/>
+      <path fill="#eed18a" d="M0-16.34V-.39L-3.47-3.84Z"/>
+      <path fill="#bd8053" d="M.49-12.21 3-3.9.49-1.28Z"/>
+    </g>
+    <g id="rose">
+      <path fill="#091929" d="M0-25.5 2.38-19A19.3 19.3 0 0 1 19-2.38L25.5 0 19 2.38A19.3 19.3 0 0 1 2.38 19L0 25.5-2.38 19A19.3 19.3 0 0 1-19 2.38L-25.5 0-19-2.38A19.3 19.3 0 0 1-2.38-19Z" stroke="#ab8858" stroke-width=".51"/>
+      <circle r="18.65" class="gilt"/><circle r="16.9" class="silver"/><circle r="14.32" class="hair"/>
+      <circle r="15.6" stroke="#d7ae76" fill="none" stroke-width="1.91" stroke-dasharray=".36 1.1715"/>
+      <circle r="12.94" fill="#0e3542" stroke="#945d41" stroke-width=".45"/>
+      <circle r="8.2" class="silver"/>
+      <path d="M-12.14-12.14 0-4.42 12.14-12.14 4.42 0 12.14 12.14 0 4.42-12.14 12.14-4.42 0Z" class="glass"/>
+      <path d="M-11-11 0 0-1.9-5.06ZM11 11 0 0 1.9 5.06ZM11-11 0 0 5.06-1.9ZM-11 11 0 0-5.06 1.9Z" class="mint"/>
+      <use href="#spoke"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(270)"/>
+      <path class="red" d="M.2-15.14 3.39-3.88.2-.67Z"/>
+      <circle r="3.01" class="pane"/><circle r="1.73" fill="url(#foil)"/><circle r=".94" class="red"/>
+      <g font-weight="bold" font-size="4.65" paint-order="stroke" stroke="#0c1b2a" stroke-width="1.17">
+        <text y="-19.4">N</text><text y="22.5">S</text><text x="21" y="1.6">E</text><text x="-21" y="1.6">W</text>
+      </g>
+      <path d="M-1.15-23.46 0-26l1.15 2.54M-1.15 23.46 0 26l1.15-2.54" class="gold"/>
+      <g class="light"><use href="#spark" x="15.55" y="-15.55"/><use href="#spark" x="-15.55" y="-15.55"/><use href="#spark" x="15.55" y="15.55"/><use href="#spark" x="-15.55" y="15.55"/></g>
+    </g>
+    <g id="fan">
+      <path class="noir" fill="#17364a" d="M-10 0v-3h2v-2.4h2v-2h2v-1.4h2V-10h4v1.2h2v1.4h2v2h2V-3h2v3Z"/>
+      <path d="M0 0-1.17-9.3H1.17ZM-.62 0-4-7.73h1.8Zm-.8 0-4.91-5.91 1.78-.72Zm-.7 0-6-3.73 1.76-.78Zm-.9 0-6.4-1.07 1.35-.92ZM.62 0 4-7.73H2.2Zm.8 0 4.91-5.91-1.78-.72Zm.7 0 6-3.73-1.76-.78Zm.9 0 6.4-1.07-1.35-.92Z" fill="url(#foil)"/>
+      <path d="M-2.8 0Q0-5.9 2.8 0" fill="#182636" stroke="#f2ca85" stroke-width=".4"/>
+      <path d="M-10 0H10" class="gilt"/>
+    </g>
+    <g id="corner">
+      <path fill="#0b1a2b" d="M.48.48h21.64V3H19v2h-5v4H9v5H5v5H3v3.12H.48Z"/>
+      <path d="M.1 22.5V.1H22.5M3 19V3h16M5.3 13V5.3H13M7.6 18.4V13h5.4V7.6h5.4" class="trim"/>
+      <path d="M0 19.8H1.64V1.64H19.8V0M4.1 17.4h1.2V9.7H9.7V5.3h7.7V4.1" class="hair"/>
+      <path d="M5.31 5.31 11 7.16 7.16 11Z" fill="url(#foil)"/>
+      <path d="M3.06.91 5.16 3.06 3.06 5.16 .91 3.06Z" fill="#9a4140" stroke="#e3b473" stroke-width=".39"/>
+      <path d="M14.6 14.6 21.5 15.52 16.23 16.23 15.52 21.5Z" fill="#a17949"/>
+    </g>
+    <g id="balloon">
+      <path class="trim" d="M-5.86 3.59-1.6 12h3.2l4.3-8.51M-2.91 4.75l1.84 9.65m3.96-9.65L1.07 14.4"/>
+      <path d="M0-13.75c-5.26 0-10.27 3.21-10.27 9.15 0 5.22 4.45 9.57 6.96 12.88h6.62C5.82 4.97 10.27.62 10.27-4.6 10.27-10.54 5.26-13.75 0-13.75Z" fill="#8c3536" stroke="#dda365" stroke-width=".68"/>
+      <path fill="#d7874e" d="M0-13.75C-8.45-12.51-10.2-5-3.14 6.47l1 .24C-6.15-4.5-5.36-11.12 0-13.75ZM0-13.75C8.45-12.51 10.2-5 3.14 6.47l-1 .24C6.15-4.5 5.36-11.12 0-13.75Z"/>
+      <path d="M0-13.68Q-3.1-8.33 0 6.64 2.89-8.33 0-13.68Z" fill="#f3c976"/>
+      <path d="M-10.08-6.11Q0-2.74 10.08-6.11M-9.66-7.35Q0-4.14 9.66-7.35M-5.24 5.93Q0 7.29 5.24 5.93" class="gilt"/>
+      <path d="M-9.65-5.02q1.58 4.01 4.27 1.35Q-3-.64 0-3.11q2.68 2.47 5.47-.56 2.42 2.66 4.18-1.35" class="hair"/>
+      <path d="M-3.42 7.67H3.42L2.7 9.08h-5.4Zm1.11 4.66h4.62l-.43 2.87H-1.9Z" class="pane"/>
+      <path d="M-1.48 13.6h2.95" class="gilt"/>
+    </g>
+    <!-- The spine is drawn as lettering so that it retains its proportions in an image element. -->
+    <g id="wordmark" fill="url(#foil)" aria-label="Nocturne" role="img">
+      <path id="capN" d="M-76 0v-17h2.2l10.2 13.5V-17h1.5V0h-1.78l-10.67-14.11V0Z"/>
+      <path fill-rule="evenodd" d="M-50-17.49C-59.72-17.49-59.72.49-50 .49S-40.28-17.49-50-17.49ZM-50-16.27C-56.09-16.27-56.09-.73-50-.73S-43.91-16.27-50-16.27Z"/>
+      <path d="M-24-13.17Q-25.3-16.14-29.37-16.14C-36.29-16.14-36.57-.86-29.21-.86Q-25.24-.86-23.7-4.77L-22.31-4.02Q-24.11.49-29.63.49C-39.84.49-39.84-17.49-29.46-17.49Q-24.8-17.49-22.79-14.49Z"/>
+      <path d="M-17.52-17H-2.55v1.56h-6.22V0h-2.52v-15.44h-6.23Z"/>
+      <path d="M3.19-17h2.62v11.54c0 6.28 8.74 6.28 8.74 0V-17h1.56v11.45c0 8.11-12.92 8.11-12.92 0Z"/>
+      <path d="M23.01 0v-17h5.77c7.7 0 8.71 8.06 1.77 9.57L36.46 0h-3.14l-6.77-8.75h1.8c6.02 0 5.96-6.89.17-6.89h-2.91V0Z"/>
+      <use href="#capN" x="119.02"/>
+      <path d="M63.07 0v-17h12.87v1.53H65.57v5.97h8.67v1.47h-8.67v6.5h10.71V0Z"/>
+      <path opacity=".8" stroke="#fff1b5" stroke-width=".38" fill="none" d="M-74.8-16.74-63.22-.5M-10.18-16.1V-.49M4.12-16.6V-5M24-16.6V-.5M28.59-8.21l6 7.82M44-16.48 55.63-1M63.95-16.41V-.63"/>
+    </g>
+    <!-- Minor frontages are set in elevation. The lit face shares the same left light as the stations. -->
+    <g id="shop">
+      <path d="M-5 0v-7.6l2.8-1.8h7.6v7.7L2.6 0Z" class="wall"/>
+      <path d="M-5-7.6h7.6l2.8-1.8h-7.6Z" class="roof"/>
+      <path d="M2.6 0v-7.6l2.8-1.8v7.7Z" class="shadow"/>
+      <path d="M-4.2-6.65h5.8v3.5h-5.8Z" fill="url(#sashBlue)"/>
+      <path d="M-5-7.42h7.6M-4.82-3.11h7.4" class="trim"/>
+      <path d="M-4.55-2.46H1.9v2.22h-6.45Z" class="dark"/>
+      <path d="M-4-2.1h.83v1.66H-4zm1.43 0h1.79v1.05h-1.79zm2.8 0h1.24v1.49H.23Z" class="gold"/>
+      <path d="M-5.48-2.7H2.1l-.4.67h-7.5Z" class="burnish"/>
+      <path d="M3.58-6.67v1.42m0 1.75v1.28" class="iron"/>
+    </g>
+    <g id="brick">
+      <path d="M-6.25 0v-11.4l3.11-1.8h9.71v11.6L3.46 0Z" class="wall"/>
+      <path d="M3.46 0v-11.4l3.11-1.8v11.6Z" class="shadow"/>
+      <path d="M-6.25-11.4h9.71l3.11-1.8h-9.71Z" class="roof"/>
+      <path d="M-4.91-10.42h7.47v6.43h-7.47Z" fill="url(#headwall)"/>
+      <path d="M-3.5-9.6h.61v1.6h-.61zM.36-6.3h1.37v1.62H.36ZM4.28-9.27h.53v1.63h-.53Z" class="light"/>
+      <path d="M-6.5-11.45H3.61L6.8-13.2M-6.5-3.5H3.32" class="trim"/>
+      <path d="M-5.5-10.84v6.83M2.8-10.84v6.83" class="iron"/>
+      <path d="M-5.75-.26v-1.53a1.13 1.13 0 0 1 2.26 0v1.53m1.02 0v-1.53a1.13 1.13 0 0 1 2.26 0v1.53m1.02 0v-1.53a1.13 1.13 0 0 1 2.26 0v1.53" class="pane"/>
+      <path d="M-5.15-1.95h.86v1h-.86zm3.29 0h.85v1h-.85zm3.3 0h.88v1h-.88z" class="gold"/>
+      <path d="M-1.7-12v-2.42h3V-12Z" class="mid"/><path d="M-1.9-14.32h3.47" class="iron"/>
+    </g>
+    <g id="shaft">
+      <path d="M-5.92 0v-13.5h1.24v-2.19l3.94-2.11h6.03v3.4h1.13v12.3L2.45 0Z" class="wall"/>
+      <path d="M2.45 0v-13.5l3.97-.9v12.3Zm-.74-13.53v-2.16l3.58-2.11v3.4Z" class="shadow"/>
+      <path d="M-4.68-15.69h6.39l3.58-2.11H-.74Z" class="roof"/>
+      <path d="M-5-12.86H2v10h-7Z" fill="url(#sashBlue)"/>
+      <path d="M-4.14-12h.46v1.12h-.46zm0 3.15h.46v1.12h-.46zm1.8.67h1.1v1.71h-1.1zm2.87-3.71h.65v2.43H.53zm0 6.27h.65v1.13H.53zm3-5.39h.56v1.18h-.56zm0 5.14h.56v1.21h-.56z" class="gold"/>
+      <path d="M-6.23-13.5h8.72l4-.9M-5.01-15.69h6.73l3.82-2.08M-6-2.62h8.45" class="trim"/>
+      <path d="M-3.96-14.68h4.8M-5.51-13v10m2.49-10v10m2.75-10v10m2.28-10v10" class="iron"/>
+      <path d="M-5.31-1.81H1.7v1.48h-7.01Z" fill="url(#windows)"/>
+      <path d="M-3.86-2v2m2.42-2v2M.1-2v2" class="pen"/>
+    </g>
+    <g id="needle">
+      <path d="M-6.1 0v-9.8h1.5v-6.4h1.18v-3.77h.99v-2.4l2.36-1.15 2.28 1.15v2.4h1.32v3.77h1.41v6.4h1.14v8.04L3.31 0Z" class="wall"/>
+      <path d="M3.31 0v-9.8h-.54v-6.4H1.34v-3.77H.41v-2.4l1.8.02v2.4h1.32v3.77h1.41v6.4h1.14v8.04Z" class="dark"/>
+      <path d="M-4.42-16h6.5v12h-6.5ZM-3.1-19.36H.81v2.7H-3.1Z" fill="url(#sash)"/>
+      <path d="M-3.57-15.55v11.7m2-11.7v11.7m2.32-11.7v11.7" class="line"/>
+      <path d="M-6.05-9.8h2.43m5.52 0h2.03M-5.73-3.3h8.4M-4.62-16.21h7.38M-3.73-20.09h5.5" class="trim"/>
+      <path d="M-5-8.77v4.92M2.7-8.77v4.92M-.13-25.47v4.25" class="silver"/>
+      <path d="M-2-22.19H1.84v1.38H-2Z" class="gold"/><path d="M-.83-22.34v1.78m1.5-1.78v1.78" class="pen"/>
+      <path d="M-5.2-2.6h7.1v2.21h-7.1Z" fill="url(#sashBlue)"/>
+      <path d="M-3.11-2.56H-.56v2.12h-2.55Z" class="brass"/>
+      <circle cx="-.13" cy="-25.48" r=".65" fill="#fb9b6d"/>
+    </g>
+    <g id="blade">
+      <path d="M-7 0v-7h1.96v-7.41h1.28v-7.4l4.33-1.85 5.25 2.25v11h1.25v8.05L3.46 0Z" class="wall"/>
+      <path d="M.57-23.66v18.13l2.89-1.33V0l3.61-2.36v-8.05H5.82v-11Z" class="shadow"/>
+      <path d="M-3.76-21.81v17.16M-2.37-22.4v17.24M-.82-23.1v17.57" class="iron"/>
+      <path d="M-3.05-18.92v13.45M-1.65-20.12v12M-.21-20.7v12.05" class="gilt" style="stroke-dasharray:1.07 1.03"/>
+      <path d="M1.77-21.6v13.74M3.1-21.29v11.36M4.41-20.37v8.1" class="iron" style="stroke-dasharray:1.64 .69"/>
+      <path d="m-3.65-21.5 4.18-1.82 5.21 2.1M-5.24-14.32h1.37M-7.23-6.6h2.42" class="trim"/>
+      <path d="M-4.6-4.05 3.46-7v6.99H-4.6Z" class="veneer"/>
+      <path d="m-4-3.33 6.78-2.41m-6.78 4.2 6.78-2.24" class="gilt" style="stroke-dasharray:.83 .75"/>
+      <path d="M-2-21.04v-2.7M-.13-22.23v-3.11m1.92 4.32v-2.98" class="hair"/>
+    </g>
+    <g id="poplar">
+      <path d="M-2.49-.44 1.66-2.46l3.83 1.08L.31.69Z" fill="#0a1b2a" opacity=".9"/>
+      <path d="M0-.16v-6" class="trim"/>
+      <path d="M-.41-1.9Q-3.5-3-2.05-6.43-1.9-10.9.13-12.34 1.9-10.3 2.13-6.27 3.3-2.73-.41-1.9Z" fill="#204647" stroke="#0b1b2a" stroke-width=".52"/>
+      <path d="M-.48-2.44q-1.17-5.7.61-9.22m-.95 6.72-1.02-2.19M-.86-7.19.75-9.57" class="silver"/>
+      <path d="M.38-4.17 1.94-6.21M.38-5.99l.98-1.42" class="line"/>
+    </g>
+    <g id="elm">
+      <path d="M-2 0Q1-2.38 6.9-1.8L1.09.57Z" class="shadow"/>
+      <path d="M0 0v-4.62M0-1.75l2.13-2.6" class="trim"/>
+      <path d="M-.85-2.25q-3.89.36-3.1-3.32-1.16-2.21 1.33-3.04 1.31-3.86 4.4-1.82 2.56-.2 2.14 2.44 2.4 2.82-.43 4.68Q1.35-1.61-.85-2.25Z" fill="#234955" stroke="#0d1a27" stroke-width=".48"/>
+      <path d="M-3.56-5.99q-.79-1.82 1.63-2.32.32-2.42 3.55-1.96M-.08-5q.3-2.48 2.73-3" class="silver"/>
+      <path d="M-2.92-3.4q2.9.34 3.65-1.69M.95-3.29q2.6-.36 2.85-2.83" class="line"/>
+    </g>
+    <g id="palm">
+      <path d="M-.3 0Q1-6.6-.38-9.2" class="pen"/><path d="M-.8 0Q.51-5.41-.64-8.88" class="trim"/>
+      <path fill="#60887b" stroke="#091c2b" stroke-width=".28" d="M-.69-8.12q-2.83-2.54-5.54.88 1.24-3.99 4.83-2.88-1.12-2.52-3.55-2.38 3.05-.99 4.65 1.93.83-2.94 3.82-3.09-2.44 2.04-2.98 4.05 3.49-2.69 5.48.92-3.46-1.26-5.8.31 3.77.14 3.51 3.67Q1.69-7.27-.41-7.78-3-6.81-3.29-4.23q-1.01-3.09 2.6-3.89Z"/>
+      <path d="M-5.13-8.26q2.5-2.28 4.6-.72M0-9.42q1.36-1.5 3.61-.72M-.41-8.77q.51-2.57-2.16-3.18" class="silver"/>
+    </g>
+    <g id="vault">
+      <path d="M-6.11 0V-4.32a6.11 6.11 0 0 1 12.22 0V0Z" class="pane"/>
+      <path d="M-5.06-.04V-4.51a5.06 5.06 0 0 1 10.12 0v4.47Z" fill="url(#windows)"/>
+      <path class="pen" d="M-5.84-4.2H5.84M-2.51-8.56V-.1M0-9.63V-.1M2.51-8.56V-.1"/>
+      <path class="hair" d="M-6.79-4.2a6.79 6.79 0 0 1 13.58 0"/>
+    </g>
+    <g id="dome">
+      <path d="M-9 0v-2.18a9 9 0 0 1 18 0V0Z" fill="url(#opal)" stroke="#c09861" stroke-width=".55"/>
+      <path d="M-6.04-.1Q-6.16-8.8-.2-11.15M6.04-.1Q6.16-8.8.2-11.15M-2.72-.1Q-2.94-8.8-.2-11.15M2.72-.1Q2.94-8.8.2-11.15M-8.04-5.95H8.04M-6.55-8.1H6.55M-9-3.43H9" class="line"/>
+      <path d="M-9.62 0H9.62M-3.02-10.97H3.02M-8.96-1.23H8.96M0-11.3V-14.15" class="gilt"/>
+      <path d="M-2.24-11.19v-2.25l2.24-1.5 2.24 1.5v2.25Z" class="pane"/>
+      <path d="M-.79-12.94v1.25m1.58-1.25v1.25" class="etch"/>
+      <circle cy="-15.02" r=".77" class="gold"/>
+    </g>
+    <g id="linden">
+      <path d="M-1.8.6 5.37-.68 2.09-1.55-3.31-.55Z" class="dark"/>
+      <path class="trim" d="M0 .32v-4.17"/>
+      <path d="M-1.35-1.35Q-4.83-2.42-2.98-5.1-3.7-10.33.07-10q2.94-.18 2.94 3.71 2.03 3.6-1.52 4.65Z" fill="#285050" stroke="#0c1c2c" stroke-width=".47"/>
+      <path class="silver" d="M-2.13-3.23Q-3.16-4.71-.8-6.51M-2.42-6.23q-.12-2.25 1.97-3.02"/>
+    </g>
+    <g id="rowhouse">
+      <path d="M-4.37 0v-16.18h8.74V0Z" class="wall"/>
+      <path d="M-4.71-16.41H4.71M-4.54-15.36H4.54M-4.42-4.42H4.42M-4.4 0H4.4" class="trim"/>
+      <path d="M-3.21-14.56h6.42v9.13h-6.42Z" fill="url(#headwall)"/>
+      <path d="M-3.28-12.1h5.84M-3.28-8.39h5.84" class="iron"/>
+      <path d="M-.11-.18v-2.21a1.54 1.54 0 0 1 3.08 0v2.21Z" class="pane"/>
+      <path d="M-3.38-3.73h2.19v2.41h-2.19Zm3.87.99h1.94v.89H.49Z" class="gold"/>
+      <path d="M-.52-.49h3.91M-.84.5h4.55M-1.16 1.49h5.19" class="silver"/>
+    </g>
+    <g id="skyspan">
+      <path d="M-11.7-2.55H11.7V2L8.31 5.43H-8.31L-11.7 2Z" class="dark" opacity=".67"/>
+      <path d="M-11.31-1.9H11.31V1.95H-11.31Z" fill="#385869" stroke="#849990" stroke-width=".41"/>
+      <path d="M-10.97 1.45-8.3-1.4-5.48 1.45-2.77-1.4 0 1.45 2.77-1.4 5.48 1.45 8.3-1.4 10.97 1.45" class="line"/>
+      <path d="M-10.98 1.33H10.98M-10.98-1.37H10.98" class="silver"/>
+      <path d="M-11.16-1.31H11.25M-11.16 1.31H11.25" stroke="#ffc577" stroke-width=".83" stroke-dasharray=".83 4.53"/>
+    </g>
+    <g id="platform">
+      <path d="M-6.5-2.21-5-3.09H5l1.5.88v4.42L5 3.09H-5l-1.5-.88Z" fill="#0c1929" stroke="#9d6e4a" stroke-width=".51"/>
+      <path d="M-4.82-2.04H4.82M-4.82 2.04H4.82" class="trim" stroke-dasharray=".46 .46"/>
+      <circle r="3.22" fill="#8d3536" stroke="#fed3a0" stroke-width=".65"/>
+      <circle r="1.66" fill="#ffe8b0"/>
+      <circle r=".88" fill="#a74439"/>
+    </g>
+    <g id="car">
+      <path d="M-10.4 3.56q-1.22-6.79 1.2-8.38H9.2q2.42 1.59 1.2 8.38Z" fill="#8e3635" stroke="#0a1928" stroke-width=".74"/>
+      <path d="M-9-4.84q1.18-2.13 4.27-1.96h9.49Q8-6.97 9-4.84Z" class="wall"/>
+      <path d="M-11-4.53H11M-10.22 1H10.22M-10.22 2.87H10.22" class="gilt"/>
+      <path d="M-9.48-3.88H9.48V-.12H-9.48Z" fill="url(#windows)"/>
+      <path d="M-7-4.07V.19M-4.7-4.07V.19M-2.35-4.07V.19M0-4.07V.19M2.35-4.07V.19M4.7-4.07V.19M7-4.07V.19" class="pen"/>
+      <path d="M-7.14 3.81a1.35 1.35 0 1 0 2.7 0Zm11.58 0a1.35 1.35 0 1 0 2.7 0Z" class="pane"/>
+      <path d="M.92-6.79-5.73-9.51m-1.46-.05h2.99" class="trim"/>
+      <path d="M-10.38 1.86h.91m19 0h.91" class="etch" style="stroke-width:1.3"/>
+    </g>
+    <g id="elevated">
+      <path d="M-4.12-9.55-2.63-11.68H2.69L4-9.55V9.55L2.69 11.68h-5.32l-1.49-2.13Z" fill="#173947" stroke="#77ab9d" stroke-width=".59"/>
+      <path d="M-3.9-7.16h-4.54v-5.82h-1.94v7.73h6.48ZM-4 4.72h-3.93v6.52H-10V2.8h6Z" class="wall"/>
+      <path d="M-9.44-12.73v7.01M-9 3.06v7.87" stroke="#d3af69" stroke-dasharray=".48 .41" stroke-width="1.46"/>
+      <path d="M-3.11-8.69h6.22V8.69h-6.22Z" fill="url(#opal)" stroke="#b6c8ab" stroke-width=".43"/>
+      <path class="line" d="M-3.11-6.6h6.22M-3.11-4.4h6.22M-3.11-2.2h6.22M-3.11 0h6.22M-3.11 2.2h6.22M-3.11 4.4h6.22M-3.11 6.6h6.22"/>
+      <path d="M-1.23-8.96V9.04M1.23-8.96V9.04" class="cyan"/>
+      <path fill="#113444" stroke="#efcc82" stroke-width=".5" d="M0-4.36 3.83 0 0 4.36-3.83 0Z"/><use href="#lozenge" class="light"/>
+    </g>
+  </defs>
+  <path d="M-220-206H288V206H-220Z" fill="#091627"/>
+  <g clip-path="url(#sheet)">
+    <path d="M-213-199H281V199H-213Z" fill="url(#night)"/>
+    <path d="M-213-199H281V199H-213Z" fill="url(#grain)"/>
+    <path d="M-178-176H175V176H-178Z" fill="url(#ground)"/>
+    <path d="M-178-176H175V176H-178Z" fill="url(#grain)"/>
+    <path fill="#254b53" opacity=".53" d="M-114-162h35v35h-35zM30-112h35v35H30zM126-113h35v34h-35zM-16 127H66v35H-16zM79 80h34v33H79z"/>
+    <path fill="#744636" opacity=".22" d="M-162 79h82v34h-82zM-62 78h29v35h-29zM31 31h35v35H31zM78-112h36v34H78zM-162-64h35v33h-35z"/>
+    <path fill="#725062" opacity=".31" d="M-17-17h34v34h-34zM-65 31h34v34h-34zM-65-65h34v34h-34zM-114 32h34v33h-34z"/>
+    <path fill="#08172a" d="M-176-175h352v-5h-352zM-180 175h360v5h-360z"/>
+    <path d="M-181-175H175V175H-181" class="iron"/>
+    <path d="M-181-177H179V177H-181" class="trim"/>
+    <path fill="#162f41" d="M176-177h31v354h-31z"/><path fill="url(#grain)" d="M176-177h31v354h-31z"/>
+    <!-- The paired rules are the pavement and the outside kerb. All axes are street centres. -->
+    <g fill="none">
+      <g stroke="#1e3749" stroke-width="14.75">
+        <path id="network" d="M-176-168H176M-176-120H176M-176-72H176M-176-24H176M-176 24H176M-176 72H176M-176 120H176M-176 168H176M-168-176V176M-120-176V176M-72-176V176M-24-176V176M24-176V176M72-176V176M120-176V176M168-176V176"/>
+      </g>
+      <use href="#network" stroke="#3a5865" stroke-width="13.2"/>
+      <use href="#network" stroke="#13273a" stroke-width="12.5"/>
+      <use href="#network" stroke="#816b50" stroke-width="10.8"/>
+      <use href="#network" stroke="#182e40" stroke-width="10"/>
+      <use href="#network" stroke="#57717a" stroke-width=".34" stroke-dasharray="3.4 3.4" opacity=".48"/>
+      <defs>
+      <g id="turn">
+        <path d="M-11.11-4V-5.5Q-5.5-5.5-5.5-11.11H-4V-4Z" fill="#182e40"/>
+        <path d="M-11.1-5.17H-10Q-5.17-5.17-5.17-10V-11.1" stroke="#816b50" stroke-width=".4"/>
+        <path d="M-11.1-6.44H-10Q-6.44-6.44-6.44-10V-11.1" stroke="#3a5865" stroke-width=".34"/>
+      </g>
+      <g id="crossroad">
+        <use href="#turn"/><use href="#turn" transform="rotate(90)"/><use href="#turn" transform="rotate(180)"/><use href="#turn" transform="rotate(270)"/>
+        <path class="hair" opacity=".54" d="M-3.4-7h6.8M-3.4 7h6.8M-7-3.4v6.8M7-3.4v6.8"/>
+        <path d="M-1.67 0 0-1.02 1.67 0 0 1.02Z" fill="#253e4a" stroke="#8c7350" stroke-width=".37"/>
+      </g>
+      <g id="intersections">
+        <use href="#crossroad" x="-120"/><use href="#crossroad" x="-72"/><use href="#crossroad" x="-24"/>
+        <use href="#crossroad" x="24"/><use href="#crossroad" x="72"/><use href="#crossroad" x="120"/>
+      </g>
+      <g id="outerTurn">
+        <use href="#turn" transform="rotate(180)"/><use href="#turn" transform="rotate(270)"/>
+      </g>
+      <g id="perimeter">
+        <use href="#turn" transform="translate(-168 -168) rotate(180)"/>
+        <use href="#outerTurn" x="-120" y="-168"/><use href="#outerTurn" x="-72" y="-168"/>
+        <use href="#outerTurn" x="-24" y="-168"/><use href="#outerTurn" x="24" y="-168"/>
+        <use href="#outerTurn" x="72" y="-168"/><use href="#outerTurn" x="120" y="-168"/>
+      </g>
+      </defs>
+      <use href="#perimeter"/><use href="#perimeter" transform="rotate(90)"/>
+      <use href="#perimeter" transform="rotate(180)"/><use href="#perimeter" transform="rotate(270)"/>
+      <use href="#intersections" y="-120"/><use href="#intersections" y="-72"/><use href="#intersections" y="-24"/>
+      <use href="#intersections" y="24"/><use href="#intersections" y="72"/><use href="#intersections" y="120"/>
+    </g>
+    <!-- Four suspended galleries radiate from the roof of the Meridian. -->
+    <use href="#skyspan" transform="translate(24 -6) scale(1 .99)"/>
+    <use href="#skyspan" transform="translate(72 6.4) scale(1.13 .89)"/>
+    <use href="#skyspan" transform="translate(55.4 -24) rotate(90) scale(1.15 .83)"/>
+    <use href="#skyspan" transform="translate(49.7 24) rotate(90) scale(1.12 .8)"/>
+    <!-- West bank. The channel begins to bend above the moored packet. -->
+    <g clip-path="url(#riverbank)">
+      <path d="M207-199H281V199H207Z" fill="url(#water)"/>
+      <path d="M207-199H281V199H207Z" fill="url(#tide)"/>
+      <path d="M233-201Q220-183 220-149T221-89C222-52 229-26 229 10Q229 52 228 80T227 148Q226 185 231 198" stroke-width="16" stroke="#091a2b" opacity=".28" fill="none"/>
+      <g fill="none" stroke="#8cb9a8" stroke-width=".4" opacity=".68">
+        <path d="M225-194Q216-174 216-161V-102M216-65V-3M216 20V43M217 58V105M217 146Q215 182 220 196"/>
+        <path d="M219-173Q218-164 218-149M219.5-66V-45M221.5-40V-32M219-16V-1M221 56V84M222 91V102M221 147Q220 166 221.6 175"/>
+        <path d="M227-167V-164Q232-162 232-155V-108Q232-103 227-102M224 1Q229 4 229 9V15Q229 21 224 23M220 42H227Q232 43 232 48T227 54H220M221 104Q233 104 233 111V139Q233 145 225 146"/>
+        <path d="M235-151V-132M236-119V-112M235 45v5M236 109v12M236 132v7M241 119v10" stroke-dasharray="4 1"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#071b2c" stroke-width="3.1" d="M217-198Q212-181 212-170V184Q212 194 213.8 198"/>
+    <path d="M211-177Q206-161 206-152V159L210 179H212V-168L213-177Z" fill="#324b54"/>
+    <path d="M208.95-144V154" class="gilt" style="stroke-width:1.6;stroke-dasharray:.84 1.54"/>
+    <path class="trim" d="M217-198Q212-181 212-170V184Q212 194 213.8 198M206-143V154"/>
+    <path class="silver" d="M211-149V155M214-171V-158M214-66V1M214 57V107M214 145V177"/>
+    <path class="pen" d="M206.3-144h5.64M206.3 154h5.64"/>
+    <!-- The SS Aurelia at her berth. Alongside, lines run to the mooring bits, clear of the ship's boats. -->
+    <g transform="translate(221.6 -130)">
+      <path d="M-9.6-24.7H-7V24H-9.6Z" class="veneer"/>
+      <path d="M-9.01-22.88-3.19-25.21M-8.66-16.21l4.43 3.51M-8.74 12.63l4.51 2.87M-8.63 24.17l6.43 2.43" class="silver"/>
+      <path d="M1-27.7C8.64-21.2 8 19.18 5 25Q1 30.59-3 25C-6 19.18-6.64-21.2 1-27.7Z" opacity=".82" class="shadow"/>
+      <path d="M0-27.83C4.65-23.47 6.39-14.21 6.54-3.41L6.32 16.11Q6.19 27.43 0 27.92-6.19 27.43-6.32 16.11L-6.54-3.41C-6.39-14.21-4.65-23.47 0-27.83Z" fill="#16293c" stroke="#d6925c" stroke-width=".59"/>
+      <path d="M0-25.8C4.47-20.48 5.01-9.86 5.08.08V13Q5.08 25.58 0 25.83-5.08 25.58-5.08 13V.08C-5.01-9.86-4.47-20.48 0-25.8Z" fill="#c9955d"/>
+      <path d="M-3.88-12.98H3.9V15.62H-3.88Z" fill="#d6c6a1" stroke="#263d4c" stroke-width=".64"/>
+      <path d="M-2.89-12.11H2.89V14.97H-2.89Z" class="wall"/>
+      <path d="M-3.44-8.3V11.72M3.44-8.3V11.72" stroke="#c2834a" stroke-width=".84" stroke-dasharray="2 .77"/>
+      <path d="M0-23.87V-13.18M-2.78-18.37H2.78M0 15.91v7.75M-2.83 20.96H2.83" class="line"/>
+      <path d="M-4.57-11.32H4.57v2.78H-4.57Z" fill="#f5d499" stroke="#142a3e" stroke-width=".44"/>
+      <ellipse rx="2.45" ry="3.21" cy="-3.38" fill="#9a3635" stroke="#161f2f" stroke-width=".68"/>
+      <ellipse rx="2.45" ry="3.21" cy="5.15" fill="#9a3635" stroke="#161f2f" stroke-width=".68"/>
+      <path d="M-1.23-2.42v-2.69M-1.23 4.19v2.69" class="gilt"/>
+      <path d="M-5.27-7.03v3.52m0 2V2m0 2v3.52m0 2V13M5.27-7.03v3.52m0 2V2m0 2v3.52m0 2V13" stroke="#edd7a7" stroke-width="1.11" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(255 -121)">
+      <path d="M-21-6.02h13.76L0-8.8 7.24-6.02H21M-16 4.31H-2.3M2.3 4.31H16" class="silver"/>
+      <use href="#star" transform="translate(0 4.31) scale(.68)"/>
+      <text class="river" y=".87" style="font-size:6.13px">SS Aurelia</text>
+    </g>
+    <g transform="translate(248 -41)">
+      <path d="M-25.5-6.88Q0-11.1 25.5-6.88M-23.3-8.54Q0-12.71 23.3-8.54M-27.29 3.31Q0 7.65 27.29 3.31M-23.3 5.59Q0 9.59 23.3 5.59" class="silver"/>
+      <path d="M-4.25-11.36 0-14.77 4.25-11.36 0-8.98Z" class="pane"/>
+      <use href="#lozenge" transform="translate(0 -11.36) scale(.63)" class="gold"/>
+      <text class="district" y="1.31" style="font-size:7.76px;letter-spacing:1.32px;stroke:#123746">RIVERGATE</text>
+    </g>
+    <!-- The Sounding. Ridged back, forked tail, rows of copper scutes and the four barbels under the snout. -->
+    <g transform="translate(248 14.4)">
+      <path class="silver" d="M-19.43 9.62H14.01m1.78 0h8.21M-22.71 11.48H2.26m1.29.84h12.33M-23.76 7.75h11.39m12.49 0h12.05m1.35-.76h9.72"/>
+      <path d="M-15.38 10.29Q-23.47 4.09-19.57.59q-.68 3.8 5.91 5.46-1.83-7.33.85-6.96-1.14 4.77 4.62 7.8Q-4.9 9-15.38 10.29ZM11.58 8.02Q17 2.7 16.7-1.34q2.76 1.53.89 6.36 4.37-1.55 5.12-4Q24 5.86 17 8.02Z" fill="#367379"/>
+      <path d="M-21.16 1.34q-1.37-5.65 1.8-5.88M-17.89 1.01q-1.71-3.83 1-5.67M20.61 1.21q3.66-3.11 1.55-6.39M17.94.13q2.44-3.4.18-6.68" class="cyan"/>
+      <g transform="rotate(-12)">
+        <path d="M-12 1.09Q1.18-11.55 16.57-4.03L23.32-.02 16.43 1.13Q3.48 6.36-11.84 3.11-17.27 7.16-21.68 6.23L-16.45 2.1Q-22.01.71-23.86-5.14-19.15-1.94-12 1.09Z" fill="#b27a4e" stroke="#0a2837" stroke-width=".87"/>
+        <path d="M-12 1.09Q1.18-11.55 16.57-4.03L23.32-.02Q3.3-4.07-12 1.09Z" fill="#705040"/>
+        <path d="M-11.13 2.11Q.79-1.31 17.54.49 5.21 5.13-11.13 2.11Z" fill="#ebc982"/>
+        <path d="M-9.69-.44Q-5.68-2.36-8.36-7.52-.27-6.2 1.12-5.61ZM-2.96 3.07q-1.71 3.58-6.31 3.3l1.91-3.78ZM8.41 1.58Q5.57 7.43-1.41 7.84L3.47 1.47Z" fill="#97623d" stroke="#0b2939" stroke-width=".49"/>
+        <path class="gilt" d="M-9.69-.44Q-1.72-6.98 9.9-5.63M-5.36 3.92l-1.7 1.8M5.31 2.7 1.43 6.56M3.27 2.53.51 5.37M-5.6-5.23l.24 2.51M-3.95-5.05v1.32M-10.58 1.28Q2.57-1.29 12.2-.6M-12.64 1.47-20.64-2.1M-13.28 2.67l-6.61 2.7"/>
+        <path d="M-7.91.4-6.31-1.13-4.92-.32-3.4-1.98-1.87-1.09-.21-2.57 1.32-1.61 3.19-2.92 4.78-1.79 6.3-2.78 8.16-1.8 9.42-2.9 10.88-1.68" fill="#f2ce87"/>
+        <path d="M10.91-5.27Q8.13-1.36 12.12 2.14M12.28-4.39Q10.62-1.52 13.14 1.76M15.67 1.13l-1 1.96M16.46 1.19l-.37 2.62M17.31 1.05l.62 2.12M18.23.82l1.16 1.68" class="line"/>
+        <circle cx="14.8" cy="-2.33" r="1.25" class="dark"/><circle cx="15.16" cy="-2.43" r=".55" class="light"/>
+      </g>
+      <text class="river" y="20.91" style="font-size:5.96px">The Sounding</text>
+    </g>
+    <!-- The liner itself lies beyond the eastern edge of the sheet. A broadside portrait faces the quay. -->
+    <g transform="translate(250 78)">
+      <path d="M-28.42 7.76H26.21M-22.39 9.4H15.17m2.3 0h4.62M-15.84 11.21h11.44m1.59 0h11.44" class="cyan"/>
+      <path d="M-14.17-11.46q-2.75-1.21-2.09-3.52t-4.16-3.41q-6.55-1.59-6.13-4.98 2.32 1.74 7.97 1.83t5.74 5.48l1.27 4.6ZM-4.15-12.44q-6.1-4.23-5.38-6.49t-6.66-4.12q-5.77-1.09-5.62-3.66 3.48 1.73 9.1 1.69T-6-20.94q5.17.23 4.58 4.35ZM6.98-12.81Q1.62-14.28 1-18.09t-8-4.74q-1.81-.97-1.81-3.19Q-6-24.54-1-24.26q3.58.84 4.01 3.54 4.33-.12 5.27 2.89T6.98-12.81Z" fill="#689093" opacity=".52"/>
+      <path class="silver" d="M-5-18.61q-.63-4.1-5.46-4.15m16.79 4.93q-.22-1.35-4.73-1.67M-17-16.24q-.89-1.64-4.73-1.78"/>
+      <path d="M-22.81-1.19V-14.47M16.77-.55V-22.51M13.92-17.32H20.1M-24.72-12.45h4.31M-26.81-1.19l4-13.28 4.28 11.54M8.38-4.13l8.39-16.14 9.9 18.17M16.77-20.27 22.3-4.87" class="silver"/>
+      <path d="M16.77-22.51 21-21.3l-4.23 1.43Z" class="red"/>
+      <g fill="#a63232" stroke="#0c2432" stroke-width=".72">
+        <path d="M-12.56-5.11-15.11-16.11h5.29l2.55 11ZM-2.19-6.26-4.74-17.38H.51L3.1-6.26ZM7.96-6.26 5.41-17.38h5.27l2.57 11.12Z"/>
+      </g>
+      <path fill="#081929" d="M-15.11-16.13h5.29l.7 2.94h-5.29ZM-4.74-17.41H.51l.7 2.94h-5.25ZM5.41-17.41h5.27l.7 2.94H6.11Z"/>
+      <path d="M-14.47-12.74h5.53m4.87-1.24H1.7m4.29 0h5.7" class="gilt"/>
+      <path d="M-21-1.01v-2.4h3v-3.12h7.1v-2.06h26.13v4.08H20v3.5Z" fill="#ecce99" stroke="#0b1929" stroke-width=".63"/>
+      <path d="M-17.59-5.44H14.8M-18.64-2.55h37.66M-9.84-7.45h24.41" stroke="#173342" stroke-width=".94" stroke-dasharray="1.08 .78"/>
+      <path d="M-20.66-4.22H19.45M-11.65-8.76H15.8" class="pen"/>
+      <path d="M-26.27-1.62Q-3.66.18 15-1.82l4.8-2.39 8.34-.41-5.03 9.61-4.82 2.1H-19.5L-25.31 4.2Z" fill="#071522" stroke="#e1ae67" stroke-width=".64"/>
+      <path d="M-26.04-.52Q-.04 1.46 15-1.04L20.14-3.52 27.56-4.01" class="etch"/>
+      <path d="M-23 1.6H16.74l7.4-2.04M-20.14 3.31H15.77" stroke="#ebc489" stroke-dasharray=".67 1.34" stroke-width=".83"/>
+      <path d="M-23.8 4.92H22.88l-5.2 2.08H-19.41Z" fill="#ad4235"/>
+      <path d="M-26.41 7.09h44.6l7.95-2.83" class="silver"/>
+      <use href="#star" transform="translate(21 .63) scale(.6)"/>
+      <text class="river" y="19.53" style="font-size:8.21px">North Star</text>
+    </g>
+    <g transform="translate(224 44.45)">
+      <path d="M-9.11.28-7.36-1.62C-2.61-1.96 2.6-1.73 5.87.17 1.12 2.09-3.46 1.63-7.53 1.46Z" fill="#a35139" stroke="#091e2f" stroke-width=".39"/>
+      <path d="M-5.83-1H.39V.91h-6.22Z" class="pane"/>
+      <path d="M-3.01-.92V1M1.15-.79V.79" class="gilt"/>
+      <path d="M-11.98 1.49H2.96v4.14h-14.94Z" class="veneer"/>
+      <path d="M-10 1.54V5.3M-8 1.54V5.3M-6 1.54V5.3M-4 1.54V5.3M-2 1.54V5.3M0 1.54V5.3M2 1.54V5.3" class="trim"/>
+      <path d="M-12 2.44H1M-12 4.86H1" class="pen"/>
+    </g>
+    <g transform="translate(253 123)">
+      <path d="M-18.32 7.77H16.21M-15.08 9.81H2.24m1.55 0h5.52" class="silver"/>
+      <path d="M-14.48 1.61q12.81.73 23.8-1.08L17-1.18 11.94 5.56Q-.81 9.06-12.15 5.79Z" fill="#7e4035" stroke="#0a1927" stroke-width=".65"/>
+      <path d="M-11.85 3.22Q2.1 4.07 13 .84M-10.32 5.67H9.44" class="gilt"/>
+      <path d="M-8.06 1.65v-4.07h6.45v-2.33h4.29L5.87.74Z" class="glass"/>
+      <path d="M-1.2-4.36H2.38L4.55-.92H-1.2Z" class="light"/>
+      <path d="M-6.3-2.71v-8.65" class="trim"/>
+      <path d="M-6.3-11.36q-1.93-.73-5.38.88l.82 1.98q2.73-1.09 4.56-.81Z" class="red"/>
+      <path d="M-16.65 5.21H-20M-16.51 3.47H-22" class="cyan"/>
+      <text class="river" y="16.83">The Vesper</text>
+    </g>
+    <!-- Blackwater. Fixed stone approach, the keeper's clock and the two counterweighted leaves. -->
+    <g transform="translate(0 -86)">
+      <path d="M212-15h11l14 4v5h12V9h-11v8h-26" fill="#193246" stroke="#759292" stroke-width=".64"/>
+      <path d="M212 9.33H247.16V13H237v4.52H212" class="veneer"/>
+      <path d="M214.1 13.33h21.47M214.1 16.13h21.47M226.23-11.19h10M226.23-7.76h10" class="trim"/>
+      <path d="M228-9.58h6.46m-6.46 21h6.46" stroke="#d9ad74" stroke-width="2.68" stroke-dasharray=".3 .44"/>
+      <path d="M212-5.97H245.5L264.42-19l2.41 3.57L248 1.19v5.02h-36Z" class="wall"/>
+      <path d="M212-5.92h33.89l18.58-13.17M212 1.47h34.47l19.64-17.29M212 5.74h35" class="gilt"/>
+      <path d="M248.41-7.14 251-5.19l-.26-3.82 3.51.99-.67-3.17 3.28.8-.31-2.84 3.07.63-.31-2.66 3.12.39-.32-2.37 2.29.48" class="silver"/>
+      <path d="M286-8l-8.54-9.13-2.41 2.67L286 3.5Z" class="wall"/>
+      <path d="m283.4-9.91-6.18-7.64-2.49 3.17 6.7 10.15M282-7.19l-2.61-.75.82-2.64-2.61-.34 1-2.74-2.14-.02" class="gilt"/>
+      <path d="M216.63 5.41V1.12a11.19 4.82 0 0 1 22.38 0v4.29Z" class="dark"/>
+      <path d="M216.63 4.88V1.12a11.19 4.82 0 0 1 22.38 0v3.76M215-4.78H241" class="trim"/>
+      <path d="M212-1.17h31V1h-31Z" class="pane"/>
+      <path d="M212.41-.21h29.23" stroke="#d39f61" stroke-width=".74" stroke-dasharray=".39 .84"/>
+      <path d="M241.95 7.82V-9.71L244-13.42l3.26 3.71v17.53Z" class="wall"/>
+      <path d="M239.84 6.76v-9.79h8.42v9.79L246.62 9h-5.14Z" class="veneer"/>
+      <path d="M240.14-4.32h8.11M240.14 6.48h8.11M242.44-9.85h4.59" class="gilt"/>
+      <circle cx="244.13" cy="1.37" r="2.63" class="pane"/><circle cx="244.13" cy="1.37" r="1.51" class="brass"/>
+      <path d="M244.13-.03v2.87m-1.37-1.47h2.8" class="pen"/>
+      <path d="M242.77-8.74h3.01v3.3h-3.01Z" fill="#ffc776"/>
+      <path d="M206.66 3.66V-6.72h1.95v-5.71h6.24v5.71h1.77V3.66Z" class="wall"/>
+      <path d="M207.11-12.44h8.95l-4.6-7.33ZM206.16-5.46h11.18M206.16 2.51h11.18" class="pane"/>
+      <use href="#dial" transform="translate(211.61 -8.99) scale(1.17)"/>
+      <path d="M208-1.88h1.57v3.32H208Zm5.3 0h1.52v3.32h-1.52Z" class="gold"/>
+      <use href="#star" transform="translate(211.46 -19.95) scale(.69)"/>
+      <path d="M250.33 5.53h8.6m2.41 0h12.08M251.42 7.28h15m2.27 0h7.37M223-13.38Q228.32-17 234.1-14.02" class="silver"/>
+      <text x="257.38" y="14.52" class="river" style="font-size:6.36px">Blackwater</text>
+      <text x="257.38" y="20.41" class="small" style="letter-spacing:1.34px">BRIDGE</text>
+    </g>
+    <!-- South Point. The other caisson is just off the page, at x=296. -->
+    <g transform="translate(0 184)">
+      <path d="M178 9.7h29v-5.4h39.22v7h-68.22Z" class="dark"/>
+      <path d="M239.81-25.02 220.26-47.49l-4 6.51ZM240.71-25.02 274.31-39.02l-15.78-3.74Z" fill="#80bbb0" opacity=".21"/>
+      <path d="M186-.84Q218-3.29 240-24.18 268-.09 296-24.18M186.11.36Q217.8-2.35 240-22.81 268 1.38 296-22.81" class="gilt"/>
+      <path d="M193-1.34V0M197-1.42V0M201-2.34V0M205-3.51V0M209-4.95V0M213-6.43V0M217-8.19V0M221-10.08V0M225-12.38V0M229-14.77V0M233-17.34V0M237-20.17V0M243-20.17V0M247-17.34V0M251-14.77V0M255-13.69V0M259-12.17V0M263-11.11V0M267-10.85V0M271-10.91V0M275-11.74V0M279-12.54V0" class="silver"/>
+      <path d="M160 8v4.6H205v-5.91h-45Z" fill="#0b2231"/>
+      <path d="M153 .03H281v6.29H153Z" class="wall"/>
+      <path d="M152.91.01H281M152.91 5.91H281M152.91 1.37H281" class="trim"/>
+      <path d="M153.54 5.46 158 1.68l4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78 4.46 3.78 4.45-3.78" class="iron"/>
+      <path d="M154-.22H280" stroke="#f6d693" stroke-width=".92" stroke-dasharray=".8 2.92"/>
+      <path d="M198.3 11.09V5.97h8.85v5.12Zm37.94-.5 1.03-6.71v-25.86h5.56V3.88l1.16 6.71Z" class="veneer"/>
+      <path d="M235.38 10.59h9.33M235.38 4.91h9.33M236.91-2.44h6.15M236.91-18.96h6.15M236.91-21.87h6.15" class="gilt"/>
+      <path d="M238.23-4.15v-13.61M241.77-4.15v-13.61" class="etch"/>
+      <path d="M237.12-22.66h5.76l-1.22-2.01h-3.32Z" class="pane"/>
+      <path d="M238.41-24.67v-2.6L240-31.86l1.59 4.59v2.6Z" class="brass noir"/>
+      <circle cx="240" cy="-25.98" r="1.17" class="light"/>
+      <use href="#lozenge" transform="translate(240 -10.81) scale(1.68)" class="mint"/>
+      <use href="#lozenge" transform="translate(240 -10.81) scale(.79)" class="light"/>
+      <path d="M151-.73v-4.49h48.83l6 4.49Z" class="dark noir"/>
+      <path d="M151.71-4.6H184V-1.6H151.71Z" fill="url(#sash)"/>
+      <path d="M153-1.2h51.67m-18.36-3.71h11.82l4.99 3.71" class="trim"/>
+      <path d="M161-5v4M173-5v4M184-5v4" class="pen" style="stroke-width:1.81"/>
+      <path d="M186.97-3.92h4.21v1.8h-4.21zm6.08 0h4.92l2.31 1.8h-7.23Z" class="gold"/>
+      <text x="261.51" y="-20.39" class="river" style="font-size:5.64px;letter-spacing:.37px">South Point</text>
+    </g>
+    <!-- The crown of the sheet is a continuous elevation, from the Exchange to the flying-boat office. -->
+    <g transform="translate(0 -177)">
+      <path d="M-181 0v-7h4v-7h6v3h4v-5h7v6h3v-8h6v6h8v3h4v-5h7v8h17v-3h4v-4h8v5h3v-3h4v6h12v-4h23v4h7v-7h4v-7h4v2h2v7h4v-4h8v4h13v-6h4v-3h5v8h3v-2H1v-3h3v-3h4v5h2v9h12v-9h18v-4h8v-2h4v10h7v-6h3v8h31v-5h6v-5h7v8h3v-2h8v6h21v-9h6v-2h4v7h9v-7h5v-3h3v14h8v-7h6v9h10v-7h6v9h9v6Z" fill="#1b364a"/>
+      <path fill="url(#sashBlue)" d="M-180-6h20v6h-20Zm23-3h16v9h-16Zm46-2h7v10h-7Zm59 0h11v9h-11Zm38-1H-3v10h-11Zm15-1h7v9H1Zm39-2h13v11H40Zm56 3h9v9h-9Zm45-2h7v11h-7Zm18-2h6v10h-6Z"/>
+      <path d="M-181-1H207" stroke="#986f49" stroke-width=".72"/>
+      <use href="#star" transform="translate(-164 -18) scale(.57)"/>
+      <use href="#star" transform="translate(-98 -15) scale(.43)"/>
+      <use href="#star" transform="translate(-36 -17) scale(.53)"/>
+      <use href="#star" transform="translate(78 -18) scale(.61)"/>
+      <use href="#star" transform="translate(134 -14) scale(.44)"/>
+      <use href="#star" transform="translate(180 -18) scale(.51)"/>
+      <use href="#shop" transform="translate(-175 0) scale(1.02)"/>
+      <use href="#shaft" transform="translate(-163 0) scale(1.02 .87)"/>
+      <use href="#brick" transform="translate(-152 0) scale(1.04 .87)"/>
+      <use href="#linden" x="-145"/>
+      <g transform="translate(-120 0)">
+        <path d="M-19 .45V-7.52L0-16.23 19-7.52V.45Z" class="wall"/>
+        <path d="M-19.82-7.52 0-16.73 19.82-7.52Z" class="pane"/>
+        <path class="trim" d="M-14.7-8.63 0-15.3 14.7-8.63ZM-19-6.23H19M-20 .3H20"/>
+        <path d="M-16.75-5.35V-.63M-13.19-5.35V-.63M-9.63-5.35V-.63M-6.07-5.35V-.63M6.07-5.35V-.63M9.63-5.35V-.63M13.19-5.35V-.63M16.75-5.35V-.63" stroke="#ad8659" stroke-width="1.78"/>
+        <path d="M0-17.8v8.02m-4.5-4.56h9M-4.5-14.34l-1.72 3.4h3.44ZM4.5-14.34l-1.72 3.4h3.44Z" class="gilt"/>
+        <text y="-1.08" class="caption">EXCHANGE</text>
+      </g>
+      <g transform="translate(-72 0)">
+        <path d="M-23 .64V-9.41h4v-3.72H-8v-3.28H8v3.28h11v3.72h4V.64Z" class="veneer"/>
+        <path d="M-22-8.47H22V.29H-22Z" fill="url(#sash)"/>
+        <path d="M-23.42-9.72H23.42M-19.8-13.17H19.8M-23.81.63H23.81" class="gilt"/>
+        <path d="M-17.84-13.13V.11M-10.43-13.13V.11M10.43-13.13V.11M17.84-13.13V.11" stroke="#60464a" stroke-width="1.22"/>
+        <use href="#vault" transform="translate(-14.32 -.38) scale(.61 .83)"/>
+        <use href="#vault" transform="translate(14.32 -.38) scale(.61 .83)"/>
+        <use href="#vault" transform="translate(0 .11) scale(1.35 1.39)"/>
+        <use href="#dial" transform="translate(0 -13.46) scale(1.54)"/>
+        <path d="M-6.71-15.76Q0-21.67 6.71-15.76M-18-11.62h7.26m21.48 0H18" class="gilt"/>
+        <text class="place" y="-4.29" style="font-size:5.39px;stroke-width:2.03">Grand Central</text>
+      </g>
+      <use href="#brick" transform="translate(-41 0) scale(.85 .81)"/>
+      <g transform="translate(-24 0)">
+        <path d="M-15.11 0V-7.02H15.11V0Z" class="wall"/>
+        <path d="M-14.6-6.09H14.6v4.68h-29.2Z" fill="url(#sash)"/>
+        <path d="M-16-7.08H16M-16 .13H16" class="trim"/>
+        <use href="#palm" transform="translate(-10.66 -5.17) scale(.89)"/>
+        <use href="#palm" transform="translate(10.66 -5.17) scale(.89)"/>
+        <use href="#palm" transform="translate(-4.05 -6.4) scale(.73)"/>
+        <use href="#palm" transform="translate(4.05 -6.4) scale(.73)"/>
+        <text class="place" y="-1.96" style="font-size:4.83px">Palm Court</text>
+      </g>
+      <use href="#shop" transform="translate(-3 0) scale(1.02 1.31)"/>
+      <use href="#linden" x="3"/>
+      <g>
+        <path d="M6-1v-8H9v-3h8v-3.11h14V-12h8v3h3v8Z" class="wall"/>
+        <path d="M7-8.12H41v6.29H7ZM11-11.06H37v2.31H11Z" fill="url(#headwall)"/>
+        <path d="M5.86-9.07H42M16-14.84H32M17-13.19H31M7.04-.41H40.1M45.66-.41V-15.04M43.19-14.01H48.21M42.85-12.66H48.55M45.75-14.1Q66-4 83.13-14.1M45.75-12.75Q66-2.66 83.13-12.75M83.13-15.01V-.25" class="trim"/>
+        <text class="place" x="24" y="-3.37" style="font-size:4.79px">Western Wire</text>
+      </g>
+      <path d="M47.22-.36V-7H94v6.64Z" class="wall"/>
+      <path d="M47.21-7.41H94M47.21-.68H94" class="gilt"/>
+      <path d="M49-6.43H92v4.85H49Z" fill="url(#sash)"/>
+      <use href="#car" transform="translate(61 -10.34) scale(.7)"/>
+      <text class="place" x="72" y="-2.14" style="font-size:4.86px">Caravan</text>
+      <use href="#brick" transform="translate(100 0) scale(.93 1.01)"/>
+      <g transform="translate(120 0)">
+        <path d="M-14-1v-8q14-5.15 28 0v8Z" class="wall"/>
+        <path d="M-15.13-9Q0-15.01 15.13-9M-14-.86H14" class="trim"/>
+        <path d="M-14-7H14v5h-28Z" fill="url(#sashBlue)"/>
+        <path fill="url(#foil)" stroke="#0a1726" stroke-width=".48" d="M-12-13.41l1.76-1.34 6.77-.77 4.53-4.26h1.87l-2.01 4.07 6.42.53 3.53-3.03h1.55l-1.88 3.53 3 .54-2.54.68-3.25-.13 1.88 2.21-2.03-.16-2.41-2.08-4.92.55 1.67 5.33H.21l-4.62-5.41-5.74.26Z"/>
+        <text class="place" y="-2.73" style="font-size:4.68px">Coastal Line</text>
+      </g>
+      <use href="#shop" transform="translate(141 0) scale(1.12)"/>
+      <use href="#shaft" transform="translate(152 0) scale(.95 .84)"/>
+      <use href="#rowhouse" transform="translate(163 -.63) scale(1.19 .89)"/>
+      <use href="#shop" transform="translate(173 0)"/>
+    </g>
+    <!-- The older hotel on West Quay and its glass side gallery. -->
+    <g transform="translate(-144 -144)">
+      <use href="#shaft" transform="translate(9.4 3.4) scale(1.06 .88)"/>
+      <use href="#brick" transform="translate(-10 5.31) scale(.88)"/>
+      <path d="M-13 10.48V-3.87H10V10.48Z" class="wall"/>
+      <path d="M-12.46-2.48H9.27V8.27h-21.73Z" fill="url(#headwall)"/>
+      <use href="#dome" transform="translate(-2.76 -3.61) scale(.89)"/>
+      <use href="#vault" transform="translate(-2.76 9.23) scale(.94)"/>
+      <path d="M-13.77-3.4H9.93M-13.66-1.97H9.93M-13.96 9.4H9.93" class="trim"/>
+      <use href="#poplar" transform="translate(12.78 10.42) scale(1.05)"/>
+      <text class="place" y="15.25">Savoy</text>
+    </g>
+    <!-- Winter Garden. The paired palm houses have their own low lanterns. -->
+    <g transform="translate(-96 -144)">
+      <path d="M-15.91 8Q-17.27-15.65-.1-15.7T15.78 8Q-.06 15.63-15.91 8Z" fill="#142f3c" stroke="#427368" stroke-width=".61"/>
+      <use href="#poplar" transform="translate(-13.51 1.3) scale(.88)"/>
+      <use href="#poplar" transform="translate(12.37 .1) scale(.99)"/>
+      <use href="#palm" transform="translate(7.97 -3.18) scale(.78)"/>
+      <path d="M-15 8.21V1.8Q-12.01-3.76-5.3-2.2H5.3Q12.01-3.76 15 1.8v6.41Z" class="glass"/>
+      <path d="M-13.72 7.74V1.22m2.47 6.52V-.9m2.43 8.64v-9.15m22.54 9.15V1.22m-2.47 6.52V-.9M8.82 7.74v-9.15M-14.8 2H14.8M-14.8 5.33H14.8" class="cyan"/>
+      <path d="M-8 9.02V-.5H8v9.52Z" class="wall"/>
+      <use href="#dome" transform="translate(.32 -.47) scale(1.06 .99)"/>
+      <path d="M-6.69 8.67V3.8a6.69 4.06 0 0 1 13.38 0v4.87Z" fill="url(#opal)"/>
+      <path d="M-3.48 9V5.43a3.48 3.48 0 0 1 6.96 0V9Z" fill="url(#windows)" stroke="#081c29" stroke-width=".59"/>
+      <path class="pen" d="M-3.47 5.49H3.47M0 1.86V8.95M-5 .12v8M5 .12v8"/>
+      <path class="gilt" d="M-15 8.14h30M-9.11 9.49H9.11"/>
+      <text class="place" y="15.18" style="font-size:5.11px">Winter Garden</text>
+    </g>
+    <g transform="translate(-48 -144)">
+      <use href="#blade" transform="translate(-6 10.8) scale(1.23 1)"/>
+      <use href="#shaft" transform="translate(5.16 3.61) scale(.96 .91)"/>
+      <use href="#brick" transform="translate(10.3 8.7) scale(.94 .82)"/>
+      <use href="#shop" transform="translate(-3.08 12.47) scale(1.22)"/>
+      <use href="#linden" transform="translate(-12.84 11.78) scale(.83)"/>
+      <use href="#elm" transform="translate(8.01 12.02) scale(.81)"/>
+      <path d="M-15 12.29H14.27L11.82 14.14H-12.54Z" fill="#0d1b2b"/>
+    </g>
+    <g transform="translate(0 -144)">
+      <use href="#needle" transform="translate(3.8 11) scale(1.29 1.03)"/>
+      <use href="#brick" transform="translate(-9 -1) scale(.97 .96)"/>
+      <use href="#rowhouse" transform="translate(-10.62 10.97) scale(.95 .83)"/>
+      <use href="#rowhouse" transform="translate(-2.18 10.97) scale(.96 .68)"/>
+      <use href="#poplar" transform="translate(11.52 11.27) scale(1.1)"/>
+      <use href="#palm" transform="translate(4 12.22) scale(.71)"/>
+      <path d="M-14.82 13.77H12.98" class="iron"/>
+    </g>
+    <g transform="translate(48 -144)">
+      <use href="#shaft" transform="translate(-9.2 -.53) scale(.92 .77)"/>
+      <use href="#blade" transform="translate(8.11 7.26) scale(.98 .81)"/>
+      <path d="M-13 11.28V-2.66h5.1V-7.42H6.87v5.77H10v12.93Z" class="wall"/>
+      <path d="M-11.81-.55H8.32v7.91h-20.13ZM-6.27-6.24H4.73v4.17h-11Z" fill="url(#sashBlue)"/>
+      <path d="M-13.42-2.46H-7.61V-7.8H7.4M-8.9-6.9H7.62M-11.76 2.37H9.4M-11.76 7.72H9.4" class="trim"/>
+      <path d="M-11.17 8.67H8V11h-19.17Z" fill="url(#sash)"/>
+      <path d="M-4.06-4.43H2.44M-10.44.91h4.87m7.78 3.11h5.67" class="gilt" stroke-dasharray="1.08 1.22"/>
+      <use href="#linden" transform="translate(-12.53 13.76) scale(.75)"/>
+      <use href="#shop" transform="translate(10.6 12.19) scale(.91)"/>
+    </g>
+    <g transform="translate(96 -144)">
+      <use href="#needle" transform="translate(-6.77 8.29) scale(.95 .89)"/>
+      <use href="#shaft" transform="translate(12.05 8.19) scale(.65 .99)"/>
+      <path d="M-4.81 10V-9.88l4.8-2.38H9.7V6.72L6.71 10Z" class="wall"/>
+      <path d="M-4.84-9.88H6.33L9.7-12.26H.01Z" class="roof"/>
+      <path fill="url(#sashBlue)" d="M-4-8.56H5.61V8.89H-4Z"/>
+      <path d="M-5-9.88H6.54L9.7-12.27M-5 9.14H6.54M-2.73-8.11V7.86M.71-8.11V7.86M4.16-8.11V7.86" class="trim"/>
+      <path d="M-1.76-6.75h.71v1.43h-.71zm4.1-1.22h.73v1.72h-.73zm0 7.29h.73v1.72h-.73z" class="light"/>
+      <use href="#brick" transform="translate(-9.31 12.41) scale(.85 .83)"/>
+      <use href="#elm" transform="translate(9 12.81) scale(.82)"/>
+      <use href="#shop" transform="translate(0 13.11) scale(.81)"/>
+    </g>
+    <g transform="translate(144 -144)">
+      <use href="#blade" transform="translate(-5.76 11.28) scale(1.35 1.06)"/>
+      <use href="#needle" transform="translate(7.88 10.14) scale(1 .86)"/>
+      <use href="#brick" transform="translate(-2.3 11.63) scale(.94 .99)"/>
+      <use href="#poplar" transform="translate(11.98 13.82) scale(.95)"/>
+      <use href="#poplar" transform="translate(7.27 13.82) scale(.82)"/>
+      <path d="M-15 13.76H14" class="iron"/>
+    </g>
+    <g transform="translate(-144 -96)">
+      <use href="#blade" transform="translate(2.32 8.91) scale(1.28 1.04)"/>
+      <use href="#shaft" transform="translate(-8.51 4.17) scale(.99 .85)"/>
+      <use href="#rowhouse" transform="translate(10.49 10.1)"/>
+      <path d="M-10.52-4.5q7.84 4.8 15.44 0V7.82H-10.52Z" class="wall"/>
+      <path d="M-10.52-4.5q7.84 4.8 15.44 0M-10.52-2.76q7.84 4.8 15.44 0M-10.52.87q7.84 4.8 15.44 0" class="trim"/>
+      <use href="#shop" transform="translate(-5.23 12.44) scale(1.31 .98)"/>
+      <use href="#elm" transform="translate(-12 11.4) scale(.83)"/>
+      <use href="#linden" transform="translate(4.91 12.54) scale(.91)"/>
+    </g>
+    <g transform="translate(-96 -96)">
+      <use href="#needle" transform="translate(7.62 9.59) scale(1.17 1.01)"/>
+      <use href="#brick" transform="translate(-1.5 1.26) scale(1.11 1.18)"/>
+      <use href="#shaft" transform="translate(-9.77 5.66) scale(.86 .9)"/>
+      <use href="#rowhouse" transform="translate(-9.3 11.54) scale(1.07 .73)"/>
+      <use href="#rowhouse" transform="translate(.09 11.54) scale(1.07 .91)"/>
+      <use href="#shop" transform="translate(9.65 11.47) scale(1.04 1.14)"/>
+      <use href="#linden" transform="translate(-3.53 14.33) scale(.81)"/>
+    </g>
+    <g transform="translate(-48 -96)">
+      <use href="#brick" transform="translate(-8 1) scale(1.14 .88)"/>
+      <use href="#shaft" transform="translate(7.47 4.28) scale(1.27 1.08)"/>
+      <path d="M-12.9 12V3.89L-4.11-.86l8.72 4.75V12Z" class="wall"/>
+      <path d="M-13.89 3.96-4.13-1.3l9.9 5.26M-13 4.96H4.23" class="trim"/>
+      <path d="M-12.6 5.8H3.24v5.44H-12.6Z" fill="url(#sash)"/>
+      <path d="M-11.71 5.32v6M-8.01 5.32v6M-4.31 5.32v6M-.61 5.32v6M3.09 5.32v6" class="pen"/>
+      <use href="#shop" transform="translate(10.18 11.63) scale(.97 1.05)"/>
+      <use href="#elm" transform="translate(4 13.85) scale(.83)"/>
+    </g>
+    <!-- The clockmaker's armillary carries a moon and a copper planet. -->
+    <g transform="translate(0 -96)">
+      <use href="#shaft" transform="translate(10 4.55) scale(.81 .88)"/>
+      <use href="#brick" transform="translate(-10.24 4.54) scale(.92 1.1)"/>
+      <path d="M-13 9.72V-1H-7v-7.42H7V-1h6V9.72Z" class="veneer"/>
+      <path d="M-12 .51H12V8.96H-12Z" fill="url(#sash)"/>
+      <path d="M-14.41-1.04H14.41M-13.76 3.11H13.76M-13.76 9.41H13.76" class="gilt"/>
+      <path d="M-4.51 9.36V.56h9.02v8.8Z" class="pane"/>
+      <path d="M-2.65 8.95V1.43h5.3v7.52Z" fill="url(#windows)"/>
+      <path d="M0 3v6" class="pen"/>
+      <circle r="9.35" cy="-5.18" class="trim"/>
+      <use href="#dial" transform="translate(0 -5.18) scale(2.2)"/>
+      <ellipse rx="13.5" ry="4.61" class="gilt" transform="translate(0 -5.18) rotate(-23)"/>
+      <circle cx="10" cy="-12.2" r="1.7" fill="#d36b48" class="noir"/><circle cx="-9.42" cy="1.6" r="1.35" class="light"/>
+      <text class="place" y="15.12">Morrow</text>
+    </g>
+    <!-- The lanterns and high eaves of the Jade Dragon. -->
+    <g transform="translate(48 -96)">
+      <use href="#shaft" transform="translate(-10.16 .52) scale(.85 .81)"/>
+      <use href="#poplar" transform="translate(13 -.87) scale(.97)"/>
+      <path d="M-11.1 9.13V-.86H-8.4V-7H-5.81v-4.47H5.81V-7H8.4v6.14h2.7v9.99Z" fill="#6f3335" stroke="#0a1928" stroke-width=".7"/>
+      <path d="M-10.47.52H10.47V8H-10.47ZM-6.55-7.18h13.1v3.52h-13.1Z" fill="url(#sash)"/>
+      <path d="M-15-4.71Q-12.35-2-4-6.37H4Q12.35-2 15-4.71L11.15-.69H-11.15ZM-11.92-10.24Q-6.37-9.12 0-15.41 6.37-9.12 11.92-10.24L7.95-7.25H-7.95Z" class="glass"/>
+      <path d="M-14.54-4.41Q-10.95-1.31-4.72-4.5M14.54-4.41Q10.95-1.31 4.72-4.5M-10.18-9.21Q-4.6-8.72 0-13.59 4.6-8.72 10.18-9.21" class="cyan"/>
+      <path d="M-11.31.35H11.31M-12.18 8.79H12.18M-8.34-1v10M8.34-1v10" class="gilt"/>
+      <path d="M-4.64 8.69V.25h9.28v8.44Z" class="pane"/>
+      <circle cy="4.33" r="3.22" fill="#47776c" stroke="#d1b478" stroke-width=".46"/>
+      <path d="M-2.44 4.21Q2.27 6.46 2.01 2.46-.11 2.07-1.2 3.27m2.34 1.92-2.4 1.68" class="etch"/>
+      <path d="M-13.42-2.87V4.91M13.42-2.87V4.91" class="trim"/>
+      <ellipse cx="-13.42" cy="3.11" rx="1.59" ry="2.24" fill="#bb4d3d" stroke="#ffc466" stroke-width=".43"/>
+      <ellipse cx="13.42" cy="3.11" rx="1.59" ry="2.24" fill="#bb4d3d" stroke="#ffc466" stroke-width=".43"/>
+      <text class="place" y="15.03">Jade Dragon</text>
+    </g>
+    <g transform="translate(96 -96)">
+      <use href="#brick" transform="translate(9 .48) scale(1 .93)"/>
+      <path d="M-14 9.28V-5.41L0-13.51 14-5.41V9.28Z" class="wall"/>
+      <path d="M-15-5.56 0-14.35 15-5.56Z" class="pane"/>
+      <path d="M-11.77-6.44 0-13.07 11.77-6.44ZM-14.4-4H14.4M-14.4 8.38H14.4M-15.4 9.64H15.4" class="trim"/>
+      <path d="M-12.12-3V7.71M-8.87-3V7.71M-5.62-3V7.71M5.62-3V7.71M8.87-3V7.71M12.12-3V7.71" stroke="#b28c57" stroke-width="1.44"/>
+      <path d="M-12.52-3V7.71M-9.27-3V7.71M-6.02-3V7.71M5.22-3V7.71M8.47-3V7.71M11.72-3V7.71" class="etch"/>
+      <path d="M-3.9 7.72V-3.21h7.8V7.72Z" fill="url(#windows)"/>
+      <path d="M-1.53-3.21V7.72M1.53-3.21V7.72" class="pen"/>
+      <path d="M-4.45-10.65Q-4-8.61-1.34-9.41H1.34Q4-8.61 4.45-10.65 4.47-7.62 2-7.92L.7-5.94H-.7L-2-7.92Q-4.47-7.62-4.45-10.65Z" fill="url(#foil)"/>
+      <text class="place" y="15.07">Argent</text>
+    </g>
+    <g transform="translate(144 -96)">
+      <use href="#shaft" transform="translate(10.74 .85) scale(.77 .91)"/>
+      <use href="#palm" transform="translate(-9 2.01) scale(.96)"/>
+      <path d="M-13.55 9.91V-2.22h4.34Q-7.8-11.47 0-11.47T9.21-2.22h4.34V9.91Z" class="glass"/>
+      <path d="M-13.55-1.29H-8.33Q-6.9-10.09 0-10.09T8.33-1.29H13.55" class="cyan"/>
+      <path d="M-11.41 9.28V4.16a3.09 3.09 0 0 1 6.18 0v5.12M5.23 9.28V4.16a3.09 3.09 0 0 1 6.18 0v5.12" class="pane"/>
+      <use href="#vault" transform="translate(0 9.25) scale(.79 .9)"/>
+      <path d="M-14.11 9.43H14.11M-14.11 7.44h4.58m19.06 0h4.58" class="gilt"/>
+      <path d="M-6.71-6.11-3.41-4.67Q2.66-8.86 6.54-3.64 1.77.96-3.41-3.19L-6.71-1.65Q-5.51-3.59-6.71-6.11Z" fill="url(#foil)"/>
+      <circle cx="4" cy="-4.03" r=".64" class="dark"/>
+      <path d="M-3.21-2.52Q.23 1.77 4.74-1.86" class="cyan"/>
+      <text class="place" y="15.07">Nacre Baths</text>
+    </g>
+    <g transform="translate(-144 -48)">
+      <use href="#brick" transform="translate(-9 1.8) scale(1.08 1.18)"/>
+      <use href="#shaft" transform="translate(10 5.77) scale(.95 .88)"/>
+      <path d="M-13.65 9.69V-2.81H-8V-6.44H8v3.63h5.65v12.5Z" class="veneer"/>
+      <path d="M-12.64.41H-8v7.65h-4.64Zm20.64 0h4.64v7.65H8Z" fill="url(#sash)"/>
+      <path class="trim" d="M-14.66-2.86H14.66M-14.66-1.96H14.66M-7-6.29V9.45M7-6.29V9.45M-14 9.66H14"/>
+      <path d="M-6.41 9.58V-3.75A6.41 6.41 0 0 1 6.41-3.75V9.58Z" class="dark"/>
+      <path d="M-3.21-2.61q-2.72-5.78 3.51-5.73 4.31.07 3.77 4.41l.86 1.37-1.32.36q-.4 2.47-2.54 1.94L1.3 1.9 4 3.06Q.13 5.89-4.81 3.45l3.35-2.23-.08-1.89Z" fill="url(#foil)"/>
+      <path d="M-2.41-3.27Q-.5-3.52.7-6.43q1.94 1.91 3.27 1.74M-3.28-4.11Q-.73-5.03.12-7.82M-2.77-1.79Q-.61-2.45.76-4.36" class="rust"/>
+      <path d="M-8.07 3.48H8.07l4.96 1.95H-13.03Z" class="red noir"/>
+      <path d="M-13.03 5.53H13.03" class="gilt"/>
+      <use href="#star" transform="translate(.2 -12.92) scale(.68)"/>
+      <text class="place" y="15.1">Aurore</text>
+    </g>
+    <g transform="translate(-96 -48)">
+      <use href="#needle" transform="translate(-6.89 8.13) scale(1 .95)"/>
+      <use href="#shaft" transform="translate(6 -.13) scale(.86 .91)"/>
+      <path class="shadow" d="M-15.02 8.13l5.86-3h22.71l2.54 7.62-17 2.43h-14.11Z"/>
+      <path d="M-.79 11.47V-6h12.55v17.47Z" class="wall"/>
+      <path d="M.14-4.54H10.8V9.49H.14Z" fill="url(#sashBlue)"/>
+      <path d="M-1.91-6.11H12.66M-1.91-4.98H12.66M-1.91 2.77H12.66M-1.91 10.95H12.66" class="trim"/>
+      <path d="M1.73-3.92V9.46M5.46-3.92V9.46M9.51-3.92V9.46" stroke="#d99d58" stroke-width="1" stroke-dasharray="1.52 2.94 .91 1.7"/>
+      <use href="#shop" transform="translate(-4.67 11.77) scale(1.34 1.04)"/>
+      <use href="#poplar" transform="translate(-11.6 14.51) scale(.76)"/>
+      <use href="#elm" transform="translate(11.89 13.79) scale(.83)"/>
+    </g>
+    <g transform="translate(-48 -48)">
+      <use href="#shaft" transform="translate(-9.41 5.71) scale(.99 1.1)"/>
+      <use href="#blade" transform="translate(.92 6.1) scale(.87 .8)"/>
+      <path d="M-11.86 9.04V-.41H-6V-5.85H6v5.44h6.1v9.45Z" class="veneer"/>
+      <path class="glass" d="M-7.7 5.8a7.7 7.7 0 0 1 15.4 0Z"/>
+      <path class="gilt" d="M-8.3 6a8.3 8.3 0 0 1 16.6 0M-12.13 6H12.1M-5.77 6A5.77 5.77 0 0 1 5.77 6M-2.94 6A2.94 2.94 0 0 1 2.94 6"/>
+      <path d="M-11 7.1h21.68v1.73H-11Z" fill="url(#sash)"/>
+      <path d="M9-4h9v5H9Z" class="wall"/>
+      <path class="cyan" d="M9-4h9M9 .8h9M11.83-3.51v3.68m2.81-3.68v3.68"/>
+      <path d="M-4-6.24q6.9-.43 8.41-5.6Q4.5-8.3 1.78-6.24q5.45.33 7.22-1.52Q6.73-3.51-4.63-4.28Z" class="gold"/>
+      <text class="rail" y="14.81">LARKSPUR</text>
+    </g>
+    <!-- The loading lane beside the Ruby's diamond sign. -->
+    <g transform="translate(0 -48)">
+      <use href="#shaft" transform="translate(-10 .73) scale(.93 .89)"/>
+      <use href="#brick" transform="translate(6 -.78) scale(1.29 .93)"/>
+      <use href="#shop" transform="translate(10.3 13.7) scale(1.13 1.28)"/>
+      <path d="M-15 11.09V-2.93h11.26v14.02Z" class="wall"/>
+      <path d="M-13.21 4.26h7.44v7.05h-7.44Z" class="dark"/>
+      <path class="gilt" d="M-12 10.95V7.91a2.54 2.54 0 0 1 5.08 0v3.04M-15 3.83h11.54"/>
+      <path d="M-9.52-4.76-6.11-.56-9.52 3.34-12.93-.56Z" fill="#b2383e" stroke="#f8b766" stroke-width=".48"/>
+      <path d="M-12.31-.42h5.58M-10.78-.42l1.27-3.11 1.18 3.11-1.18 3.16Z" class="etch"/>
+      <path d="M5.46-12.27V3.94M5.46-10.63h9.77M5.46 2.25h9.77" class="trim"/>
+      <text class="place" x="-8.72" y="15.28">Ruby</text>
+      <text transform="translate(9.21 0) rotate(-90)" class="small" style="font-size:4.05px;letter-spacing:.22px">BRINDLE LANE</text>
+    </g>
+    <g transform="translate(48 -48)">
+      <use href="#brick" transform="translate(-9.14 2.46) scale(1.05)"/>
+      <use href="#shaft" transform="translate(9.94 1.11) scale(.93 .9)"/>
+      <path d="M-11.38 9.16V-5.42H-7.87v-5.01H8v5.01h3.3V9.16Z" class="wall"/>
+      <path d="M-10.2-4.27H10V8.22h-20.2Z" fill="url(#sashBlue)"/>
+      <path d="M-7.71 8.55V-7.34H7.71V8.55Z" class="pane"/>
+      <path d="M-6.67 8.09V.76a6.67 6.67 0 0 1 13.34 0v7.33Z" fill="url(#windows)"/>
+      <path d="M-5.31-3.03V8.55M-2.77-5.32V8.55M0-5.84V8.55M2.77-5.32V8.55M5.31-3.03V8.55M-7.1 1.8H7.1M-6.81 6.13H6.81" class="pen"/>
+      <path d="M-12 9H12M-7.09-9.67H7.09M-7.09-8.54H7.09" class="gilt"/>
+      <use href="#fan" transform="translate(0 -7.29) scale(.66)"/>
+      <text class="place" y="15.1">Ballroom</text>
+    </g>
+    <g transform="translate(96 -48)">
+      <use href="#blade" transform="translate(8.16 9.44) scale(.98)"/>
+      <use href="#needle" transform="translate(-10.35 7.1) scale(.78 .81)"/>
+      <path d="M-13.46 9.77V-3.6H-8V-8H4v3.95h8.02V9.77Z" class="wall"/>
+      <path d="M-12.36-2.86H11V9.09h-23.36Z" fill="url(#sash)"/>
+      <path d="M-9.57 9.18V-1.12H7.6v10.3Z" class="dark"/>
+      <path class="trim" d="M-14-3.82H-8.01V-8.4H4.35v4.58H12.5M-14 9.22H12.5"/>
+      <path fill="url(#foil)" d="M-1.6 5.79Q-7.89 4.47-7.95-2.43-4.47.44-1.35-.33-5.57-4.39-5.54-10.84-2.39-6.46 1-4.3 3.89-2.31 1.92.94 5.1.08 4.28-4.77 3.51-8.49 7.46-7.26L11.93-5.92 6.17-5.67Q8.64 4.78-.21 5.74l1.92 2.7H.25Z"/>
+      <circle cx="5.98" cy="-6.48" r=".42" class="dark"/>
+      <path class="rust" d="M-5.71-6.63Q-2.68-2.19-.6-1.37M-5.77.79Q-3.5 2.52.49 2.47M-5.16 2.74Q-2.97 4.1-.12 3.92"/>
+      <text class="place" y="15.08">The Heron</text>
+    </g>
+    <g transform="translate(144 -48)">
+      <use href="#shaft" transform="translate(-9 .74) scale(.92 .95)"/>
+      <use href="#needle" transform="translate(3.21 8.46) scale(1.18 .97)"/>
+      <use href="#brick" transform="translate(10.2 8.02) scale(.96 1.19)"/>
+      <path d="M-16 11.3V2.2h12V-1.9H9v13.2Z" class="wall"/>
+      <path d="M-15.16 3.59H7.48v6.98h-22.64Z" fill="url(#headwall)"/>
+      <path d="M-16.1 1.8h12V-2H9.13M-4.1-1.8V10.8M-13.31 11.32H11.7" class="trim"/>
+      <use href="#shop" transform="translate(.24 13.59) scale(.86)"/>
+      <use href="#elm" transform="translate(11.77 14.36) scale(.8)"/><use href="#elm" transform="translate(-9.18 13.77) scale(.95)"/>
+    </g>
+    <!-- West Station's fan clock faces the waiting platforms. -->
+    <g transform="translate(-144 0)">
+      <use href="#shaft" transform="translate(10 -1) scale(.72 .8)"/>
+      <use href="#elm" transform="translate(-12 -3) scale(.84)"/>
+      <path fill="#081727" d="M-16 11-10 7H15L17 10 9 13H-14Z"/>
+      <path d="M-14.7 9.8V-3.6H-9V-5.4H8.6V-4H14.3V9.8Z" class="veneer"/>
+      <path d="M-9-5.08Q0-18.32 9-5.08V2H-9Z" class="glass"/>
+      <path d="M-7-4.86Q0-15.37 7-4.86V.9H-7Z" class="dark"/>
+      <path d="M-5.88.47V-3.2Q0-12.7 5.88-3.2V.47Z" fill="url(#windows)"/>
+      <path d="M0 .3V-7.73M-2.95.3v-6.72M2.95.3v-6.72M-6-2H6M-5-4.6H5M-7.2-5.23 0 .42 7.2-5.23" class="pen"/>
+      <path d="M-14-3H-9.1V9.02H-14Zm23.1 0h4.47V9.1H9.1Z" fill="url(#headwall)"/>
+      <path d="M-15.17-4.11H-9.38Q0-19 9.38-4.11H15.02M-15.28 1.85H14.75M-15.28 9.47H14.75" class="gilt"/>
+      <path d="M-10.3 9.08V-5.1M-8.33 9.08V-6.3M10.3 9.08V-5.1M8.33 9.08V-6.3" class="trim" style="stroke-width:1.14"/>
+      <path d="M-7.47 3h14.9v5.98h-14.9Z" fill="url(#windows)"/>
+      <path d="M-5.21 3v6M-2.54 3v6M0 3v6M2.54 3v6M5.21 3v6" class="pen"/>
+      <path d="M-11.09 3.3h22.18L14.48 5H-14.48Z" class="glass"/>
+      <path class="etch" d="M-14.41 5.2H14.41"/>
+      <use href="#dial" transform="translate(0 -.21) scale(1.29)"/>
+      <use href="#star" y="-12.05"/>
+      <text class="place" y="15.31">West Station</text>
+    </g>
+    <!-- Newspaper office and rooftop ticker. -->
+    <g transform="translate(-96 0)">
+      <use href="#brick" transform="translate(-10 .5) scale(.93)"/>
+      <use href="#shaft" transform="translate(11 2.1) scale(.72)"/>
+      <path class="wall" d="M-11 10V-5h4V-8.1h2v-4.1h9v4.1h2V-5h4v15Z"/>
+      <path fill="url(#sash)" d="M-10.6-4.3h20V2h-20ZM-6.2-7.9h11v2.33h-11Z"/>
+      <path class="trim" d="M-11.5-5h22M-7.45-8.2h13.7M-5.7-12.25H5M-5.2-13.4h9.5M-8.28-5V1M7.28-5V1"/>
+      <path class="pen" d="M-5.71-5V2M5.26-5V2M-3.44-5V2M2.84-5V2"/>
+      <path fill="#dda66e" d="M-12.5 1h23.7l2 1.08v3.28H-14.5V2.08Z"/>
+      <path class="pane" d="M-14 2h28v3h-28Z"/>
+      <path d="M-12.64 3.42H12.7" stroke="#ffc579" stroke-dasharray="1.1 .6 .5 .6 1.8 .6" stroke-width="1.32"/>
+      <path d="M-10 6h20v4.8h-20Z" fill="url(#headwall)"/>
+      <use href="#dial" transform="translate(-.46 -8.89)"/>
+      <use href="#elm" transform="translate(12.79 10.5) scale(.78)"/>
+      <text class="place" y="15.1">The Herald</text>
+    </g>
+    <g transform="translate(-48 0)">
+      <use href="#shaft" transform="translate(-8.89 5.4) scale(1.16 .96)"/>
+      <use href="#blade" transform="translate(6.3 8.2) scale(1.23 .86)"/>
+      <path d="M-12.5 10.35V2.84Q-3-2.39 4.61 1.75L12.6 3.31V10.35Z" class="veneer"/>
+      <path fill="#365e6c" d="M-11.53 9.61V4.16Q-4.56 1.31 3 3.29L11.71 4.11V9.61Z"/>
+      <path d="M-10.28 7.27-5.77 3.73M-9.62 8.63l4.78-3.39M5.58 8.02 9.4 4.87" class="silver"/>
+      <path class="pen" d="M-7.73 3.09v6.64m4.2-7.66v7.66M3.99 2.45v7.28M8.29 3.55v6.18"/>
+      <path d="M-13 4Q-9 .82-2.3.9L13 3.32" class="gilt"/>
+      <path d="M-4.91 9.15v-1.3l1.42-.68L-2.1 5h4.17l1.5 2.09 1.73.43v1.63Z" class="red noir"/>
+      <path d="M-2.55 7.03l.79-1.38h3.47l.8 1.38Z" class="gold"/>
+      <path class="etch" d="M-4.23 8.25h1.16m6.12 0h1.2"/>
+      <text class="place" y="15.12">Monarch</text>
+    </g>
+    <!-- Hotel Nocturne. Copper wings, amber windows, lift and striped crown. -->
+    <g transform="translate(0 0)">
+      <ellipse rx="24" ry="20" cy="-2.5" fill="url(#halo)"/>
+      <path d="M-14 10.6V-1.62H-11.13V-5.3H-8.14V-9.39H-6.08V-12.8L-3-14.12H4.7L8.05-11.9V-7.75H11.15V-4.32H14V9.47L10.27 11.6Z" fill="#0d1c2e" stroke="#da9954" stroke-width=".62"/>
+      <path fill="#4b4351" d="M-13.55 9.9V-.89h2.9v-3.94h3.24v-4h1.76v-3.48h3.67V9.9Z"/>
+      <path fill="#263349" d="M1.93 10V-13.51h2.66l2.99 2V-7.1h2.97v3.32h2.98V9.08l-3.76 1.21Z"/>
+      <path fill="url(#sash)" d="M-12.94 7.53V1.61h2.21v5.92ZM-9.39 7.53V-3.5h2.51V7.53ZM-6.14 7.53V-7.1h2.83V7.53ZM3.7 7.53v-15h2.89v15ZM7.64 7.53V-5H10V7.53Zm3.44 0V-2.29h1.57V7.53Z"/>
+      <path d="M-13.87-.81h3.34v-3.31H-7v-4.19h2.99M3.65-9.41h3.07v3h3.77V-3h2.69M-14 7.92h27.5M-11.9.61h1.58m-2.18 7.94h22" class="trim"/>
+      <path d="M-10.53-4.12V7.28M-7-8.31V7.28M-4-11V7.28M6.72-9.38V7M10.49-6.41V7.32" class="hair"/>
+      <path class="dark" d="M-5.09 7.96V-7.46h1.42v-4.87h7.34v4.87h1.42V7.96Z"/>
+      <path fill="url(#windows)" d="M-3.31 8.08V-8.67h1.23V8.08zm2.53 0v-18h1.56v18zm2.86 0V-8.67h1.23V8.08Z"/>
+      <path d="M-3.51-6.13h7M-3.51-3.61h7M-3.51-1.09h7M-3.51 1.43h7M-3.51 3.95h7M-3.51 6.47h7" class="pen"/>
+      <path d="M-5.94-11.21h11.9V-9.6h-11.9Z" class="red"/>
+      <path d="M-5.94-11.21h11.9M-5.94-9.6h11.9M-13 9.51h24M-2.61-12.45v-2.84M2.61-12.45v-2.84M0-14.02v-4.47" class="etch"/>
+      <path d="M-4.46-12.69v-1.83h1.53v-1.35h5.86v1.35h1.53v1.83Z" class="pane"/>
+      <path d="M-2.21-13.74h4.48" stroke="#ffd992" stroke-width="1.5" stroke-dasharray=".72 .51"/>
+      <path d="M-7.97 8.31h15.9l3 1.88H-10.9Z" class="red noir"/>
+      <path d="M-10.2 10.3h20.4M-7.34 8.99H7.34" class="gilt"/>
+      <use href="#star" transform="translate(0 -17.61) scale(.89)"/>
+      <use href="#palm" transform="translate(-13.28 11.6) scale(.7)"/><use href="#palm" transform="translate(13.28 11.6) scale(.7)"/>
+      <text class="caption" y="3.94" style="font-size:4.13px;letter-spacing:.86px;stroke-width:2">HOTEL</text>
+      <text class="place" y="15.1">Nocturne</text>
+    </g>
+    <!-- Arcadia's rose window and the Meridian palm terrace share a roof. -->
+    <g transform="translate(48 0)">
+      <use href="#shaft" transform="translate(10 -1.22) scale(.74)"/>
+      <use href="#brick" transform="translate(-10 2) scale(.93)"/>
+      <path d="M-12.89 9V-5.64H-9V-8H9v2.36h3.89V9Z" class="wall"/>
+      <path d="M-12-4.88h3.01V7.85H-12zm21 0h3.18V7.85H9Z" fill="url(#sash)"/>
+      <path d="M-8.45 9.2V-1.22A8.45 8.45 0 0 1 8.45-1.22V9.2Z" class="pane"/>
+      <circle cy="-2.1" r="6.15" class="glass"/>
+      <path d="M-5.71-2.1Q0-6.7 5.71-2.1 0 2.5-5.71-2.1M0-7.8Q-4.7-2.1 0 3.6 4.7-2.1 0-7.8M-4.1-6.2 4.1 2M4.1-6.2-4.1 2" class="gilt"/>
+      <use href="#star" y="-2.1"/>
+      <path class="trim" d="M-13.56-5.81H-9.48V-8.59H9.48V-5.81H13.56M-8 .18V8.8M8 .18V8.8M-13.4 4.36h26.8M-14.7 9.28h29.4"/>
+      <path d="M-6.97 5H6.97v3.72H-6.97Z" fill="url(#windows)"/>
+      <path d="M-4.81 5v4M-2.56 5v4M0 5v4M2.56 5v4M4.81 5v4" class="pen"/>
+      <use href="#palm" transform="translate(-6 -8.53) scale(.56)"/><use href="#palm" transform="translate(6 -8.53) scale(.68)"/>
+      <text class="place" y="15.1">Arcadia</text>
+    </g>
+    <!-- A split brass shutter over the observatory. -->
+    <g transform="translate(96 0)">
+      <use href="#shaft" transform="translate(-10.4 4.23) scale(.8)"/>
+      <use href="#brick" transform="translate(10 -.37) scale(.8)"/>
+      <path class="wall" d="M-13.19 10V-3H13V10Z"/>
+      <path fill="url(#headwall)" d="M-12 1H11.89V9H-12Z"/>
+      <path d="M-12-2h24v2h-24Z" class="glass"/>
+      <path fill="url(#opal)" stroke="#d2a05d" stroke-width=".66" d="M-9.86-2.49a9.86 9.86 0 0 1 19.72 0Z"/>
+      <path d="M-6.55-2.53q.25-8.13 5.68-9.62m7.42 9.62Q6.3-10.66.87-12.15M-9.39-5.59H9.4" class="line"/>
+      <path d="M-1.1-2.4 1-12.24 4.34-11.5 3.03-2.4Z" class="dark"/>
+      <path d="M-.09-6.04 10.58-14.38l1.53 2.07-10.24 8.1Z" fill="url(#foil)" class="noir"/>
+      <path d="m9.64-14.22 2.51 3.24M.61-7l2.07 2.8M-12.99-.07H13M-11.75-2.48h23.5M-13.28 8.96H13.3" class="gilt"/>
+      <path d="M-4.11 1v8m2.11-8v8M2 1v8m2.11-8v8" class="iron"/>
+      <use href="#star" transform="translate(-8 -13) scale(.62)"/>
+      <text class="place" y="15.13">Observatory</text>
+    </g>
+    <g transform="translate(144 0)">
+      <use href="#needle" transform="translate(-8.11 9.7) scale(.96)"/>
+      <use href="#blade" transform="translate(1.3 9.26) scale(1.01 .92)"/>
+      <use href="#brick" transform="translate(9.8 7.7) scale(.87 1.28)"/>
+      <path class="wall" d="M-13.5 10.61V1.47h4.87V-2.17H8.59V1.47H13.5v9.14Z"/>
+      <path d="M-7.1 10.61V6.9a7.1 7.1 0 0 1 14.2 0v3.71Z" class="pane"/>
+      <use href="#fan" transform="translate(0 6.71) scale(.61)"/>
+      <path d="M-12 2.42h3.91v6.84H-12zm19.89 0h3.98v6.84H7.89Zm-13 5.2H5.17v2.52H-5.11Z" fill="url(#sash)"/>
+      <path d="M-14.11 1.5h5.35v-3.97H8.76V1.5h5.35M-14.11 10.3H14.11" class="gilt"/>
+      <text class="place" y="15.21">East Gate</text>
+    </g>
+    <g transform="translate(-144 48)">
+      <use href="#shaft" transform="translate(-10 9) scale(.9 1.12)"/>
+      <use href="#blade" transform="translate(6.78 8.46) scale(1.23 .89)"/>
+      <path d="M-14.28 8V-.18H-10v-3.85H1.53V-.18H13V9H-14.28Z" class="wall"/>
+      <path d="M-13 2H12v6.19H-13Z" fill="url(#windows)"/>
+      <path d="M-13 3.76H12M-11 1v7M-8.32 1v7M-5.64 1v7M-2.96 1v7M-.28 1v7M2.4 1v7M5.08 1v7M7.76 1v7M10.44 1v7" class="pen"/>
+      <path d="M-14.6 1.11H13.2M-14.6 8.55H13.2" class="trim"/>
+      <g transform="translate(-4.01 -3)">
+        <path d="M-1.09 2.85H1.09V7h-2.18Z" class="brass"/>
+        <rect x="-3.61" y="-9.58" width="7.22" height="11.76" rx="3.61" class="pane"/>
+        <path class="gilt" d="M-5.34-4v1.14a5.34 5.34 0 0 0 10.68 0V-4M-2.55-6h5.1m-5.1 1.55h5.1m-5.1 1.55h5.1M-2-1.3h4M-1.89-7.51h3.78"/>
+        <path d="M-8.09-8.4q-2.71 4.1-.26 8M7.9-8.67Q10.71-5 8.22-.4M-6.28-7.69Q-8-5-6.36-2m12.72-5.69Q8-5 6.36-2" class="cyan"/>
+      </g>
+      <use href="#elm" transform="translate(12.4 9.32) scale(.8)"/>
+      <text class="place" y="15.08">Radio Hall</text>
+    </g>
+    <!-- Wireless tower opposite the Herald. -->
+    <g transform="translate(-96 48)">
+      <use href="#shaft" transform="translate(10.2 4.28) scale(.92 .76)"/>
+      <use href="#brick" transform="translate(-10.2 7.36) scale(.88 1.23)"/>
+      <path class="wall" d="M-9.5 13V-2L-7-4h9.67l6.21 5.71V13Z"/>
+      <path d="M-8.15-1.58h9.88l5.72 4.23V6H-8.15Z" fill="url(#sashBlue)"/>
+      <path d="M-8 8H7v4.29H-8Z" fill="url(#sash)"/>
+      <path d="M-10 6.4H8.67M-7.27-4.06H2.54L9 1.46M-9.1 7.59H7.62" class="trim"/>
+      <path class="line" d="M-6.4-2.06v7.5M-3.71-2.06v7.5M-1.03-2.06v7.5M1.6-2.06v7.5"/>
+      <path d="M-6.63-4.2-1.56-17 3.57-4.2Zm2.87-7.77H.65l-5.78 4.01H2.2L-3.76-11.97ZM-5.41-7.64 3.57-4.2m-10.2 0 8.37-3.44" class="silver"/>
+      <use href="#star" transform="translate(-1.56 -16.4) scale(.63)"/>
+      <use href="#shop" transform="translate(10.47 12.71) scale(1.12 .93)"/>
+      <use href="#poplar" transform="translate(-12.35 13.37) scale(1.04)"/>
+    </g>
+    <!-- Recital Row. The curved arcade is shown in plan, turning to Lexington. -->
+    <g transform="translate(-48 48)">
+      <use href="#needle" transform="translate(-8.74 8.24) scale(.92 .98)"/>
+      <use href="#shop" transform="translate(-10.3 11.52) scale(.96)"/>
+      <path d="M-2.21-16.14V-8.75A15.96 15.96 0 0 0 13.75 7.21H16.77V-16.14Z" fill="#0e2030"/>
+      <path d="M-.6-16.14V-8.75A14.35 14.35 0 0 0 13.75 5.6H16.77M7.28-16.14V-8.75a6.47 6.47 0 0 0 6.47 6.47H16.77" class="trim"/>
+      <circle r="6.88" cx="2.11" cy="1.17" fill="#111d2c" stroke="#dba258" stroke-width=".61"/>
+      <circle r="5.71" cx="2.11" cy="1.17" class="iron"/>
+      <circle r="4.69" cx="2.11" cy="1.17" class="line"/>
+      <circle r="3.64" cx="2.11" cy="1.17" class="iron"/>
+      <circle r="2.16" cx="2.11" cy="1.17" class="red"/>
+      <circle r=".71" cx="2.11" cy="1.17" class="light"/>
+      <path d="M-3.23 4.12 2 1-1.53 6.26M6.75-3.87 2 1 8.11-.06" fill="#9bc4b0" opacity=".3"/>
+      <path class="gilt" d="M4.16 2.42Q10.91 1.37 10.91-4.76"/>
+      <text class="place" y="15.1">Recital Row</text>
+    </g>
+    <!-- Glasshouse and arcade, with the little southern exit through to Belmont. -->
+    <g transform="translate(0 48)">
+      <use href="#brick" transform="translate(-10.7 -2.33) scale(.79 .93)"/>
+      <use href="#shaft" transform="translate(10.22 -1.27) scale(.82 .81)"/>
+      <path d="M-11.73 1.95V-4.68h23.46v6.63Z" class="wall"/>
+      <path d="M-10.8-1.85a10.8 10.8 0 0 1 21.6 0Z" fill="url(#opal)" stroke="#d59958" stroke-width=".59"/>
+      <path class="line" d="M-7.64-1.97Q-7.41-11.86 0-12.65-3.77-11.69-3.51-1.97M7.64-1.97Q7.41-11.86 0-12.65 3.77-11.69 3.51-1.97M0-12.68V-1.9M-10.18-5.69H10.18M-7.33-9.49H7.33"/>
+      <path d="M-12.57-1.85H12.57M-11.76 1.87H11.76M-10.54-1.43v3.21m3-3.21v3.21m15-3.21v3.21m3-3.21v3.21M-2.25-12.78H2.25" class="gilt"/>
+      <use href="#star" transform="translate(0 -14.55) scale(.72)"/>
+      <path d="M-14 8H-5.71v7.44H-14ZM4.06 8h10.8v7.44H4.06Z" fill="url(#headwall)"/>
+      <use href="#elm" transform="translate(11 14.7) scale(.69)"/>
+      <text class="place" x="-9.69" y="13.19" style="font-size:4.82px">Aster</text>
+      <text class="place" x="8.05" y="13.19" style="font-size:4.82px">Court</text>
+    </g>
+    <!-- The Royale. The broad sunburst follows the stepped parapet of the cinema. -->
+    <g transform="translate(48 48)">
+      <ellipse rx="22" ry="19" fill="url(#halo)"/>
+      <use href="#shaft" transform="translate(10.79 4) scale(.72 .87)"/>
+      <use href="#brick" transform="translate(-9.58 5) scale(.93 1.1)"/>
+      <path d="M-14.8 11V-4.86h3.21v-3.23h3.51v-2.65h3.87v-2.33h8.42v2.33h3.87v2.65h3.51v3.23h3.21V11Z" fill="#773039" stroke="#d49555" stroke-width=".59"/>
+      <path d="M-13.11-4.02V9.46m1.62-13.48V9.46M11.49-4.02V9.46m1.62-13.48V9.46" stroke="#f7c078" stroke-width=".87" fill="none"/>
+      <path d="M-10.33 9.58V-4.36H10.33V9.58Z" class="dark"/>
+      <use href="#fan" transform="translate(0 -1.24) scale(1.03)"/>
+      <use href="#dial" transform="translate(0 -12.31) scale(1.01)"/>
+      <use href="#star" transform="translate(0 -16.67) scale(.55)"/>
+      <path d="M-9.31 9.68V3.04H9.31v6.64Z" fill="url(#windows)"/>
+      <path d="M-7.24 3.4v6.62M-4.73 3.4v6.62M-2.31 3.4v6.62M2.31 3.4v6.62M4.73 3.4v6.62M7.24 3.4v6.62" class="pen" style="stroke-width:1.19"/>
+      <path d="M-13.73-1.53H13.73L11.51 4.51H-11.51Z" fill="#431e2b" stroke="#ffce77" stroke-width=".66"/>
+      <path d="M-12.51-.27H12.51M-11.71 3.54H11.71" class="etch" stroke-dasharray=".52 .69"/>
+      <text font-size="3.56" y="2.88" font-weight="bold" letter-spacing=".61">ROYALE</text>
+      <path class="red" d="M-4.14 10h8.28l3.67 6.22H-7.81Z"/>
+      <path d="M-4.14 10H4.14M-10.5 11.16H-5.3M5.3 11.16H10.5" class="gilt"/>
+      <text class="place" y="15.62">The Royale</text>
+    </g>
+    <!-- The diagonal from the Star Avenue entrance to Mercer is drawn in plan. -->
+    <g transform="translate(96 48)">
+      <use href="#brick" transform="translate(-10 -5) scale(.78 .82)"/>
+      <use href="#shaft" transform="translate(11 9.51) scale(.78 .99)"/>
+      <path d="M-15-2.53-2.44-15H13.3L-15 13.32Z" fill="#234654" stroke="#947554" stroke-width=".5"/>
+      <g transform="rotate(-45) translate(1.1 -1.84)">
+        <path d="M-16.26-6.3H13.5V6.3H-16.26Z" class="glass"/>
+        <path d="M-16.26 0H13.5M-16.26-4.81H13.5M-16.26 4.81H13.5" class="cyan"/>
+        <path d="M-12.5-6.27V6.27M-9-6.27V6.27M-5.5-6.27V6.27M-2-6.27V6.27M1.5-6.27V6.27M5-6.27V6.27M8.5-6.27V6.27M12-6.27V6.27" class="trim"/>
+      </g>
+      <path d="M-1.81 6.2V.63A7.52 7.52 0 0 1 13.23.63V6.2Z" class="pane"/>
+      <path d="M.23 6.03V.74a5.48 5.48 0 0 1 10.96 0v5.29Z" fill="url(#opal)"/>
+      <path d="M.41.86H11M5.71-4.74V6.4M1.72-2.98 5.71.86 9.62-2.98M-2 6.47h15.38" class="pen"/>
+      <use href="#dial" transform="translate(5.71 -5.52) scale(.92)"/>
+      <text class="place" x=".76" y="15.58" style="font-size:5.01px">Mercer Arcade</text>
+    </g>
+    <g transform="translate(144 48)">
+      <use href="#needle" transform="translate(6.82 7.35) scale(.84 .92)"/>
+      <use href="#brick" transform="translate(-9.45 .91) scale(.94 1.19)"/>
+      <use href="#shaft" transform="translate(-1 4.26) scale(.89 .9)"/>
+      <path d="M-14.53 12.73V1.62l8.09 2.01h14l6.92-2.77v11.87Z" class="wall"/>
+      <path d="M-14.4 2.13-6.51 4h14l7-2.77M-14.4 9.87H14.49" class="trim"/>
+      <path d="M-13.74 4.39h5.19v4.68h-5.19Zm7.22.82H7.3v3.86H-6.52Zm15.33-.82H14v4.68H8.81Z" fill="url(#sash)"/>
+      <use href="#elm" transform="translate(-11 14.88) scale(.98)"/>
+      <use href="#poplar" transform="translate(12.21 14.43) scale(.82)"/>
+    </g>
+    <!-- From the flower market on the west to the shipyard on East Quay. -->
+    <g transform="translate(-172 122.63)">
+      <path d="M0 4Q-9 .12-6.76-4.33-5.63-6.16-4.02-5.91-3-8.13-1.74-7.81 0-9.77 1.74-7.81 3-8.13 4.02-5.91 5.63-6.16 6.76-4.33 9 .12 0 4Z" class="glass"/>
+      <path d="M0 2.81-5.47-3.31M0 2.81-2.6-5.48M0 2.81V-6.21M0 2.81 2.6-5.48M0 2.81 5.47-3.31" class="hair"/>
+      <g class="gold">
+        <use href="#lozenge" transform="translate(0 -6) scale(.74)"/>
+        <use href="#lozenge" transform="translate(-2.92 -4.81) rotate(-22) scale(.68)"/>
+        <use href="#lozenge" transform="translate(2.92 -4.81) rotate(22) scale(.68)"/>
+        <use href="#lozenge" transform="translate(-5.19 -3.01) rotate(-38) scale(.68)"/>
+        <use href="#lozenge" transform="translate(5.19 -3.01) rotate(38) scale(.68)"/>
+      </g>
+      <path d="M0 4.73q-3.46-3.17-.22-4.3 1.59-.62.22-2.06-1.32-1.24 1.16-.84Q2.4-1.7 1.63.65 2.9 2.51 0 4.73Z" fill="#70a19d" stroke="#0a1728" stroke-width=".5"/>
+      <path d="M-6.8 4.61H6.8M-4.57 5.81h9.14" class="trim"/>
+      <text x="27.98" y="-.79" class="place" style="font-size:4.85px">Peacock Market</text>
+    </g>
+    <g transform="translate(-144 96)">
+      <use href="#needle" transform="translate(6.87 7.81) scale(1.17 .95)"/>
+      <use href="#shaft" transform="translate(-9.09 4.89) scale(.93 .99)"/>
+      <use href="#rowhouse" transform="translate(-2.76 5.77) scale(.95 .76)"/>
+      <path d="M-14 11.33V.33l4.03-1H9L14 .7v10.63Z" class="wall"/>
+      <path d="M-13.16 3.04H13v7.45h-26.16Z" fill="url(#headwall)"/>
+      <path d="M-12 .54h24l3.39 3.39h-30.78Z" class="red noir"/>
+      <path d="m-9.07.86-1.52 2.81m4.23-2.81-1.09 2.81m4.47-2.81-.6 2.81M0 .86v2.81M3.34.86l.6 2.81M6.36.86l1.09 2.81M9.07.86l1.52 2.81" stroke="#d0a965" stroke-width="1.7"/>
+      <path d="M-15.2 4.19h30.4M-14.21 10.77h28.42" class="trim"/>
+      <use href="#linden" transform="translate(11.03 13.54) scale(.89)"/>
+      <use href="#elm" transform="translate(-12.55 13.7) scale(.78)"/>
+    </g>
+    <g transform="translate(-96 96)">
+      <use href="#blade" transform="translate(-8.1 5.53) scale(.91 .82)"/>
+      <use href="#shaft" transform="translate(9.68 1) scale(.89 .81)"/>
+      <path d="M-13 8.84V-3.46H-8V-6H8v2.54h5v12.3Z" class="wall"/>
+      <path d="M-11.76-2.32h23.52V8H-11.76Z" fill="url(#sash)"/>
+      <path d="M-6.2 8.47V-5.65H6.2V8.47Z" class="pane"/>
+      <path d="M-4.81 8.12V3.36H4.81v4.76Z" fill="url(#windows)"/>
+      <path class="pen" d="M-2.56 3.07v5.46M0 3.07v5.46M2.56 3.07v5.46"/>
+      <path d="M-13-3.17H-8.35V-6.44H8.35v3.27H13M-14.5 8.64h29" class="trim"/>
+      <path d="M-8.04 2.62H8.04l4.72 1.87h-25.52Z" class="red noir"/>
+      <path d="M-11.95 4.53h23.9" class="gilt" stroke-width="1.13"/>
+      <g transform="translate(0 -4.54)">
+        <circle r="6.35" class="pane"/>
+        <path d="M0-2.91Q3.4-7.84 3.16-1.69 9.04-1.01 3.22 1.49 5.91 7.39 0 3.16-5.91 7.39-3.22 1.49-9.04-1.01-3.16-1.69-3.4-7.84 0-2.91Z" fill="url(#foil)"/>
+        <path d="M0-2.91Q3.87-1.88 1.91 1.12T-2.3.83Q-3.06-2.47-.32-1.67T.45.12" class="rust"/>
+      </g>
+      <text class="place" y="15.01">Mayfair</text>
+    </g>
+    <g transform="translate(-48 96)">
+      <path d="M-11.84 1.31-10.73-13.49h2.49L-7.47 1.3Zm6.42 0L-4.37-9.8h2.55L-.74 1.3Z" fill="#774540" stroke="#081828" stroke-width=".66"/>
+      <path d="M-11.13-12.76h3.47m-3.61 1.47h3.75m2.93 2.61h3.1m-3.29 1.44h3.41" class="trim"/>
+      <path d="M-9.51-14.84q2.91-1.86 1.32-3.28Q-11.31-20.87-4-22m.77 11q3.43-1.5 2.13-3.62Q-2.42-16.87 3-18" class="silver" opacity=".74"/>
+      <path d="M-14.39 8.7V-.44l8.73-5.18v5.18l8.73-5.18v5.18l8.73-5.18V8.7Z" class="wall"/>
+      <path d="M-14.88-.31-5.6-5.84V-.31L3.18-5.84V-.31L12-5.84M-14 1h26M-14 8.3h26" class="trim"/>
+      <path d="M-13.6 2.27h10.45v5.6H-13.6Zm11.65 0h12.8v5.6h-12.8Z" fill="url(#windows)"/>
+      <path class="pen" d="M-12 2v6M-10 2v6M-8 2v6M-6 2v6M-14 4.71h12M7 2v6M9 2v6"/>
+      <g transform="translate(3.45 -4.3)">
+        <path d="M-5.49-5.4-2.2-3.7Q0-4.6 2.2-3.7L5.49-5.4 4.41-.07Q4.52 4.73 0 6.93-4.52 4.73-4.41-.07Z" class="pane"/>
+        <circle cx="-2.07" cy="-.87" r="1.84" class="gold"/><circle cx="2.07" cy="-.87" r="1.84" class="gold"/>
+        <circle cx="-2.07" cy="-.87" r=".75" class="dark"/><circle cx="2.07" cy="-.87" r=".75" class="dark"/>
+        <path d="M-.74 1.05H.74L0 2.64Z" class="light"/>
+        <path d="m-2.81 1.83 1.05 1.06.74-.68M1.02 2.21l.74.68 1.05-1.06M-1.64 3.68 0 4.84 1.64 3.68" class="gilt"/>
+      </g>
+      <text class="rail" y="14.62" style="font-size:4.6px;letter-spacing:.29px">S. FOUNDRY</text>
+    </g>
+    <g transform="translate(0 96)">
+      <use href="#shaft" transform="translate(-9.55 8.44) scale(.95 1.12)"/>
+      <use href="#blade" transform="translate(.64 7.21) scale(.86 .87)"/>
+      <use href="#brick" transform="translate(11 3.49) scale(.76 1.06)"/>
+      <use href="#rowhouse" transform="translate(6.74 10.22) scale(1.11 .94)"/>
+      <use href="#shop" transform="translate(-3 12) scale(1.18 .99)"/>
+      <use href="#elm" transform="translate(12.36 12.41) scale(.81)"/>
+      <use href="#palm" transform="translate(-10.78 13.2) scale(.82)"/>
+    </g>
+    <g transform="translate(48 96)">
+      <use href="#needle" transform="translate(-4.79 9) scale(1.21 1)"/>
+      <use href="#shaft" transform="translate(8.84 1.2) scale(.89 .8)"/>
+      <path d="M-14 9.46V-2.61h4.31V-6h4.69v15.46Zm13.01 0V-2.46H13V9.46Z" class="wall"/>
+      <path d="M-13 8.34v-9.6h6.72v9.6ZM.14-.81H12.1v8.92H.14Z" fill="url(#headwall)"/>
+      <path d="M-14-2.54h4.31v-3.52H-4M-1.11-2.61H13M-10.6 9.43H13" class="trim"/>
+      <use href="#shop" transform="translate(-.24 11.73) scale(1.29)"/>
+      <use href="#linden" transform="translate(-10.14 13.42) scale(.88)"/>
+      <use href="#linden" transform="translate(11.95 13.13) scale(.68)"/>
+    </g>
+    <g transform="translate(96 96)">
+      <use href="#brick" transform="translate(-8.69 1.38) scale(1.11 1.02)"/>
+      <use href="#brick" transform="translate(8.51 .7) scale(1.13)"/>
+      <path d="M-13.23 9.43V-3.56Q.06-9.77 13.23-3.56V9.43Z" class="wall"/>
+      <path d="M-12.6 1.06Q0-4.32 12.6 1.06V7.5H-12.6Z" fill="url(#sashBlue)"/>
+      <path d="M-14-3.56Q0-10.32 14-3.56M-14-2.08Q0-8.84 14-2.08M-14 .19Q0-6.57 14 .19M-13.5 8.18h27" class="trim"/>
+      <use href="#vault" transform="translate(0 9.08) scale(.73)"/>
+      <use href="#palm" transform="translate(-10.69 12.58) scale(1.01)"/>
+      <use href="#palm" transform="translate(9.77 13.58) scale(.88)"/>
+      <path d="M-9 13.8H7l5-2H-6Z" fill="#122438"/>
+    </g>
+    <g transform="translate(144 96)">
+      <use href="#shaft" transform="translate(-10 3) scale(.77 1.01)"/>
+      <path d="M-14.5 11V2.74L-10-.03l4.77 2.77L-.42.11l5.31 2.63 5.4-3.07 4.21 3.07V11Z" class="wall"/>
+      <path d="M-13.38 4.49h26.53v4.94h-26.53Z" fill="url(#headwall)"/>
+      <path d="M-14.5 2.74-10-.03l4.77 2.77L-.42.11l5.31 2.63 5.4-3.07 4.21 3.07M-15 10.83h30" class="trim"/>
+      <path d="M-3.44 5.73-1.13-10.41H2.18L4.41 5.73ZM-6.65-6.1V-8.8L15-12.36v2.29Z" class="pane"/>
+      <path d="M-5-8.8.47-16.2 15-12.36M.47-16.2v6M-4.8-8.79l2.24 1.58 1.22-2.14 2.23 1.64 1.26-2.42 2.49 1.48 1.43-2.02L8-9.19l1.5-2.09 1.92 1.42 1.43-2.18M-1.24-5.14 2.8-.59-2.42 4.91M1.9-5.14-1.82-.59l5.53 5.5M12.8-9.59V-5.1" class="gilt"/>
+      <path d="M-2.77-6.12h6.01v3.18h-6.01Z" class="brass noir"/>
+      <g transform="translate(12.74 -2.3)">
+        <path d="M0 0Q-3.27-4.71-.42-4.95 2-4.47 0 0 4.47-3.19 4.78-.21 4 2.13 0 0 3.31 4.65.45 4.92-2.03 4.53 0 0-4.47 3.19-4.78.21-4-2.13 0 0Z" fill="url(#foil)"/>
+        <circle r=".92" class="light"/>
+      </g>
+      <text class="place" y="15.36" style="font-size:5px">Marine Works</text>
+    </g>
+    <g transform="translate(-144 144)">
+      <use href="#shaft" transform="translate(8.88 3.49) scale(.93 1.04)"/>
+      <use href="#brick" transform="translate(-7.6 .56) scale(1.09 1.04)"/>
+      <use href="#rowhouse" transform="translate(-9.28 7.76) scale(1.06 .86)"/>
+      <use href="#rowhouse" transform="translate(0 7.76) scale(1.06)"/>
+      <use href="#rowhouse" transform="translate(9.28 7.76) scale(1.06 .91)"/>
+      <use href="#linden" transform="translate(-5.94 9.92) scale(.87)"/>
+      <use href="#linden" transform="translate(11.98 9.92) scale(.74)"/>
+      <text class="place" y="15.04">Madison Row</text>
+    </g>
+    <g transform="translate(-96 144)">
+      <use href="#needle" transform="translate(2.5 9.48) scale(1.34 .97)"/>
+      <use href="#shaft" transform="translate(-10.46 4.44) scale(.87 .85)"/>
+      <use href="#rowhouse" transform="translate(-4.04 11.46) scale(.91 .84)"/>
+      <use href="#brick" transform="translate(9.21 11.34) scale(.98)"/>
+      <use href="#linden" transform="translate(-11.42 13.67) scale(.91)"/>
+      <use href="#elm" transform="translate(3.5 14.14) scale(.8)"/>
+    </g>
+    <g transform="translate(-48 144)">
+      <use href="#brick" transform="translate(-10.17 .43) scale(.9 1.04)"/>
+      <use href="#brick" transform="translate(7.77 .24) scale(1.11 .86)"/>
+      <path d="M-13.45 8.59V-4.8H13.45V8.59Z" class="wall"/>
+      <path d="M-14.45-4.95H14.45M-14-3.46H14M-14 8.44H14" class="trim"/>
+      <path d="M-12.41-2.35H12.41V7.31H-12.41Z" fill="url(#sashBlue)"/>
+      <path d="M-12.94 7.52V2.2Q0-11.01 12.94 2.2V7.52Z" class="pane"/>
+      <path d="M-10.76 7.11V2.8Q0-8.13 10.76 2.8V7.11Z" fill="#8f423b"/>
+      <path d="M-9.17 7V3.45Q0-5.48 9.17 3.45V7Z" fill="url(#windows)"/>
+      <path d="M-9.12 3.76H9.12M-5.8 1v6M-2.86-.36V7M0-.94V7M2.86-.36V7M5.8 1v6" class="pen"/>
+      <path d="M-13.32-10.8H10.4m-18.5 0v8.43" class="gilt"/>
+      <path d="m-8-5.32 5.2 1.74L-5.27.49-9.39-.48Z" class="dark noir"/>
+      <text class="place" y="15.04">Casting Hall</text>
+    </g>
+    <g transform="translate(0 144)">
+      <use href="#needle" transform="translate(-6.47 11.28) scale(1.31 1.04)"/>
+      <use href="#shaft" transform="translate(4.6 9.88) scale(.93 .86)"/>
+      <use href="#shop" transform="translate(-11.42 11.88) scale(.94)"/>
+      <use href="#shop" transform="translate(-1.17 11.88) scale(.94)"/>
+      <use href="#elm" transform="translate(9.47 10.27) scale(.76)"/>
+      <use href="#poplar" transform="translate(12.78 -.86) scale(.76)"/>
+      <use href="#linden" transform="translate(13.4 13.59) scale(.68)"/>
+    </g>
+    <!-- Riverside Park faces the wheel between the two terraces. -->
+    <g transform="translate(48 144)">
+      <use href="#shaft" transform="translate(8.17 1.34) scale(1.11 .81)"/>
+      <use href="#brick" transform="translate(-2.31 -.31) scale(1 .88)"/>
+      <path d="M-10.41 10.71V-.84H12v11.55Z" class="wall"/>
+      <path d="M-12.37-.54H14.31M-12.37 1H14.31M-12.37 10.65H14.31" class="trim"/>
+      <use href="#vault" transform="translate(-5.4 9.96) scale(.61 .71)"/>
+      <use href="#vault" transform="translate(5 9.96) scale(.61 .71)"/>
+      <use href="#poplar" transform="translate(-12.46 -.31) scale(.91)"/>
+      <use href="#linden" transform="translate(-10.12 14.06) scale(.89)"/>
+      <use href="#linden" transform="translate(12.21 14.06) scale(.89)"/>
+    </g>
+    <g transform="translate(96 144)">
+      <use href="#blade" transform="translate(4.4 6.23) scale(1.31 .9)"/>
+      <use href="#rowhouse" transform="translate(-10.63 6) scale(.9 .97)"/>
+      <path d="M-12.38 12.41V1.97L-.08-4.09 12.38 1.97v10.44Z" class="wall"/>
+      <path d="M-13.45 1.88-.08-4.6 13.45 1.88M-12.38 2.87H12.38M-12.38 11.99H12.38" class="trim"/>
+      <path d="M-11.32 3.98h22.64v7.14h-22.64Z" fill="url(#headwall)"/>
+      <use href="#poplar" transform="translate(-12.24 13.68) scale(.86)"/>
+      <use href="#palm" transform="translate(11.77 13.56) scale(.83)"/>
+    </g>
+    <g transform="translate(144 144)">
+      <use href="#shaft" transform="translate(-10.37 4.32) scale(.75 .84)"/>
+      <use href="#needle" transform="translate(10.81 6.67) scale(.75 .83)"/>
+      <path d="M-15 8.3V2.04H14.71V8.3Z" class="wall"/>
+      <path d="M-13.6 3.19h27v4.03h-27Z" fill="url(#sash)"/>
+      <path d="M-11.62 4.28H12.28l-4.1 4.2H-6.61Z" class="pane"/>
+      <path d="M-12.51 4.3 13.51 3.83M-8.94 6.02 9.52 5.74M-7.43 5.48V-9.63M-.44 4.99V-15.56M6.39 4.48V-8.46M-8.57-8.68H-2.32M-2.09-12H3.23M4.83-7.7H10.3" class="gilt"/>
+      <path d="M-6.76-8.54Q-3.77-2.91-6.76 3.12H-2.21Q-.09-2.93-2.22-8.54ZM.12-11.63Q3.14-3.59.12 2.95h4.46Q6.25-4.1 3.36-11.63ZM6.94-7.24Q9.37-1.47 6.94 2.7h4.38Z" fill="#eddaab" stroke="#5d4639" stroke-width=".51"/>
+      <path d="m-.49-15.01 5 1.17-5 1.13Z" class="red"/>
+      <path d="M-4.91-3.55h3.39M1.39-6.84h2.68M1.39-1.91h3.17" class="trim"/>
+      <text class="place" y="15.13">South Wharf</text>
+    </g>
+    <g transform="translate(0 197)">
+      <path d="M-181-2v-7h9v-7h7v9h5v-8h6v2h7v6h8v-3h6v-6h11v2h22v6h17v-8h14v9h6v-7h19v-3h4v9h12v-2h19V0h65v-8h13v-3h29v-5h14v8h9v-6h24V1H-181Z" fill="#12283c"/>
+      <path d="M-181-1H152M-179-3H-18M62-3H152" class="iron"/>
+      <use href="#shop" transform="translate(-173 -2.42) scale(1.21)"/>
+      <use href="#brick" transform="translate(-162 -2.42) scale(.85)"/>
+      <use href="#linden" transform="translate(-154 -2.38) scale(.94)"/>
+      <!-- A fifty-metre survey bar, with divisions at ten metres. -->
+      <g transform="translate(-147 -6)">
+        <path d="M-4-12H55V4H-4Z" fill="#0e1f32"/>
+        <path d="M0-2H50V.52H0Z" class="pane"/>
+        <path fill="#edc58a" d="M0-2H10V.52H0Zm20 0h10V.52H20Zm20 0h10V.52H40Z"/>
+        <path class="hair" d="M0-3.01V1.8M10-3.01V.81M20-3.01V.81M30-3.01V.81M40-3.01V.81M50-3.01V1.8"/>
+        <text class="small" x="0" y="-4.19">0</text>
+        <text class="small" x="25" y="-4.19" style="letter-spacing:.95px">METRES</text>
+        <text class="small" x="50" y="-4.19">50</text>
+      </g>
+      <use href="#linden" x="-89" y="-2.71"/>
+      <use href="#rowhouse" transform="translate(-82 -3.38) scale(.99 .79)"/>
+      <use href="#rowhouse" transform="translate(-73 -3.38) scale(1.04 .89)"/>
+      <use href="#rowhouse" transform="translate(-64 -3.38) scale(.99 .72)"/>
+      <use href="#shop" transform="translate(-54 -2) scale(1.09 1.32)"/>
+      <use href="#shaft" transform="translate(-43 -2.77) scale(.95 .92)"/>
+      <use href="#brick" transform="translate(-32 -2.56) scale(.88 .83)"/>
+      <use href="#linden" transform="translate(-25 -2.54) scale(1.11)"/>
+      <use href="#palm" transform="translate(-18 -2.31) scale(1.09)"/>
+      <g transform="translate(24 -14.11)">
+        <path fill="#182e41" stroke="#bc915b" stroke-width=".61" d="M-38 12V2H-14v-4h28v4h24v10Z"/>
+        <path d="M-37.2 3h74.4v7.73h-74.4Z" fill="url(#headwall)"/>
+        <path class="gilt" d="M-38.7 1.9h77.4M-38.7 10.67h77.4M-37.5 3h75" stroke-dasharray="1.04 .9"/>
+        <use href="#fan" transform="translate(-24 1.86) scale(.85)"/>
+        <use href="#fan" transform="translate(24 1.86) scale(.85)"/>
+        <g transform="translate(0 -1.69)">
+          <circle r="13.61" fill="#132a42" stroke="#d29857" stroke-width=".64"/>
+          <circle r="12.02" class="etch"/>
+          <circle r="9.64" class="trim"/>
+          <circle r="7.64" class="silver"/>
+          <path d="M0-13V13M-13 0H13M-9.19-9.19 9.19 9.19M9.19-9.19-9.19 9.19M-4.97-12.01 4.97 12.01M-12.01-4.97 12.01 4.97M-4.97 12.01 4.97-12.01M-12.01 4.97 12.01-4.97" class="trim"/>
+          <circle r="10.84" stroke="#ffc66d" stroke-width=".69" stroke-dasharray=".59 .83" fill="none"/>
+          <g id="cabs">
+            <path d="M-1.49-14.97h2.98l-.26 2.85h-2.46Z" fill="#a7413b" stroke="#ffd187" stroke-width=".44"/>
+            <path d="M-.79-13.84H.79" stroke="#ffdc93" stroke-width=".8"/>
+          </g>
+          <use href="#cabs" transform="rotate(22.5)"/><use href="#cabs" transform="rotate(45)"/><use href="#cabs" transform="rotate(67.5)"/>
+          <use href="#cabs" transform="rotate(90)"/><use href="#cabs" transform="rotate(112.5)"/><use href="#cabs" transform="rotate(135)"/><use href="#cabs" transform="rotate(157.5)"/>
+          <use href="#cabs" transform="rotate(180)"/><use href="#cabs" transform="rotate(202.5)"/><use href="#cabs" transform="rotate(225)"/><use href="#cabs" transform="rotate(247.5)"/>
+          <use href="#cabs" transform="rotate(270)"/><use href="#cabs" transform="rotate(292.5)"/><use href="#cabs" transform="rotate(315)"/><use href="#cabs" transform="rotate(337.5)"/>
+          <path d="M-7.11 13.08 0-.49 7.11 13.08H4.54L0 2.9-4.54 13.08Z" class="pane"/>
+          <circle r="3.09" class="pane"/><use href="#star"/>
+        </g>
+        <path d="M-19.21 6.74 0 4.41l19.21 2.33v5.37H-19.21Z" fill="#69313b" stroke="#edbe75" stroke-width=".45"/>
+        <text class="place" y="11.49" style="fill:#ffe2a9;stroke:#552335">The Empress</text>
+      </g>
+      <use href="#palm" transform="translate(68 -2.17) scale(1.16)"/>
+      <use href="#shop" transform="translate(78 -2) scale(1.02)"/>
+      <use href="#shaft" transform="translate(89 -2.41) scale(.96 .96)"/>
+      <use href="#brick" transform="translate(100 -2.11) scale(.87)"/>
+      <use href="#linden" transform="translate(108 -2.11)"/>
+      <path d="M112-2v-9.34h17.31V-2Z" class="wall"/>
+      <path d="M115.32-6v-6.24a4.99 4.99 0 0 1 9.98 0V-6Z" fill="url(#foil)" stroke="#0e1e30" stroke-width=".51"/>
+      <circle cx="120.31" cy="-11.63" r="3.35" class="pane"/>
+      <path d="M117.58-11.63h5.57M120.31-14.56v5.86" class="trim"/>
+      <text x="120.3" y="-2.44" class="small">DEEP SEA</text>
+      <use href="#brick" transform="translate(137 -1.09) scale(.97 .83)"/>
+      <use href="#linden" x="146" y="-1.27"/>
+    </g>
+    <!-- East Quay and the narrow strip of riverside property. Only the arcade at z=48 runs through to the pier. -->
+    <g>
+      <path d="M177-175H205V42H177ZM177 54H205V176H177Z" fill="#10243a"/>
+      <g transform="translate(191 -158)">
+        <use href="#shaft" transform="translate(-7 -7.58) scale(.84 .96)"/>
+        <use href="#brick" transform="translate(9 -5.27) scale(.92)"/>
+        <path d="M-1.22-24.47 22.45-38.71 29-34.52 1.36-24.11ZM-1.22-24.47 27.18-26.69 24.62-22.61Z" fill="#dcb572" opacity=".34"/>
+        <path d="M-7.74 3.24-4.84-20.42H4.89L7.74 3.24Z" fill="#dfbf8a" stroke="#081724" stroke-width=".81"/>
+        <path d="m-.34 3.05.61-23.12H4.37L7.08 3.05Z" fill="#946c4c"/>
+        <path d="M-6.37-6.7 5.91-11.68l.76 5.15-13.86 5.24ZM-5.31-15.64l8.08-3.88h1.88l.41 3.8L-5.97-11Z" class="red"/>
+        <path d="M-7.42-18.48H7.42M-8.41 3.54H8.41M-4.92-26.97h9.84L0-32.06Z" class="pane"/>
+        <path d="M-4.5-26.57h9v6.14h-9Z" fill="url(#windows)" stroke="#091826" stroke-width=".54"/>
+        <path class="line" d="M-1.83-26.41v6.04M1.83-26.41v6.04"/>
+        <path d="M-6.17-20.42H6.17M-5.97-27.23H5.97M0-31.98v-3.01" class="gilt"/>
+        <use href="#star" transform="translate(0 -23.69) scale(.91)"/>
+        <text class="place" y="9.51" style="font-size:4.88px">East Light</text>
+      </g>
+      <path d="M178-146H204M178-99H204M178-49H204M178-2H204M178 88H204M178 139H204" class="iron"/>
+      <g transform="translate(191 -116)">
+        <use href="#brick" transform="translate(-8.11 -6.8) scale(.91 1.3)"/>
+        <use href="#shaft" transform="translate(5.96 -6.51) scale(.94 1.09)"/>
+        <path d="M-13 .73V-6.57H13V.73Z" class="wall"/>
+        <path d="M-11.61-9.44H11.61L9.81-4.16H-9.81Z" class="red noir"/>
+        <path d="M-11.42-8.77H11.42M-10.81-7.03H10.81" class="trim"/>
+        <path d="M-6.64-10.48v-3.16H6.64v3.16Z" fill="url(#sash)"/>
+        <path d="M-9.43-4.44.36-7.02 9.31-4.44 5.61 5.21.36 8.14-6.07 5.21Z" class="pane"/>
+        <path d="M.36-6.18V7.44M-8.2-2.11.36-4.41 8.07-2.11M-7.53.08.36-2.22 7.37.08" class="trim"/>
+        <path d="M-6.35 2.05-1.54.82M2.3.82 6.29 2.05" class="etch" stroke-dasharray=".61 .91" style="stroke-width:1"/>
+        <text class="place" y="13.52">Palace</text>
+      </g>
+      <g transform="translate(191 -67)">
+        <use href="#shaft" transform="translate(-8 -7.88) scale(.89 .95)"/>
+        <use href="#poplar" transform="translate(11.12 -9) scale(1.05)"/>
+        <path d="M-13.5 8V-5.41Q0-11.81 13.5-5.41V8Z" class="wall"/>
+        <path d="M-12 1.17H11.57V7.7H-12Z" fill="url(#sash)"/>
+        <path d="M-13.5 8H13.5M-13.5 1.07H13.5" class="gilt"/>
+        <circle cy="-5.57" r="10.87" class="glass"/>
+        <path d="M.09 4.44A9.1 9.1 0 1 1 8-9.82 7.6 7.6 0 1 1-4.27-.93 5.4 5.4 0 1 1 3.73-8 3.75 3.75 0 1 1-1.47-3 2.41 2.41 0 1 1 .48-6.83" fill="none" stroke="#e4bd7c" stroke-width=".87"/>
+        <path d="M-5.61 2-3.91-1.04M-8.67-.41-5.29-3.47M-9.42-5.88-5.73-6.24M-7.71-10.37-4.13-8.96M-3.57-13.2-1.21-10.27M.63-13.89 1.21-10.16M5.11-13.11 3.29-9.41M7.43-9.19 4.58-7.98" class="hair"/>
+        <text class="place" y="14.1" style="font-size:4.84px">Shell Baths</text>
+      </g>
+      <g transform="translate(191 -21)">
+        <use href="#needle" transform="translate(4.62 2) scale(1.15 1.11)"/>
+        <use href="#shaft" transform="translate(-7.48 0) scale(.94 .9)"/>
+        <use href="#brick" transform="translate(7.59 12.81) scale(.92 1.25)"/>
+        <use href="#shop" transform="translate(-8 8.88) scale(1.15)"/>
+        <use href="#elm" transform="translate(-7.03 15.84) scale(.79)"/>
+        <use href="#poplar" transform="translate(11.22 16.06) scale(.82)"/>
+      </g>
+      <g transform="translate(191 24)">
+        <use href="#rowhouse" transform="translate(-8.71 -6) scale(.93 .85)"/>
+        <use href="#brick" transform="translate(.03 -6.6) scale(.86)"/>
+        <path d="M-14 15.76V-1.45L-3.56-7.18 9.13-1.45V15.76Z" class="wall"/>
+        <path d="M-14.6-1.34-3.46-7.9 9.76-1.34M-14.23 2.57H9.62M-14.44 13H9.7" class="trim"/>
+        <path d="M-13.06 3.54H7.95v8.99h-21.01Z" fill="url(#headwall)"/>
+        <path d="M-13.76 2.73H8.67l2.48 3.48H-15Z" class="red noir"/>
+        <path d="m-10.19 3-1.42 3M-7.13 3l-.84 3M-4.09 3v3M-.76 3v3M2.46 3l.64 3m2.64-3 1.05 3" stroke="#dda65e" stroke-width="1.7"/>
+        <path d="M13.7-22.19V13H9.72v-35.19Z" fill="#274657" stroke="#a07e51" stroke-width=".48"/>
+        <path d="M13.7-20.19h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4m4 3h-4" class="hair"/>
+        <path d="M15-21Q20-16.21 20-13.8T15-5.31Q20-1.04 20 2.15t-5 6.86" class="trim"/>
+        <path d="M15-21Q20-16.21 20-13.8T15-5.31Q20-1.04 20 2.15t-5 6.86" stroke="#ffc272" stroke-width="1.19" stroke-dasharray=".7 1.98" fill="none"/>
+      <text class="place" x="-1.61" y="-4.15" style="font-size:4.8px">Lanternfish</text>
+        <text class="place" x="-1.87" y="14.61" style="font-size:5.2px">Market</text>
+      </g>
+      <path d="M212.1 3.01H220.21V18.51H212.1" class="veneer"/>
+      <path d="M213 3.68h6.31v14.25H213Z" fill="url(#headwall)"/>
+      <path d="M220.61 6.44q1.51-3.56 3.93-.39l-.55 8.42-1.92 2.1-1.81-2.67Z" class="pane"/>
+      <path d="M220.62 7H224v5.87h-3.38Z" class="cold"/>
+      <path d="M177 42H205V54H177Z" class="wall"/>
+      <path d="M177 43.93H205M177 52.07H205M178 41H204M178 55H204" class="trim"/>
+      <path d="M182 44v8m3.6-8v8m3.6-8v8m3.6-8v8m3.6-8v8m3.6-8v8" class="iron"/>
+      <text x="192" y="60.47" class="small" style="letter-spacing:.57px">RIVER PIER</text>
+      <g transform="translate(191 84)">
+        <use href="#shaft" transform="translate(-6.72 0) scale(1.06 1.03)"/>
+        <use href="#brick" transform="translate(5 -2.18) scale(1.22 1.12)"/>
+        <use href="#shop" transform="translate(-1.46 1.86) scale(1.22 .86)"/>
+      </g>
+      <g transform="translate(191 116)">
+        <use href="#needle" transform="translate(4.5 1.57) scale(.89 1.04)"/>
+        <use href="#shaft" transform="translate(-8.12 -.79) scale(.85 .93)"/>
+        <path d="M-12.82 13.51V-1.13L-4.16-6.19 3.24-1.88l5-2.91 5.31 4.64v13.66Z" class="wall"/>
+        <path d="M-12.82 1.52h25.87v10h-25.87Z" fill="url(#sashBlue)"/>
+        <path d="M-13.41-1.26-4.03-6.58 3.24-2.01 8-5.3 14-.81M-13.82 1H13.81M-13.7 12.19H13" class="trim"/>
+        <use href="#shop" transform="translate(5 16.46) scale(1.44)"/>
+        <use href="#elm" transform="translate(-8.89 17.41) scale(.91)"/>
+      </g>
+      <path d="M212 109h15.93v32H212" class="veneer"/>
+      <path d="M214 111h11.68v28H214Z" fill="url(#headwall)"/>
+      <path d="M216.23 112.81v23.23M221.44 112.81v23.23M226.11 111.53v26.61" class="trim"/>
+      <path d="M214 121h10.32v10.02H214Z" class="roof"/>
+      <path d="M215.62 126.02h17.04M218.43 123.01l13.09 3.01-13.09 3.08Z" class="gilt"/>
+      <use href="#brick" transform="translate(184 158.09) scale(1.18 1.13)"/>
+      <use href="#shaft" transform="translate(197 161.63) scale(.99 .99)"/>
+      <use href="#shop" transform="translate(189 171.17) scale(1.54 1.18)"/>
+      <use href="#poplar" transform="translate(201 172) scale(.91)"/>
+      <use href="#linden" transform="translate(179 172) scale(.86)"/>
+    </g>
+    <!-- Short pedestrian cuts are in plan. Each gold dot begins on the pavement. -->
+    <g fill="none">
+      <g stroke="#081725" stroke-width="3.47">
+        <path id="passages" d="M.5-31V-43.82L-3.36-53.67V-65M30-5.1H41.47M-44.59 30.8V39.31A9.59 9.59 0 0 0-35 48.9H-30.88M103.8 30.6 78.6 55.8M-17 51.15-1.74 52.9H17M-1.74 52.9-2 65M-17-8.2H-1V-17M175 48H227"/>
+      </g>
+      <use href="#passages" stroke="#9e845a" stroke-width="2.28"/>
+      <use href="#passages" stroke="#183242" stroke-width="1.81"/>
+      <use href="#passages" stroke="#ffdf97" stroke-width="1.17" stroke-dasharray=".22 2.06" stroke-linecap="round"/>
+      <use href="#lozenge" x="-.5" y="-8.2" class="gold"/>
+      <use href="#lozenge" x="-1.74" y="52.9" class="gold"/>
+    </g>
+    <!-- Line 24 serves seven islands. The elevated has two platforms, with stairways to the west. -->
+    <g transform="translate(0 24)">
+      <path d="M-179 0H179" fill="none" stroke="#0a1726" stroke-width="4.96"/>
+      <path d="M-179 0H179" fill="none" stroke="#553641" stroke-width="3.88" stroke-dasharray=".78 1.18"/>
+      <path d="M-179-1.32H179M-179 1.32H179" fill="none" stroke="#ee8658" stroke-width=".62"/>
+      <path d="M-145 0H145" fill="none" stroke="#b74839" stroke-width="2.26"/>
+      <path d="M-145 0H145" fill="none" stroke="#ffb671" stroke-width=".43"/>
+      <use href="#platform" x="-144"/><use href="#platform" x="-96"/><use href="#platform" x="-48"/>
+      <use href="#platform"/><use href="#platform" x="48"/><use href="#platform" x="96"/><use href="#platform" x="144"/>
+      <g transform="translate(-72 0)">
+        <path d="M-16-3.84h32L19 0l-3 3.84H-16L-19 0Z" fill="#783037" stroke="#f8b072" stroke-width=".56"/>
+        <text y="1.88" class="caption" style="stroke:#612937;letter-spacing:1px;fill:#ffe7ad">LINE 24</text>
+      </g>
+      <use href="#car" transform="translate(120 -.24) scale(.72)"/>
+      <g id="starName" transform="translate(-120 0)">
+        <path d="M-17.56-3.51h35.12L19.66 0l-2.1 3.51h-35.12L-19.66 0Z" fill="#161f30" stroke="#ec9c62" stroke-width=".46"/>
+        <text y="1.65" class="caption" style="font-size:4.71px;fill:#ffdda2;stroke:none;letter-spacing:.51px">STAR AVENUE</text>
+      </g>
+      <use href="#starName" x="192"/>
+    </g>
+    <g transform="translate(-24 0)">
+      <path d="M0-179V179" stroke="#081927" stroke-width="5.21"/>
+      <path d="M0-179V179" stroke="#467e80" stroke-width="4.47" stroke-dasharray=".69 1.27"/>
+      <path d="M0-179V179" stroke="#306966" stroke-width="3.12"/>
+      <path d="M-1.36-179V179M1.36-179V179" stroke="#9ce4c9" stroke-width=".58"/>
+      <path d="M0-179V179" stroke="#67a999" stroke-width=".47"/>
+      <use href="#elevated" y="-48"/><use href="#elevated" y="96"/>
+      <g transform="translate(0 -144) rotate(-90)">
+        <path d="M-16-3.84h32L19 0l-3 3.84H-16L-19 0Z" fill="#204f53" stroke="#91cdb5" stroke-width=".56"/>
+        <text y="1.83" class="rail" style="font-size:4.27px;stroke:#153742;letter-spacing:.52px">THE LARK</text>
+      </g>
+      <g transform="translate(0 144) rotate(-90)">
+        <path d="M-16-3.84h32L19 0l-3 3.84H-16L-19 0Z" fill="#204f53" stroke="#91cdb5" stroke-width=".56"/>
+        <text y="1.83" class="rail" style="font-size:4.27px;stroke:#153742;letter-spacing:.52px">THE LARK</text>
+      </g>
+      <path class="gilt" style="stroke-width:.7" d="M-2.82 16v16M2.82 16v16"/>
+      <path d="M-2.82 16 2.82 20.1-2.82 24 2.82 28.1-2.82 32M2.82 16-2.82 20.1 2.82 24-2.82 28.1 2.82 32" class="hair"/>
+    </g>
+    <!-- Each avenue is named again across the railway lines. -->
+    <g class="road">
+      <text x="-108" y="-166">NORTH QUAY</text><text x="96" y="-166">NORTH QUAY</text>
+      <text x="-48" y="-118">VANDER</text><text x="96" y="-118">VANDER</text>
+      <text x="-96" y="-70">ORCHARD</text><text x="48" y="-70">ORCHARD</text>
+      <text x="-96" y="-22">CROWN</text><text x="96" y="-22">CROWN</text>
+      <text x="-96" y="74">BELMONT</text><text x="96" y="74">BELMONT</text>
+      <text x="-96" y="122">MONROE</text><text x="96" y="122">MONROE</text>
+      <text x="-96" y="170">RIVERSIDE</text><text x="96" y="170">RIVERSIDE</text>
+      <g transform="rotate(-90)">
+        <text x="96" y="-166">WEST QUAY</text><text x="-93.25" y="-166">WEST QUAY</text>
+        <text x="96" y="-118">MADISON</text><text x="-96" y="-118">MADISON</text>
+        <text x="96" y="-70">GRAND</text><text x="-96" y="-70">GRAND</text>
+        <text x="96" y="-18.8" style="font-size:5.1px;letter-spacing:.63px">LEXINGTON</text>
+        <text x="-49" y="-18.8" style="font-size:5.1px;letter-spacing:.63px">LEXINGTON</text>
+        <text x="96" y="26">PARK</text><text x="-96" y="26">PARK</text>
+        <text x="96" y="74">MERCER</text><text x="-96" y="74">MERCER</text>
+        <text x="96" y="122">MONTROSE</text><text x="-96" y="122">MONTROSE</text>
+        <text x="96" y="170">EAST QUAY</text><text x="-96" y="170">EAST QUAY</text>
+      </g>
+    </g>
+    <text x="248" y="-7.22" class="river">Vesper Reach</text>
+    <use href="#rose" transform="translate(253 -161) scale(.91)"/>
+    <g transform="translate(-196 0)">
+      <path d="M-16-198H15V198H-16Z" fill="#091829"/>
+      <path d="M-14-197H12V197H-14Z" fill="url(#grain)"/>
+      <path d="M-14-176V176M12-197V197M14.6-198V198" class="trim"/>
+      <path d="M-12-127V-90L-8-86V86L-12 90V127M10-127V-90L8-86V86L10 90V127" class="hair"/>
+      <path d="M-10-144V-108Q-10-98-1-92Q8-98 8-108V-144" fill="#1c3144"/>
+      <path d="M-1-104-12-132-1-112-6-144-1-118 5-144 0-112 10-132Z" fill="#73513b" opacity=".68"/>
+      <path d="M-12-97V-124L-1-96 10-124V-97M-11-160Q-9-162-4-162M3-168H11M-9-155H-3M3-153H9" class="silver"/>
+      <path d="M-11-106v-7h2v4H-7v3h1v-6h2v-4h1v-3h1v4h1v1h2v10h1v-5h2v-5h1v2h1v4h2v6h1v-9h2v14H-11Z" class="dark"/>
+      <use href="#balloon" transform="translate(-1 -143) scale(.96)"/>
+      <path fill="#f6d59b" d="M.87-180.44a5.33 5.33 0 1 0 5.67 7.87A5.6 5.6 0 0 1 .87-180.44Z"/>
+      <use href="#star" transform="translate(-6 -168) scale(.69)"/><use href="#star" transform="translate(7 -184) scale(.52)"/>
+      <use href="#fan" transform="translate(-1 -89)"/>
+      <g transform="translate(-2.36 0) rotate(-90)">
+        <path d="M-88-8.9 0-13.6 88-8.9V8.9L0 13.6-88 8.9Z" fill="#091829"/>
+        <path class="trim" d="M-80.58-14.3H80.58M-79.08-12.42H79.08M-79.08 7.44H79.08M-80.58 9.24H80.58"/>
+        <use href="#wordmark" y="6.1"/>
+        <g transform="translate(0 13)" font-family="Arial" font-weight="bold" font-size="3.63" letter-spacing="2.01">
+          <text x="-39" y=".36">STREET PLAN</text><text x="38" y=".36">NIGHT EDITION</text>
+          <use href="#lozenge" y="-1.2" class="gold"/>
+        </g>
+      </g>
+      <use href="#fan" transform="translate(-1 89) scale(1 -1)"/>
+      <!-- A miniature of the terrace soloist between two slivers of skyline. -->
+      <g transform="translate(-1 146)">
+        <path d="M-11 26V-20L0-40 11-20V26Z" fill="#1c344b"/>
+        <path d="M-11-18-5-27 2-19 5-26 7-21 11-26V7H-11Z" fill="#352c44"/>
+        <path d="M-11 19V-6h2v-2h1v-3h2v3h1v3h3v-7h2V-9h1v-6h2v-2h2v2h2v6h1v3h3v25Z" fill="#4a3945"/>
+        <path d="M-10 0h4v16h-4ZM2-11h4v23H2Zm5 7h2V8H7Z" fill="url(#sash)"/>
+        <path d="M-10.73-1.26Q-9.31-8.58-6.47-10.01L-7.16-19.94l1.92-2.58 6.19.11.12 4.27 1.27 2.61-1.11.76.16 2.26-2.47.72.07 1.65L2-6.95l1.62 9.41 2.39.18.91 2.66-5.31.49-.67 7.69L-2 31.08h-4.78L-6 14.81l-1.15 16.27h-3.58Z" fill="#070e1d"/>
+        <path d="M-10.42-19.15-8-20.63l.02-5.26 6.78-1.91 1.71 4.85 3.11-.17.39 1.16-14.42 4.19Z" fill="#070e1d" stroke="#b78856" stroke-width=".55"/>
+        <path d="m-8-22.15 7.85-2.04.39 1.14-8.21 2.35Z" fill="#925243"/>
+        <path d="M1-20.41v2.23l1.13 2.43-1.31.69.38 2.52-2.55.48v2.1L.77-7.9M-7.91-17.28q1.77 1.13 1.11 3.29M-8-9.21l2.76-1.41 2.52 3.16.71 5.71M-6-9.78l1.18 5.12 1.03.02-.83 1.21L-3.3.22" fill="none" stroke="#b08352" stroke-width=".47"/>
+        <path d="M-4.29-10.21-1.09-7.47l.45 3.42Z" fill="#f2cd91"/>
+        <path d="M-8.42-6.16Q-11.11 1.33-6.12 4.56L1.41.37l1.28-3.91L.81-4.57-4.27-1.6Z" fill="#091326" stroke="#664755" stroke-width=".54"/>
+        <path d="M-7.38-5.17-6.73-.62l2-1.11M-4.54.78l2.39-1.43M-7.15 8.05l-1.08 10.68M-4.3 10.48l-.77 11.97" class="line"/>
+        <path d="M.72-13.88c3.4-.36 3.52 1.84 2.73 5.67L1.26 5.48C.18 13 9 13.85 8.88 7.51L8.82 2.06 6.61 3.81l.26 4.39Q5.44 11.31 4 8.43L4.87-8.44q.41-6.75-4.3-6.55Z" fill="url(#foil)" stroke="#071729" stroke-width=".4"/>
+        <path d="M6.8 6.53Q6.54 3.22 4.99 1.99L10.54-.15Q8.83 3.21 9 5.51Z" class="gold"/>
+        <ellipse cx="7.83" cy=".98" rx="3.19" ry=".94" transform="rotate(-21 7.83 .98)" class="pane"/>
+        <path d="M2.66 1.84 2.06 6.65Q2 11.52 5.8 10.92M8.07 4.16v4.46M3.97-8.35 3.45-3.58" class="etch"/>
+        <path d="M.03-4.31 2.93-5.14 3.67-4.21l-1.31.45 1.07.88-1.07.29.7.94-.98.4.49.72-2.11.46-1.21-1.22Z" class="brass noir"/>
+        <path d="m2.14 1.07 2.22.59-.26 1.1-2.49-.51m.23 1.27 2.36.37" class="etch"/>
+        <path d="M11.02 14H-11.01M11.02 15.68H-11.01M-9 16.32v14m3-14v14m3-14v14m3-14v14m3-14v14m3-14v14m3-14v14" class="trim"/>
+        <path d="M-12 22.46-1 42.17 11.91 22.46V41H-12Z" fill="#091726"/>
+        <path d="M-12 21.01-1 40.69 11.91 21.01M-12 25.49-1 44.48 11.91 25.49" class="trim"/>
+        <path d="M8.17-19Q2.5-24.87 6-27.2T5-35.62M6.44-20.85Q3.17-24.86 7.4-28.42" class="silver"/>
+        <use href="#star" transform="translate(-4 -37.73) scale(.72)"/>
+        <use href="#star" transform="translate(4 -43.41) scale(.51)"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none">
+    <path d="M-217-203H285V203H-217Z" stroke="#bd8a54" stroke-width=".86"/>
+    <path d="M-215-201H283V201H-215Z" stroke="#edc182" stroke-width=".38"/>
+    <path d="M-212-198H280V198H-212Z" stroke="#b58551" stroke-width=".58"/>
+    <path d="M-187-200H255M-187 200H255M-214-173V173M282-173V173" stroke="#966d48" stroke-width=".36" stroke-dasharray="1 .86"/>
+  </g>
+  <use href="#corner" x="-217" y="-203"/><use href="#corner" transform="translate(285 -203) scale(-1 1)"/>
+  <use href="#corner" transform="translate(-217 203) scale(1 -1)"/><use href="#corner" transform="translate(285 203) scale(-1 -1)"/>
+</svg>

@@ -1,0 +1,142 @@
+[
+  {
+    "path": "assets/arcade/report.mp3",
+    "group": "Sonniss",
+    "sha256": "392c55aed9661d100d33bdd4fdab4b9ff98b0d9e1f0d22261ac49a66923aa4d2"
+  },
+  {
+    "path": "assets/arcade/stride.mp3",
+    "group": "Sonniss",
+    "sha256": "c6eaa7ae79f9818381b2f7ec70cad9c60868488177fbe3fd89cf2847e8a6a9da"
+  },
+  {
+    "path": "assets/cupola.mp3",
+    "group": "Sonniss",
+    "sha256": "b66aa61927048042a244196f96066627001fcf05f71f2c57e6dd2faeaeab7665"
+  },
+  {
+    "path": "people/amber.glb",
+    "group": "Cast",
+    "sha256": "975928b224c6d0c872ddc1ee871e87df1348d5b426e4adabb0a813fa8b440c38"
+  },
+  {
+    "path": "people/berry.glb",
+    "group": "Cast",
+    "sha256": "84022560a0cb53932c883203784789e80606dc87508df8c8c859e1576f55ac05"
+  },
+  {
+    "path": "people/bistro.glb",
+    "group": "Cast",
+    "sha256": "cb2dba3c6137414e9ff380a8a666acf61b50cbb184a98ed4a210240b049461f3"
+  },
+  {
+    "path": "people/bluehour.glb",
+    "group": "Cast",
+    "sha256": "bb74132449451adeb272af4c50db0e2c473fb3f1cd151aee8da35811c1b3ffca"
+  },
+  {
+    "path": "people/boulevard.glb",
+    "group": "Cast",
+    "sha256": "8f97f13b9d9a51a721e032b49780d932ade22699b209cb6410ff371b851d82fd"
+  },
+  {
+    "path": "people/canary.glb",
+    "group": "Cast",
+    "sha256": "eebf4d37f880eb2968aaf7ca9ad78a90a2c49e5ca55c24dbd0837d3635496e46"
+  },
+  {
+    "path": "people/carmine.glb",
+    "group": "Cast",
+    "sha256": "ed79bec97651380bde59dcafc70f2f9a64f5c5a295d693802bc8ce61f8da66e9"
+  },
+  {
+    "path": "people/clubCurves.js",
+    "group": "Mixamo",
+    "sha256": "b2d06224a8777a28060cbf20f946a7cb9b99a38619b8ac1685bde66714d3f43d"
+  },
+  {
+    "path": "people/cornelian.glb",
+    "group": "Cast",
+    "sha256": "e0bce4c847339f6aeedf2a05c7ab16447ed0afdd53969155a57d747ef414796e"
+  },
+  {
+    "path": "people/driver.glb",
+    "group": "Cast",
+    "sha256": "cebe8e4f39a8805f9271b871143d6c1a4165a3a1f84a736fb3c06a6c3320ed84"
+  },
+  {
+    "path": "people/goldenhour.glb",
+    "group": "Cast",
+    "sha256": "ab86ff4a0a9c969acebe205d1d9f7f44471b42c3051061b916b5e4d422a6a875"
+  },
+  {
+    "path": "people/jules.glb",
+    "group": "Cast",
+    "sha256": "baf51f3421e2964b4cda082191dea9bdc382ec79eaf20892775cbc25d3ee4cbf"
+  },
+  {
+    "path": "people/lighthouse.glb",
+    "group": "Cast",
+    "sha256": "2bfe446e50d88074aa0e33594ef9869cd1ffac6cf3d5cf49e8cc11245f9e766f"
+  },
+  {
+    "path": "people/midwinter.glb",
+    "group": "Cast",
+    "sha256": "feca60835bae411e3173ab1edba7330ce848d7fa8a2438a7a5045dec0b549045"
+  },
+  {
+    "path": "people/noctambule.glb",
+    "group": "Cast",
+    "sha256": "aac9f2c85bc625e63dfed2cbcf80f709403e411dab09829c701303ef7c487228"
+  },
+  {
+    "path": "people/peacock.glb",
+    "group": "Cast",
+    "sha256": "6e306818a316bb1d494ffabca07be234f79a416592d7c1538b2d9f71ef28146f"
+  },
+  {
+    "path": "people/plume.glb",
+    "group": "Cast",
+    "sha256": "6bc11623b1c6831f05760e955135a242e83908814dbb0489a40ab48ba804af01"
+  },
+  {
+    "path": "people/porter.glb",
+    "group": "Cast",
+    "sha256": "a83b7444fc8950fd6bef98d9dda619d7a4b92b75da656bb3bc845fa907bbba92"
+  },
+  {
+    "path": "people/rouge.glb",
+    "group": "Cast",
+    "sha256": "69f3ce5668b99b0df1b3090ed829bae11d224498c999bd9d051f69f142d009d2"
+  },
+  {
+    "path": "people/salon.glb",
+    "group": "Cast",
+    "sha256": "2b5d17db3051d643da3b95194197c695caaae97dd7817ddb534b314a03a7fa91"
+  },
+  {
+    "path": "people/scarlet.glb",
+    "group": "Cast",
+    "sha256": "01365305bd36668367ccecf454f4d24be1037cf898cf2f2a24528bf0805e2c12"
+  },
+  {
+    "path": "people/streetCurves.js",
+    "group": "Mixamo",
+    "sha256": "c6367645417a5b4ab5b87f15301ca4b3a9f9cdac9c5fb6e87c2b8326eece9475"
+  },
+  {
+    "path": "people/tramSittings.glb",
+    "group": "Cast",
+    "sha256": "19e61c76cc055298bac0a874cadb98806ff41c01af8955157adc5d0c734b48d5"
+  },
+  {
+    "path": "people/tweed.glb",
+    "group": "Cast",
+    "sha256": "05b3a52b5ae7262aa9a705f6b62e8f352ce058135b20410e43833706d04e5cd9"
+  },
+  {
+    "path": "people/violet.glb",
+    "group": "Cast",
+    "sha256": "50b3d8d1aa73ef77630c90ba3192d5322219f998e859c7c3cef8aadafa5d876b"
+  }
+]

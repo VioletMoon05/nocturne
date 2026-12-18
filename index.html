@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060b16">
+  <title>Nocturne</title>
+  <link rel="icon" type="image/svg+xml" href="./render/mark.svg">
+  <link rel="stylesheet" href="./render/nocturne.css">
+  <link rel="preload" as="image" href="./play/brass.webp">
+  <link rel="stylesheet" href="./play/entry.css">
+</head>
+<body data-input="keys">
+  <canvas id="city" aria-label="Nocturne. Move with WASD, click to look around, M for the map or Escape to pause." tabindex="0" inert></canvas>
+  <div id="curtain" aria-hidden="true" hidden></div>
+  <div id="hud" hidden>
+    <div id="impact-bearing" hidden aria-hidden="true"><span></span></div>
+    <div id="response" hidden>
+      <div id="pursuit" hidden aria-live="polite"></div>
+      <div id="health" role="meter" aria-label="Health" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+    </div>
+    <div id="ending" role="status" hidden></div>
+    <header>
+      <nav aria-label="City guides">
+        <button id="open-journal" title="A Night Out (J)" aria-label="A Night Out">
+          <svg viewBox="0 0 24 24"><path d="M3 5Q7 3 12 6Q17 3 21 5V20Q17 18 12 21Q7 18 3 20ZM12 6V21M6 9l3 .3M6 12l3 .3M15 9.3l3-.3M15 12.3l3-.3"/></svg>
+        </button>
+        <button id="open-map" title="City map (M)" aria-label="City map">
+          <svg viewBox="0 0 24 24"><path d="M2 5 9 3 15 5 22 3V19L15 21 9 19 2 21ZM9 3V19M15 5V21"/></svg>
+        </button>
+        <button id="menu" title="Pause (Esc)" aria-label="Pause">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </nav>
+    </header>
+    <footer>
+      <div class="location">
+        <svg viewBox="0 0 22 26"><path d="M11 2 19 13 11 24 3 13Z M11 7l4 6-4 6-4-6Z"/></svg>
+        <span id="place">Brass View</span><span id="speed" hidden></span>
+        <span id="queued">Turn queued</span>
+      </div>
+      <div id="tips" class="keyboard">
+        <span id="prompt"></span>
+        <span class="look"><svg viewBox="0 0 20 22"><rect x="4" y="2" width="12" height="18" rx="6"/><path d="M10 5v4"/></svg><span id="mouse-hint">Click to look</span></span>
+      </div>
+    </footer>
+    <canvas id="sight" width="48" height="48" aria-hidden="true" hidden></canvas>
+    <div id="touch">
+      <div id="stick" aria-label="Move"><i></i></div>
+      <button data-code="KeyC" id="angle" aria-label="Change view">
+        <svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2ZM16 13a4 4 0 1 0-8 0 4 4 0 0 0 8 0"/></svg>
+      </button>
+      <button data-code="ShiftLeft" id="run">Run</button>
+      <button data-code="Space" id="jump">Jump</button>
+      <button data-code="KeyE" id="act">Explore</button>
+      <button data-code="KeyF" id="horn" hidden>Horn</button>
+      <button data-code="KeyQ" id="aim" aria-pressed="false" hidden>Aim</button>
+      <button data-code="KeyX" id="fire" hidden>Fire</button>
+    </div>
+    <button id="sit-in" hidden><kbd>Enter</kbd> Sit in at the piano</button>
+    <div id="key-letters" aria-hidden="true" hidden></div>
+    <div id="bench" hidden>
+      <div class="harmony">
+        <svg viewBox="0 0 22 26"><path d="M11 2 19 13 11 24 3 13Z M11 7l4 6-4 6-4-6Z"/></svg>
+        <span id="chord"></span>
+        <span id="answer">Try the amber keys</span>
+      </div>
+      <div class="playing">
+        <span class="keyboard"><kbd>A – K</kbd> Play</span>
+        <button id="pedal" aria-pressed="false"><kbd>Space</kbd> Sustain</button>
+        <button id="stand-up"><kbd>Esc</kbd> Leave</button>
+      </div>
+    </div>
+  </div>
+  <main id="play" data-screen="title" aria-label="Nocturne">
+    <section id="front" aria-labelledby="title">
+      <div class="front-picture" aria-hidden="true"></div>
+      <div class="front-shade" aria-hidden="true"></div>
+      <div class="front-rail">
+        <div class="front-wordmark">
+          <svg class="crown" viewBox="0 0 440 70" fill="none" stroke="currentColor" stroke-width="1.12" aria-hidden="true">
+            <path d="M220 1v62m-6-6V17l6-9 6 9v40m-12-29-6-8v31m18-23 6-8v31m-24-14-6-7v15m30-8 6-7v15M193 39l27 27 27-27M197 36a23 23 0 0 1 14-21m18 0a23 23 0 0 1 14 21"/>
+            <path d="M0 43h191l14 14h-32l-8-8H57m383-6H249l-14 14h32l8-8h108M123 53h39m155 0h-39m-110-4h16l4 4h-16zm104 0h-16l-4 4h16z"/>
+            <path d="m180 30 9 9h-18zM260 30l-9 9h18zM184 38l-4-4-4 4m80 0 4-4 4 4" opacity=".8"/>
+          </svg>
+          <h1 id="title">Nocturne</h1>
+          <div class="front-rule" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="front-body">
+          <div id="opening" role="status">
+            <span class="opening-note">Loading the city</span>
+            <div class="opening-rule"></div>
+          </div>
+          <p class="front-copy" id="front-note" hidden></p>
+          <nav aria-label="Nocturne menu" id="front-list" hidden></nav>
+        </div>
+      </div>
+      <div id="front-nav" hidden></div>
+      <div id="front-place" hidden></div>
+    </section>
+    <section id="atlas" aria-label="City map" hidden></section>
+    <section id="options" aria-label="Options" hidden></section>
+    <section id="journal" aria-label="A Night Out" hidden></section>
+  </main>
+  <aside hidden id="problem" role="alert">
+    <img src="./render/mark.svg" width="68" height="76" alt="">
+    <h1>Nocturne</h1>
+    <p id="issue"></p>
+    <button id="retry">Try again</button>
+  </aside>
+  <noscript>Nocturne needs JavaScript to play.</noscript>
+  <script type="module" src="./play/start.js"></script>
+</body>
+</html>
