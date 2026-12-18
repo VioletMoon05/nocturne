@@ -215,12 +215,10 @@ export function createShell({canvas,hud,prefs}){
   window.addEventListener('pointermove',e=>{
     if(e.pointerType==='mouse'&&(e.movementX||e.movementY)&&document.body.dataset.input==='pad')device('keys')
   },true)
+  // Patch's fullscreen button takes focus from the iframe. Pause an active
+  // game on blur, but keep the queued entry until the player cancels it.
   window.addEventListener('blur',pause)
   if(matchMedia('(pointer:coarse), (hover:none)').matches)device('touch')
-  // The user can open settings and choose to play while the 3D module loads.
-  // A single queued arrival survives loading, but never a blur or an Escape.
-  const leaveQueue=()=>{if(screen==='waiting')back()}
-  window.addEventListener('blur',leaveQueue)
   pad=createPad({controls:{pad:{clear(){}}},state:{},command,mode,prefs,device})
   display('title')
   return {
@@ -238,7 +236,6 @@ export function createShell({canvas,hud,prefs}){
     ready(){
       ready=true
       el('opening')?.remove()
-      window.removeEventListener('blur',leaveQueue)
       document.body.dataset.ready='true'
       suspend(true)
       if(gesture)unlock()
