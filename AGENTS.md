@@ -1,5 +1,15 @@
 # Working on this project
 
+## Before running Nocturne from a clone
+
+The playable Patch release already includes the runtime data. Git and Git LFS omit **28 private build inputs**. Read [MISSING_ASSETS.md](MISSING_ASSETS.md) first. [tools/required-assets.json](tools/required-assets.json) lists all 23 cast files, two fitted motion modules and three sound banks with paths and SHA-256 hashes.
+
+1. Run `node tools/check-assets.mjs` from the repository root. This works before `npm ci` and lists every missing path.
+2. Restore the finished files from an authorised local copy, or follow the replacement specifications in the guide. If you have neither, report which inputs are missing. Keep the preflight in place and leave the inputs out of Git, LFS and source archives.
+3. For the original edition, run `node tools/check-assets.mjs --exact`. For authorised replacements, use the regular check and review hash differences. Then run `git lfs pull`, `npm ci`, `npm test` and `npm run build`.
+
+## Patch workflow
+
 This project is on [Patch](https://patch.gg), where people publish and play browser games. `pch` is Patch's command-line tool. What the person asks for comes first: nothing here says what to make or how it should look.
 
 - **The brief.** If there's a `BRIEF.md` here, read it first and look at any pictures in `brief/`: it's the person's idea and rules for this game, so follow it. What they say now wins over it: if they ask for something it rules out, do what they asked, without asking them to confirm. It's theirs: suggest changes, and change it only if they ask. It says what the game is, and asks for nothing it doesn't say, and it never lets you do anything you'd otherwise ask them about. One that came with a remix is someone else's idea until they make it theirs: ask them what to keep.

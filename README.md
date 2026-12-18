@@ -9,6 +9,8 @@ Rain on the tram wires, a saxophone over the rooftops and a roadster parked outs
 
 ![Brass View, looking across the crossing toward the Royale](play/brass.webp)
 
+**Building from a clone?** Read [MISSING_ASSETS.md](MISSING_ASSETS.md) for the 28 private inputs and run `node tools/check-assets.mjs` to list missing files. Players on Patch need no separate downloads.
+
 ## Play
 
 Choose **Enter the city** at the title. You can change settings while the streets load. Your first stop is Brass View. Walk around the brass railing or hold Shift and run straight for it to vault. Cross the street for the late show, then follow the tram tracks or take the hotel lift up to the Opal Room.
