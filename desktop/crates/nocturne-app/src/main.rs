@@ -202,7 +202,11 @@ fn main() -> ExitCode {
     let repo_root = find_repo_root();
     let source = resolve_dist_source(args.dist.as_ref(), repo_root.as_ref());
     let missing = matches!(source, DistSource::Fallback { .. });
-    let online = missing && !args.offline && args.dist.is_none() && args.dev_url.is_none();
+    // A previous local build must not silently replace the published cast.
+    let online = !cfg!(feature = "embed-dist")
+        && !args.offline
+        && args.dist.is_none()
+        && args.dev_url.is_none();
     let preflight = repo_root
         .as_ref()
         .filter(|_| args.check_assets || (missing && !online))

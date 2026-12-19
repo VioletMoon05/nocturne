@@ -7,7 +7,7 @@ engine: Three.js
 
 Original game by [blendi on Patch](https://patch.gg/games/blendi/nocturne) · [Original source](https://git.patch.gg/blendi/nocturne.git) · [Patch licence](LICENSE)
 
-This branch adds an unofficial [Windows desktop app](desktop/README.md). It opens the original game on Patch when no local build is available. The desktop changes do not grant permission to redistribute the game outside Patch.
+This branch adds an unofficial [Windows desktop app](desktop/README.md). The standard executable opens the original game on Patch by default, even when a local build exists. The desktop changes do not grant permission to redistribute the game outside Patch.
 
 Rain on the tram wires, a saxophone over the rooftops and a roadster parked outside the club. Spend a night exploring an Art Deco city at street level, above the skyline or out on the river.
 
