@@ -4,11 +4,11 @@ Game gốc do [blendi](https://patch.gg/games/blendi/nocturne) phát triển. [M
 
 ## Chạy game
 
-Mở `desktop/target/release/nocturne.exe` trên Windows có Microsoft Edge WebView2 Runtime và WebGL 2. Bản tiêu chuẩn luôn mở [trang chơi Nocturne](https://patch.gg/play/blendi/nocturne) qua Internet khi khởi động bình thường, kể cả khi máy có thư mục `dist`. Chọn **Enter the city**. Chế độ này chạy mã do Patch cung cấp. Cửa sổ giới hạn điều hướng ở trang chơi, do đó các liên kết đăng nhập và chuyển trò chơi có thể không hoạt động.
+Mở `desktop/target/release/nocturne.exe` trên Windows có Microsoft Edge WebView2 Runtime và WebGL 2. Bản tiêu chuẩn tải [Nocturne](https://patch.gg/play/blendi/nocturne) qua Internet, kể cả khi máy có thư mục `dist`. Game chiếm toàn bộ vùng bên trong cửa sổ. Thanh điều hướng Patch được ẩn. Chọn **Enter the city** để bắt đầu. Patch vẫn cung cấp game, nhân vật và các bản cập nhật.
 
 Muốn chạy bản cục bộ được phép sử dụng, đặt thư mục `dist` chứa `index.html` cạnh EXE và chạy `nocturne.exe --offline`, hoặc chạy `nocturne.exe --dist "D:\Games\Nocturne\dist"`. Bản nhúng ưu tiên dữ liệu trong EXE, trừ khi chọn `--dist`. Dùng `--check-assets --exact` tại thư mục dự án để kiểm tra tệp gốc.
 
-`--fullscreen` mở toàn màn hình. Dùng nút Fullscreen trên Patch khi khung game giữ bàn phím. Ở bản cục bộ, F11 hoặc Alt+Enter chuyển chế độ cửa sổ. Thử `--no-gpu-flags` nếu gặp lỗi hiển thị. Cấu hình lưu trong `%LOCALAPPDATA%\Nocturne`. Hai chế độ dùng hồ sơ WebView2 riêng nên tiến độ không tự đồng bộ.
+`--fullscreen` mở toàn màn hình. F11 hoặc Alt+Enter chuyển chế độ cửa sổ. Thử `--no-gpu-flags` nếu gặp lỗi hiển thị. Cấu hình lưu trong `%LOCALAPPDATA%\Nocturne`. Hai chế độ dùng hồ sơ WebView2 riêng nên tiến độ không tự đồng bộ.
 
 ## Biên dịch
 

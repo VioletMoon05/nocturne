@@ -256,11 +256,7 @@ fn main() -> ExitCode {
 
     let event_loop = EventLoop::new();
     let mut builder = WindowBuilder::new()
-        .with_title(if online {
-            "Nocturne - blendi on Patch"
-        } else {
-            "Nocturne"
-        })
+        .with_title("Nocturne")
         .with_inner_size(LogicalSize::new(win_state.width, win_state.height))
         .with_min_inner_size(LogicalSize::new(640, 400))
         .with_maximized(win_state.maximized)
@@ -305,6 +301,8 @@ fn main() -> ExitCode {
                     pool(request, responder);
                 },
             );
+    } else if online {
+        webview_builder = webview_builder.with_initialization_script(include_str!("player.js"));
     } else {
         webview_builder = webview_builder.with_initialization_script(
             r#"
