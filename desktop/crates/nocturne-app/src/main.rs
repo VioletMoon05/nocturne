@@ -11,6 +11,8 @@
 //! - Built-in Rust SHA-256 asset preflight (`--check-assets`, `--exact`, `--preflight-json`)
 
 mod fallback;
+#[cfg(feature = "hybrid")]
+mod hybrid;
 mod protocol;
 
 use nocturne_core::config::{app_data_dir, load_window_state, save_window_state, WindowState};
@@ -285,8 +287,7 @@ fn main() -> ExitCode {
             let target = target_url.to_owned();
             move |url| allowed_navigation(&url, &target)
         })
-        .with_new_window_req_handler(|_url, _features| wry::NewWindowResponse::Deny)
-        .with_url(target_url);
+        .with_new_window_req_handler(|_url, _features| wry::NewWindowResponse::Deny);
 
     // Never register the local asset protocol or audio bridge for Patch.
     if target_url == APP_URL {
@@ -329,6 +330,14 @@ fn main() -> ExitCode {
         .build(&window)
         .expect("failed to initialize WebView2");
 
+    #[cfg(feature = "hybrid")]
+    if online {
+        if let Err(err) = hybrid::install(&_webview) {
+            eprintln!("Local assets unavailable, using Patch: {err}");
+        }
+    }
+    _webview.load_url(target_url).expect("failed to navigate");
+
     let start_time = std::time::Instant::now();
     let smoke_limit = args.smoke_exit_ms.map(std::time::Duration::from_millis);
 
@@ -336,6 +345,10 @@ fn main() -> ExitCode {
         if let Some(limit) = smoke_limit {
             let remaining = limit.saturating_sub(start_time.elapsed());
             if remaining.is_zero() {
+                #[cfg(feature = "hybrid")]
+                if online {
+                    hybrid::write_stats();
+                }
                 *control_flow = ControlFlow::Exit;
                 return;
             }

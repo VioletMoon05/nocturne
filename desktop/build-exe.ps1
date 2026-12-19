@@ -1,4 +1,5 @@
 param(
+    [switch]$Hybrid,
     [switch]$Embed,
     [switch]$SkipWebBuild,
     [switch]$UseRustLld,
@@ -17,7 +18,8 @@ Push-Location $RepoRoot
 try {
     Write-Host "==> Nocturne Desktop Build (Rust + tao/wry WebView2)" -ForegroundColor Yellow
 
-    if (-not $SkipWebBuild) {
+    if ($Hybrid -and $Embed) { throw "Choose -Hybrid or -Embed." }
+    if (-not $SkipWebBuild -and -not $Hybrid) {
         $preflightArgs = @("tools/check-assets.mjs")
         if ($Exact) { $preflightArgs += "--exact" }
         Write-Host "==> Checking 28 private build inputs..."
@@ -59,6 +61,7 @@ try {
             $env:PATH = "$sdk\bin\$version\x64;$oldPath"
         }
         $cargoArgs = @("build", "--release", "--locked")
+        if ($Hybrid) { $cargoArgs += @("--features", "nocturne-app/hybrid") }
         if ($Embed) {
             if (-not (Test-Path (Join-Path $RepoRoot "dist/index.html"))) {
                 throw "dist/index.html not found. Run without -SkipWebBuild first before using -Embed."

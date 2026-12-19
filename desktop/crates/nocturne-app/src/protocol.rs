@@ -360,7 +360,7 @@ impl ProtocolState {
     }
 }
 
-fn serve_bytes_with_range(
+pub(crate) fn serve_bytes_with_range(
     request: &Request<Vec<u8>>,
     mime: &str,
     data: Cow<'static, [u8]>,

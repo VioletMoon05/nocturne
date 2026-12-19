@@ -11,6 +11,7 @@ path = "src/main.rs"
 
 [features]
 default = []
+hybrid = ["dep:webview2-com", "dep:windows"]
 # Compile Vite's built `dist/` directly into a single standalone `.exe`.
 # Requires all 28 private build inputs and `npm run build` first.
 embed-dist = ["dep:rust-embed"]
@@ -22,6 +23,9 @@ rust-embed = { workspace = true, optional = true }
 serde_json.workspace = true
 tao.workspace = true
 wry.workspace = true
+webview2-com = { version = "0.39", optional = true }
+windows = { version = "0.62", features = ["Win32_UI_Shell", "Win32_System_Com"], optional = true }
 
 [build-dependencies]
+sha2.workspace = true
 winresource = "0.1"

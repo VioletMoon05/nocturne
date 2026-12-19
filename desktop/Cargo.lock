@@ -1219,7 +1219,10 @@ dependencies = [
  "nocturne-core",
  "rust-embed",
  "serde_json",
+ "sha2",
  "tao",
+ "webview2-com",
+ "windows",
  "winresource",
  "wry",
 ]

@@ -1,7 +1,47 @@
 use std::path::Path;
 
+// Pin the public source bytes to the filenames emitted by Vite. Never read
+// dist/ in a hybrid build: it may contain private or replacement costumes.
+fn public_assets() {
+    use sha2::{Digest, Sha256};
+    use std::{env, fs};
+    println!("cargo:rerun-if-changed=../../public-assets.txt");
+    let manifest = fs::read_to_string("../../public-assets.txt").unwrap();
+    let mut table = String::from("&[\n");
+    for line in manifest.lines() {
+        let fields: Vec<_> = line.split_whitespace().collect();
+        let [name, path, digest] = fields[..] else {
+            panic!("Invalid manifest row: {line}")
+        };
+        let file = Path::new("../../../").join(path);
+        println!("cargo:rerun-if-changed={}", file.display());
+        let bytes = fs::read(&file).unwrap_or_else(|_| panic!("Missing {path}. Run git lfs pull."));
+        assert_eq!(
+            Sha256::digest(bytes)
+                .iter()
+                .map(|b| format!("{b:02x}"))
+                .collect::<String>(),
+            digest,
+            "{path} changed or is an LFS pointer. Run git lfs pull or refresh the asset manifest."
+        );
+        table.push_str(&format!(
+            "({name:?}, include_bytes!({:?}) as &[u8]),\n",
+            file.canonicalize().unwrap()
+        ));
+    }
+    table.push(']');
+    fs::write(
+        Path::new(&env::var_os("OUT_DIR").unwrap()).join("assets.rs"),
+        table,
+    )
+    .unwrap();
+}
+
 fn main() {
     println!("cargo:rerun-if-changed=build.rs");
+    if cfg!(feature = "hybrid") {
+        public_assets();
+    }
 
     #[cfg(feature = "embed-dist")]
     {
