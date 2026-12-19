@@ -4,7 +4,7 @@ import * as THREE from 'three'
 // exactly at its edges. Each pair is the analytic derivative of a height
 // field, so highlights bend together along crests instead of blinking on
 // unrelated facets of the same wave.
-export function windTile(){
+function windBytes(){
   let seed=739
   const next=()=>((seed=Math.imul(seed,1664525)+1013904223|0)>>>0)/4294967296
   const cosine=Float32Array.from({length:256},(_,i)=>Math.cos(i*Math.PI/128))
@@ -26,6 +26,11 @@ export function windTile(){
   }
   const bytes=new Uint8Array(sums.length)
   for(let i=0;i<bytes.length;i++)bytes[i]=Math.min(255,Math.max(0,128+255*sums[i]))
+  return bytes
+}
+
+export function windTile(){
+  const bytes=globalThis.__NOCTURNE_DESKTOP__?.windTile??windBytes()
   const map=new THREE.DataTexture(bytes,256,256)
   map.name='Rivergate • crossing wavelets'
   map.wrapS=map.wrapT=THREE.RepeatWrapping

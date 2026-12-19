@@ -1,0 +1,12 @@
+[package]
+name = "nocturne-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core Rust runtime utilities for Nocturne desktop: NCW1 wardrobe codec, SHA-256 preflight checker, HTTP Range/MIME/security headers, and parallel PCM synthesizer."
+
+[dependencies]
+flate2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true

@@ -49,6 +49,7 @@ function preparePCM(measure) {
   const pending=new Map()
   const start=performance.now()
   let worker, timer, finished=false
+  const desktop=globalThis.__NOCTURNE_DESKTOP__
   function finish(status) {
     if(finished)return
     finished=true
@@ -59,32 +60,67 @@ function preparePCM(measure) {
     for(const callbacks of pending.values())for(const ready of callbacks)ready()
     pending.clear()
   }
-  try {
-    worker=new BankWorker({name:'Nocturne • sound bank'})
-    // City construction can occupy the whole first browser task. Give
-    // the worker its full timeout once messages can actually arrive,
-    // and restart it whenever another sample comes through.
-    function watch() {
-      clearTimeout(timer)
-      timer=setTimeout(()=>finish('deferred'),5200)
+  function store(id,array) {
+    if(pcm.has(id))return
+    pcm.set(id,array)
+    if(id.startsWith('piano'))measure.pianoWarm=(measure.pianoWarm||0)+1
+    const callbacks=pending.get(id)
+    if(callbacks) {
+      for(const ready of callbacks)ready()
+      pending.delete(id)
     }
-    timer=setTimeout(watch,0)
-    worker.onmessage=({data})=>{
-      if(finished)return
-      if(!data){finish('ready');return}
-      watch()
-      pcm.set(data.id,data.pcm)
-      if(data.id.startsWith('piano'))measure.pianoWarm=(measure.pianoWarm||0)+1
-      const callbacks=pending.get(data.id)
-      if(callbacks) {
-        for(const ready of callbacks)ready()
-        pending.delete(data.id)
+  }
+  function startWorker() {
+    try {
+      worker=new BankWorker({name:'Nocturne • sound bank'})
+      // City construction can occupy the whole first browser task. Give
+      // the worker its full timeout once messages can actually arrive,
+      // and restart it whenever another sample comes through.
+      function watch() {
+        clearTimeout(timer)
+        timer=setTimeout(()=>finish('deferred'),5200)
       }
+      timer=setTimeout(watch,0)
+      worker.onmessage=({data})=>{
+        if(finished)return
+        if(!data){finish('ready');return}
+        watch()
+        store(data.id,data.pcm)
+      }
+      worker.onerror=()=>finish('fallback')
+    } catch {
+      // Restricted browser configurations can still build a voice on demand.
+      finish('fallback')
     }
-    worker.onerror=()=>finish('fallback')
-  } catch {
-    // Restricted browser configurations can still build a voice on demand.
-    finish('fallback')
+  }
+  if(desktop?.pcmUrl&&desktop?.pcmIdsUrl) {
+    // Inside the Rust desktop shell, stream pre-synthesized native f32 buffers
+    // directly instead of spinning up a JS synthesis worker.
+    const controller=new AbortController()
+    const {signal}=controller
+    timer=setTimeout(()=>controller.abort(),5200)
+    fetch(desktop.pcmIdsUrl,{signal}).then(r=>r.ok?r.json():Promise.reject()).then(async ids=>{
+      if(finished)return
+      const queue=[...ids]
+      async function pull() {
+        while(queue.length&&!finished) {
+          const id=queue.shift()
+          const r=await fetch(desktop.pcmUrl+id,{signal})
+          if(!r.ok)throw Error('Missing native PCM '+id)
+          const buf=await r.arrayBuffer()
+          if(!buf.byteLength||buf.byteLength%4)throw Error("Invalid native PCM")
+          if(!finished&&!signal.aborted)store(id,new Float32Array(buf))
+        }
+      }
+      await Promise.all([pull(),pull(),pull(),pull()])
+      finish('ready')
+    }).catch(()=>{
+      clearTimeout(timer)
+      controller.abort()
+      if(!finished)startWorker()
+    })
+  } else {
+    startWorker()
   }
   function whenReady(id,fn) {
     if (pcm.has(id) || finished) {fn();return}

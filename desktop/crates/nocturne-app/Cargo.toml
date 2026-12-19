@@ -1,0 +1,27 @@
+[package]
+name = "nocturne-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Minimal pure-Rust Nocturne desktop executable powered by tao + wry (WebView2) with offline custom protocol, transparent NCW1 decompression, GPU flags, and parallel PCM synthesis."
+
+[[bin]]
+name = "nocturne"
+path = "src/main.rs"
+
+[features]
+default = []
+# Compile Vite's built `dist/` directly into a single standalone `.exe`.
+# Requires all 28 private build inputs and `npm run build` first.
+embed-dist = ["dep:rust-embed"]
+
+[dependencies]
+http.workspace = true
+nocturne-core = { path = "../nocturne-core" }
+rust-embed = { workspace = true, optional = true }
+serde_json.workspace = true
+tao.workspace = true
+wry.workspace = true
+
+[build-dependencies]
+winresource = "0.1"
